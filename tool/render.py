@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
 # TikTok safe area (keeps clear of top tabs, right action icons, bottom caption)
-SL, SR_, ST, SB = 60, 930, 230, 1460
+SL, SR_, ST, SB = 60, 930, 340, 1460
 CX = (SL + SR_) / 2
 CW = SR_ - SL
 SUB_TOP = 1262
@@ -275,80 +275,80 @@ def sc_hook(base, t, s, A):
     a = prog(t, 0.0, 0.5)
     if dev == 'foldable':
         u = eio((t - 0.15) / 0.9)
-        draw_foldable(base, CX, 640 + (1 - a) * 30, 440, unfold=u, a=a,
+        draw_foldable(base, CX, 820 + (1 - a) * 30, 470, unfold=u, a=a,
                       crack=prog(t, 1.15, 0.7) if s.get('effect') == 'crack' else 0, wall=s.get('wall', 'warm'))
     elif dev == 'phone':
         sw = math.sin(t * 1.6) * 6
-        draw_phone(base, CX, 640 + (1 - a) * 30 + sw, 470, a, wall=s.get('wall', 'cool'),
+        draw_phone(base, CX, 800 + (1 - a) * 30 + sw, 500, a, wall=s.get('wall', 'cool'),
                    crack=prog(t, 1.1, 0.7) if s.get('effect') == 'crack' else 0,
                    glow=A if s.get('effect') == 'glow' else None)
     ta = prog(t, 0.45, 0.5)
     f1 = fit_font(s['title1'], 'ExtraBold', 96, CW)
     f2 = fit_font(s['title2'], 'ExtraBold', 96, CW)
-    text(base, s['title1'], f1, WHITE, CX, 935, ta, 'c', dy=(1 - ta) * 30)
-    text(base, s['title2'], f2, A, CX, 1048, ta, 'c', dy=(1 - ta) * 30)
+    text(base, s['title1'], f1, WHITE, CX, 1140, ta, 'c', dy=(1 - ta) * 30)
+    text(base, s['title2'], f2, A, CX, 1253, ta, 'c', dy=(1 - ta) * 30)
 
 def sc_cards(base, t, s, A):
     ha = prog(t, 0.0)
-    text(base, s['heading'], fit_font(s['heading'], 'ExtraBold', 80, CW), WHITE, SL, 390, ha, dy=(1 - ha) * 20)
+    text(base, s['heading'], fit_font(s['heading'], 'ExtraBold', 80, CW), WHITE, SL, 470, ha, dy=(1 - ha) * 20)
     its = s['items']
     step = s.get('_step', 0.55)
     for i, it in enumerate(its):
         a = prog(t, 0.4 + i * step, 0.45)
-        y = 530 + i * 200
+        y = 590 + i * 190
         x = SL + (1 - a) * 80
-        paste(base, rrect(CW, 178, 30, CARD + (255,)), (x, y), a)
-        paste(base, rrect(10, 108, 5, C(it.get('color', 'orange')) + (255,)), (x + 32, y + 35), a)
-        text(base, it['t1'], fit_font(it['t1'], 'SemiBold', 42, CW - 110), GRAY, x + 74, y + 38, a)
-        text(base, it['t2'], fit_font(it['t2'], 'Bold', 50, CW - 110), WHITE, x + 74, y + 98, a)
+        paste(base, rrect(CW, 170, 30, CARD + (255,)), (x, y), a)
+        paste(base, rrect(10, 104, 5, C(it.get('color', 'orange')) + (255,)), (x + 32, y + 33), a)
+        text(base, it['t1'], fit_font(it['t1'], 'SemiBold', 42, CW - 110), GRAY, x + 74, y + 35, a)
+        text(base, it['t2'], fit_font(it['t2'], 'Bold', 50, CW - 110), WHITE, x + 74, y + 93, a)
 
 def sc_bignum(base, t, s, A):
     a = prog(t, 0.0, 0.5)
-    text(base, s['label'], fit_font(s['label'], 'Bold', 54, CW), GRAY, CX, 390, a, 'c')
+    text(base, s['label'], fit_font(s['label'], 'Bold', 54, CW), GRAY, CX, 470, a, 'c')
     if s.get('visual') == 'swap':
         pa = prog(t, 0.2, 0.5)
         sh = eio((t - 0.8) / 0.6) * 14
-        draw_phone(base, CX - 190, 640, 300, pa, wall='dark', crack=1.0)
-        draw_phone(base, CX + 190, 640 - sh, 300, prog(t, 0.6, 0.5), wall='cool', glow='green')
+        draw_phone(base, CX - 190, 720, 290, pa, wall='dark', crack=1.0)
+        draw_phone(base, CX + 190, 720 - sh, 290, prog(t, 0.6, 0.5), wall='cool', glow='green')
         aa = prog(t, 0.9, 0.4)
         if aa > 0:
             Ar = Image.new('RGBA', (150, 120), (0, 0, 0, 0)); ad = ImageDraw.Draw(Ar); g = C('green') + (255,)
             ad.line((10, 38, 125, 38), fill=g, width=9); ad.polygon([(140, 38), (112, 18), (112, 58)], fill=g)
             ad.line((25, 82, 140, 82), fill=g, width=9); ad.polygon([(10, 82), (38, 62), (38, 102)], fill=g)
-            paste(base, Ar, (CX - 75, 580 + math.sin(t * 4) * 4), aa)
+            paste(base, Ar, (CX - 75, 660 + math.sin(t * 4) * 4), aa)
     num = s['number']; pre, suf = s.get('prefix', ''), s.get('suffix', '')
     v = num * ease((t - 0.3) / 1.1)
     shown = f"{pre}{int(round(v)) if float(num).is_integer() else round(v, 1)}{suf}"
-    if t > 0.3: text(base, shown, F('Black', 220), WHITE, CX, 820, a, 'c')
+    if t > 0.3: text(base, shown, F('Black', 200), WHITE, CX, 890, a, 'c')
     if s.get('pill'):
         pa = prog(t, 1.2)
         f = F('Bold', 44)
         pw = f.getlength(s['pill']) + 80
-        paste(base, rrect(pw, 92, 46, C('green') + (45,), outline=C('green') + (220,), width=3), (CX - pw / 2, 1100), pa)
-        text(base, s['pill'], f, C('green'), CX, 1123, pa, 'c')
+        paste(base, rrect(pw, 92, 46, C('green') + (45,), outline=C('green') + (220,), width=3), (CX - pw / 2, 1135), pa)
+        text(base, s['pill'], f, C('green'), CX, 1158, pa, 'c')
 
 def sc_stats(base, t, s, A):
     a = prog(t, 0.0)
-    text(base, s['heading1'], fit_font(s['heading1'], 'ExtraBold', 78, CW), WHITE, SL, 380, a)
-    text(base, s['heading2'], fit_font(s['heading2'], 'ExtraBold', 78, CW), A, SL, 472, a)
+    text(base, s['heading1'], fit_font(s['heading1'], 'ExtraBold', 78, CW), WHITE, SL, 460, a)
+    text(base, s['heading2'], fit_font(s['heading2'], 'ExtraBold', 78, CW), A, SL, 550, a)
     if s.get('visual') == 'conveyor':
-        draw_conveyor(base, t, 570, prog(t, 0.3, 0.5))
+        draw_conveyor(base, t, 640, prog(t, 0.3, 0.5))
     elif s.get('visual') == 'arrow':
-        draw_arrow_down(base, SR_ - 110, 370 + prog(t, 0.4, 0.6) * 30, 0.7, A, prog(t, 0.4, 0.6))
+        draw_arrow_down(base, SR_ - 110, 450 + prog(t, 0.4, 0.6) * 30, 0.7, A, prog(t, 0.4, 0.6))
     for i, st in enumerate(s['stats']):
         ca = prog(t, 0.9 + i * 0.45)
-        y = 800 + i * 190 + (1 - ca) * 30
+        y = 855 + i * 185 + (1 - ca) * 30
         paste(base, rrect(CW, 168, 30, CARD + (255,)), (SL, y), ca)
         text(base, st['big'], fit_font(st['big'], 'ExtraBold', 62, CW - 80), C(st.get('color', 'white')), SL + 40, y + 30, ca)
         text(base, st['small'], fit_font(st['small'], 'Medium', 36, CW - 80), GRAY, SL + 40, y + 110, ca)
 
 def sc_bars(base, t, s, A):
     a = prog(t, 0.0)
-    text(base, s['title'], fit_font(s['title'], 'ExtraBold', 70, CW), WHITE, CX, 390, a, 'c')
-    if s.get('subtitle'): text(base, s['subtitle'], F('Medium', 42), GRAY, CX, 478, a, 'c')
-    base_y = 1150
+    text(base, s['title'], fit_font(s['title'], 'ExtraBold', 70, CW), WHITE, CX, 470, a, 'c')
+    if s.get('subtitle'): text(base, s['subtitle'], F('Medium', 42), GRAY, CX, 556, a, 'c')
+    base_y = 1180
     mx = max(b['hi'] for b in s['bars'])
-    scale = 430 / mx
+    scale = 390 / mx
     d = ImageDraw.Draw(base)
     if a > 0: d.line((SL + 40, base_y, SR_ - 40, base_y), fill=(70, 70, 80), width=3)
     n = len(s['bars'])
@@ -367,43 +367,43 @@ def sc_bars(base, t, s, A):
     if s.get('badge'):
         ba = prog(t, 2.2)
         f = F('ExtraBold', 48); bw = f.getlength(s['badge']) + 60
-        paste(base, rrect(bw, 92, 46, A + (255,)), (SR_ - bw, 560), ba)
-        text(base, s['badge'], f, WHITE, SR_ - bw / 2, 582, ba, 'c')
+        paste(base, rrect(bw, 92, 46, A + (255,)), (SR_ - bw, 615), ba)
+        text(base, s['badge'], f, WHITE, SR_ - bw / 2, 637, ba, 'c')
 
 def sc_compare(base, t, s, A):
     a = prog(t, 0.0)
-    text(base, s['label'], fit_font(s['label'], 'Bold', 52, CW), GRAY, CX, 400, a, 'c')
+    text(base, s['label'], fit_font(s['label'], 'Bold', 52, CW), GRAY, CX, 475, a, 'c')
     la = prog(t, 0.3, 0.5); ra = prog(t, 0.9, 0.5); pa = prog(t, 1.3, 0.5)
     fl = fit_font(s['left']['num'], 'Black', 240, 320); fr = fit_font(s['right']['num'], 'Black', 240, 320)
-    text(base, s['left']['num'], fl, WHITE, CX - 250, 520 + (240 - fl.size) * 0.7, la, 'c')
-    text(base, '→', F('Bold', 150), GRAY, CX, 575, ra, 'c')
-    text(base, s['right']['num'], fr, A, CX + 250, 520 + (240 - fr.size) * 0.7, pa, 'c', dy=(1 - pa) * -40)
-    text(base, s['left']['cap'], F('Medium', 34), GRAY, CX - 250, 820, la, 'c')
-    text(base, s['right']['cap'], F('Medium', 34), GRAY, CX + 250, 820, pa, 'c')
+    text(base, s['left']['num'], fl, WHITE, CX - 250, 590 + (240 - fl.size) * 0.7, la, 'c')
+    text(base, '→', F('Bold', 150), GRAY, CX, 645, ra, 'c')
+    text(base, s['right']['num'], fr, A, CX + 250, 590 + (240 - fr.size) * 0.7, pa, 'c', dy=(1 - pa) * -40)
+    text(base, s['left']['cap'], F('Medium', 34), GRAY, CX - 250, 885, la, 'c')
+    text(base, s['right']['cap'], F('Medium', 34), GRAY, CX + 250, 885, pa, 'c')
     if s.get('note'):
-        ca = prog(t, 2.0); y = 920 + (1 - ca) * 30
+        ca = prog(t, 2.0); y = 965 + (1 - ca) * 30
         paste(base, rrect(CW, 190, 30, CARD + (255,)), (SL, y), ca)
         text(base, s['note']['t1'], fit_font(s['note']['t1'], 'SemiBold', 42, CW - 60), GRAY, CX, y + 40, ca, 'c')
         text(base, s['note']['t2'], fit_font(s['note']['t2'], 'Bold', 50, CW - 60), WHITE, CX, y + 106, ca, 'c')
 
 def sc_cta(base, t, s, A):
     a = prog(t, 0.0)
-    text(base, s['q1'], fit_font(s['q1'], 'ExtraBold', 92, CW), WHITE, CX, 480, a, 'c', dy=(1 - a) * 30)
-    text(base, s['q2'], fit_font(s['q2'], 'ExtraBold', 92, CW), A, CX, 592, a, 'c', dy=(1 - a) * 30)
+    text(base, s['q1'], fit_font(s['q1'], 'ExtraBold', 92, CW), WHITE, CX, 560, a, 'c', dy=(1 - a) * 30)
+    text(base, s['q2'], fit_font(s['q2'], 'ExtraBold', 92, CW), A, CX, 672, a, 'c', dy=(1 - a) * 30)
     b = prog(t, 0.6)
     opts = s.get('options', [['BƏLİ', 'green'], ['XEYR', 'red']])
     for i, (lab, col) in enumerate(opts):
         x = CX - 395 + i * 430
         col = C(col)
-        paste(base, rrect(360, 128, 64, col + (40,), outline=col + (230,), width=4), (x, 790 + (1 - b) * 30), b)
-        text(base, lab, F('ExtraBold', 54), col, x + 180, 826 + (1 - b) * 30, b, 'c')
+        paste(base, rrect(360, 128, 64, col + (40,), outline=col + (230,), width=4), (x, 870 + (1 - b) * 30), b)
+        text(base, lab, F('ExtraBold', 54), col, x + 180, 906 + (1 - b) * 30, b, 'c')
     c = prog(t, 1.2)
-    text(base, s.get('line', 'Fikrini şərhdə yaz'), F('Bold', 50), WHITE, CX, 1010, c, 'c')
-    text(base, s.get('handle', '@asifi4884'), F('ExtraBold', 58), A, CX, 1088, c, 'c')
+    text(base, s.get('line', 'Fikrini şərhdə yaz'), F('Bold', 50), WHITE, CX, 1070, c, 'c')
+    text(base, s.get('handle', '@asifi4884'), F('ExtraBold', 58), A, CX, 1148, c, 'c')
 
 TYPES = {'hook': (sc_hook, 4.2), 'cards': (sc_cards, 5.0), 'bignum': (sc_bignum, 4.2), 'stats': (sc_stats, 5.0),
          'bars': (sc_bars, 5.5), 'compare': (sc_compare, 5.0), 'cta': (sc_cta, 4.2)}
-GLOWY = {'hook': 640, 'cards': 800, 'bignum': 760, 'stats': 760, 'bars': 900, 'compare': 760, 'cta': 800}
+GLOWY = {'hook': 820, 'cards': 800, 'bignum': 760, 'stats': 760, 'bars': 900, 'compare': 760, 'cta': 800}
 
 # ---------- audio ----------
 LEAD = 0.3

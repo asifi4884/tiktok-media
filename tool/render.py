@@ -374,9 +374,10 @@ def sc_compare(base, t, s, A):
     a = prog(t, 0.0)
     text(base, s['label'], fit_font(s['label'], 'Bold', 52, CW), GRAY, CX, 400, a, 'c')
     la = prog(t, 0.3, 0.5); ra = prog(t, 0.9, 0.5); pa = prog(t, 1.3, 0.5)
-    text(base, s['left']['num'], F('Black', 240), WHITE, CX - 250, 520, la, 'c')
+    fl = fit_font(s['left']['num'], 'Black', 240, 320); fr = fit_font(s['right']['num'], 'Black', 240, 320)
+    text(base, s['left']['num'], fl, WHITE, CX - 250, 520 + (240 - fl.size) * 0.7, la, 'c')
     text(base, '→', F('Bold', 150), GRAY, CX, 575, ra, 'c')
-    text(base, s['right']['num'], F('Black', 240), A, CX + 250, 520, pa, 'c', dy=(1 - pa) * -40)
+    text(base, s['right']['num'], fr, A, CX + 250, 520 + (240 - fr.size) * 0.7, pa, 'c', dy=(1 - pa) * -40)
     text(base, s['left']['cap'], F('Medium', 34), GRAY, CX - 250, 820, la, 'c')
     text(base, s['right']['cap'], F('Medium', 34), GRAY, CX + 250, 820, pa, 'c')
     if s.get('note'):

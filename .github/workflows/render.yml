@@ -24,7 +24,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-inter
-          pip install --quiet numpy pillow
+          pip install --quiet numpy pillow playwright
       - name: Render and publish
         env:
           ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}

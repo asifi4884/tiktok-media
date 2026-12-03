@@ -23,7 +23,10 @@ def run(job_path):
     json.dump(spec, open(sp, 'w'), ensure_ascii=False)
     out = os.path.join(work, 'out')
     final = os.path.join(work, 'final.mp4')
-    subprocess.run(['bash', os.path.join(TOOL, 'build.sh'), sp, out, final], check=True)
+    if spec.get('engine') == '3d':
+        subprocess.run(['bash', os.path.join(ROOT, 'tool3d', 'build3d.sh'), sp, out, final], check=True)
+    else:
+        subprocess.run(['bash', os.path.join(TOOL, 'build.sh'), sp, out, final], check=True)
     shutil.copy(final, os.path.join(ROOT, f))
     # cover for checking: previews/<name>.png (overwritten, last 7 days kept)
     os.makedirs(os.path.join(ROOT, 'previews'), exist_ok=True)

@@ -1,0 +1,56 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#07060d;font-family:Inter,"Inter Display",sans-serif;color:#f5f5f7}
+#bg{position:absolute;inset:0}
+#gl{position:absolute;inset:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0}
+#bar{position:absolute;left:0;top:0;width:1080px;height:8px;background:rgba(255,255,255,.12)}
+#bar i{display:block;height:8px;width:0}
+#kicker{position:absolute;left:60px;top:340px;height:56px;padding:0 26px 0 44px;border-radius:28px;font:700 28px/56px Inter;letter-spacing:.5px;
+ background:rgba(255,255,255,.10);border:2px solid rgba(255,255,255,.22);backdrop-filter:blur(14px)}
+#kicker:before{content:"";position:absolute;left:20px;top:23px;width:11px;height:11px;border-radius:6px;background:var(--a);box-shadow:0 0 12px var(--a)}
+#date{position:absolute;right:150px;top:355px;font:500 28px Inter;color:#a0a0aa}
+#src{position:absolute;left:62px;top:416px;font:400 25px Inter;color:#8a8a96}
+#steps{position:absolute;right:150px;top:424px;display:flex;gap:10px}
+#steps b{display:block;height:14px;width:14px;border-radius:7px;background:rgba(255,255,255,.22)}
+#stage{position:absolute;inset:0}
+.scene{position:absolute;inset:0;transform-origin:540px 860px}
+#cap{position:absolute;left:60px;width:870px;top:1250px;height:200px;display:flex;align-items:center;justify-content:center;text-align:center}
+#cap .ln{font:800 78px/1.12 Inter;letter-spacing:-1px;text-shadow:0 4px 0 rgba(0,0,0,.55),0 0 30px rgba(0,0,0,.75)}
+#cap .w{display:inline-block;margin:4px 2px;padding:0 14px;border-radius:16px;transform-origin:50% 80%}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.h1{position:absolute;left:60px;width:870px;font:800 76px/1.08 Inter;letter-spacing:-1.5px}
+.grad{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 0 22px color-mix(in srgb,var(--a) 55%,transparent))}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.06));border:2px solid rgba(255,255,255,.22);
+ backdrop-filter:blur(18px) saturate(140%);border-radius:30px;box-shadow:0 20px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.hook{position:absolute;left:40px;width:910px;top:1150px;text-align:center}
+.hook .l1,.hook .l2{display:block;font:900 104px/1.04 Inter;letter-spacing:-2.5px}
+.hook .w{display:inline-block;margin:0 12px}
+.card{position:absolute;left:60px;width:870px;height:170px;display:flex;flex-direction:column;justify-content:center;padding-left:78px}
+.card .dot{position:absolute;left:34px;top:34px;bottom:34px;width:10px;border-radius:5px}
+.card .t1{font:600 40px Inter;color:#b5b5c0}
+.card .t2{font:800 52px/1.1 Inter;margin-top:6px}
+.callout{position:absolute;padding:18px 28px;font:800 44px/1.05 Inter;white-space:nowrap}
+.callout small{display:block;font:600 30px Inter;color:#c8c8d2;margin-top:4px}
+.big{position:absolute;left:0;width:1010px;text-align:center;font:900 250px/1 Inter;letter-spacing:-8px}
+.lbl{position:absolute;left:60px;width:870px;text-align:center;font:700 54px Inter;color:#c0c0ca}
+.pill{position:absolute;left:50%;transform:translateX(-50%);padding:16px 40px;border-radius:50px;font:800 44px Inter;white-space:nowrap}
+.opt{position:absolute;width:360px;height:120px;border-radius:60px;font:900 54px/116px Inter;text-align:center}
+.bar3{position:absolute;bottom:0;width:210px;border-radius:20px 20px 8px 8px}
+</style></head>
+<body>
+<div id="bg"></div>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="ui">
+  <div id="bar"><i></i></div>
+  <div id="kicker"></div><div id="date"></div><div id="src"></div><div id="steps"></div>
+  <div id="stage"></div>
+  <div id="cap"></div>
+  <div id="flash"></div>
+</div>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module" src="./engine.js"></script>
+</body></html>

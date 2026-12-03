@@ -28,3 +28,13 @@ Narration tips: spell numbers as words in `say` ("doxsan doqquz dollar"), whole 
 (~70-90 words total). Each sentence <= ~80 characters.
 
 Build: `bash build.sh spec.json out final.mp4` -> final.mp4 + final_cover.png
+
+## Publishing (GitHub Actions — no key on the build machine)
+The ElevenLabs key lives only in the repo secret `ELEVENLABS_KEY`. Never write it to a file.
+1. Preview locally without a key: `python3 render.py spec.json out still IDX T file.png`
+   (speech length is estimated, so subtitle timing is approximate; layout is exact).
+2. Publish: write `jobs/<name>.json` = `{"file": "v/YYYYMMDD-<slot>-<slug>.mp4", "date": "YYYY-MM-DD",
+   "slot": "am"|"pm", "topic": "...", "spec": {...}}`, commit and push to main.
+3. The workflow `.github/workflows/render.yml` renders with the real voice, adds the video to `v/`,
+   the cover to `previews/`, updates `manifest.json` (drops videos older than 7 days), deletes the job
+   file and pushes. `git pull` until the video file exists (usually 4-8 min).

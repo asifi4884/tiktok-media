@@ -1,0 +1,44 @@
+name: Render video
+
+on:
+  push:
+    branches: [main]
+    paths: ['jobs/*.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter
+          pip install --quiet numpy pillow
+      - name: Render and publish
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: |
+          shopt -s nullglob
+          jobs=(jobs/*.json)
+          if [ ${#jobs[@]} -eq 0 ]; then echo "no jobs"; exit 0; fi
+          python3 tool/publish_job.py "${jobs[@]}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A v previews manifest.json jobs
+          git commit -qm "Publish video: ${jobs[*]}"
+          git push origin HEAD:main
+      - name: Rebuild GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

@@ -407,9 +407,17 @@ GLOWY = {'hook': 820, 'cards': 800, 'bignum': 760, 'stats': 760, 'bars': 900, 'c
 
 # ---------- audio ----------
 LEAD = 0.3
+def voice_key(cfg):
+    """ElevenLabs key: env ELEVENLABS_KEY (GitHub Actions secret) or the spec's key_file. None = preview mode."""
+    k = os.environ.get('ELEVENLABS_KEY', '').strip()
+    if k: return k
+    kf = cfg.get('key_file')
+    if kf and os.path.exists(kf): return open(kf).read().strip()
+    return None
+
 def tts(text_, path, cfg):
     if os.path.exists(path): return
-    key = open(cfg['key_file']).read().strip()
+    key = voice_key(cfg)
     body = json.dumps({'text': text_, 'model_id': cfg.get('model', 'eleven_v4'), 'language_code': 'az'}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{cfg['voice_id']}?output_format=mp3_44100_128",
                                  data=body, headers={'xi-api-key': key, 'Content-Type': 'application/json'})
@@ -426,8 +434,12 @@ def plan(spec, outdir):
     for i, s in enumerate(spec['scenes']):
         say = ' '.join(s['say'])
         ap = os.path.join(outdir, 'tts_' + hashlib.sha1((cfg['voice_id'] + say).encode()).hexdigest()[:12] + '.mp3')
-        tts(say, ap, cfg)
-        ad = adur(ap)
+        if voice_key(cfg) or os.path.exists(ap):
+            tts(say, ap, cfg); ad = adur(ap)
+        else:  # preview (no key): estimate speech length, only for still-image checks
+            ad = len(say) / 14.0
+            if len(sys.argv) > 3 and sys.argv[3] != 'still':
+                sys.exit('No ElevenLabs key (set ELEVENLABS_KEY): only "still" previews work without it')
         dur = max(TYPES[s['type']][1], LEAD + ad + 0.55)
         cs = [c for p in s['say'] for c in sub_chunks(p)]
         tot = sum(len(c) for c in cs); acc = 0; sch = []

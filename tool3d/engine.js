@@ -102,6 +102,7 @@ function paintScreen(t, cfg) {
     if (cfg.small) { sx.font = '900 84px Inter'; sx.fillStyle = HL; sx.fillText(cfg.small, 300, 830); }
     sx.globalAlpha = 1;
   }
+  if (cfg.ui) drawUI(cfg.ui);
   const iw = cfg.islandW ?? 180, ih = cfg.islandH ?? 52;
   if (cfg.islandGhost) { sx.strokeStyle = 'rgba(255,255,255,.75)'; sx.setLineDash([12, 10]); sx.lineWidth = 4;
     sx.beginPath(); sx.roundRect(210, 34, 180, 52, 26); sx.stroke(); sx.setLineDash([]); }
@@ -111,6 +112,40 @@ function paintScreen(t, cfg) {
     sx.beginPath(); sx.arc(300, 250, 56, 0, Math.PI * 2); sx.stroke();
     sx.beginPath(); sx.moveTo(260, 210); sx.lineTo(340, 290); sx.stroke(); sx.globalAlpha = 1;
   }
+}
+// "how-to" screen: a header and a list of rows; one row is tapped (hl) and may switch a toggle on.
+// ui = {header, items: [{t, toggle?: bool, value?: str}], hl: index, tap: 0..1 (tap progress), on: 0..1 (toggle progress)}
+function drawUI(ui) {
+  sx.fillStyle = '#0b0b10'; sx.fillRect(0, 0, 600, 1240);
+  sx.textAlign = 'left'; sx.fillStyle = '#fff'; sx.font = '800 58px Inter';
+  sx.fillText(ui.header || '', 36, 190);
+  if (ui.path) { sx.font = '600 30px Inter'; sx.fillStyle = '#9a9aa6'; sx.fillText(ui.path, 36, 132); }
+  const items = ui.items || [], rh = 118, y0 = 240, x0 = 24, w = 552;
+  sx.fillStyle = '#1c1c24'; sx.beginPath(); sx.roundRect(x0, y0, w, rh * items.length, 34); sx.fill();
+  items.forEach((it, k) => {
+    const y = y0 + k * rh, hl = k === ui.hl;
+    if (hl) { const a = ui.tap ?? 1;
+      sx.fillStyle = `rgba(255,214,10,${0.18 + 0.22 * a})`; sx.beginPath(); sx.roundRect(x0 + 6, y + 6, w - 12, rh - 12, 28); sx.fill();
+      sx.strokeStyle = HL; sx.lineWidth = 5; sx.beginPath(); sx.roundRect(x0 + 6, y + 6, w - 12, rh - 12, 28); sx.stroke(); }
+    if (k > 0 && !hl && k - 1 !== ui.hl) { sx.fillStyle = 'rgba(255,255,255,.08)'; sx.fillRect(x0 + 30, y, w - 60, 2); }
+    sx.fillStyle = '#fff'; sx.font = (hl ? '800 ' : '600 ') + '44px Inter'; sx.textAlign = 'left';
+    sx.fillText(it.t, x0 + 34, y + rh / 2 + 15);
+    if (it.toggle) {
+      const on = hl ? (ui.on ?? 0) : (it.on ? 1 : 0), tx = x0 + w - 140, ty = y + rh / 2 - 30;
+      sx.fillStyle = on > 0.5 ? '#30d158' : '#3a3a44'; sx.beginPath(); sx.roundRect(tx, ty, 104, 60, 30); sx.fill();
+      sx.fillStyle = '#fff'; sx.beginPath(); sx.arc(tx + 30 + 44 * on, ty + 30, 25, 0, Math.PI * 2); sx.fill();
+    } else {
+      sx.textAlign = 'right'; sx.fillStyle = '#8a8a96'; sx.font = '600 40px Inter';
+      sx.fillText((it.value ? it.value + '  ' : '') + '›', x0 + w - 30, y + rh / 2 + 14);
+    }
+  });
+  if (ui.hl != null && ui.tap != null && ui.tap > 0 && ui.tap < 1) { // tap ripple
+    const y = y0 + ui.hl * rh + rh / 2, r = 30 + 90 * ui.tap;
+    sx.strokeStyle = `rgba(255,255,255,${1 - ui.tap})`; sx.lineWidth = 8; sx.beginPath(); sx.arc(x0 + w - 120, y, r, 0, Math.PI * 2); sx.stroke();
+    sx.fillStyle = `rgba(255,255,255,${0.7 * (1 - ui.tap)})`; sx.beginPath(); sx.arc(x0 + w - 120, y, 34, 0, Math.PI * 2); sx.fill();
+  }
+  if (ui.note) { sx.textAlign = 'center'; sx.fillStyle = HL; sx.font = '800 40px Inter'; sx.fillText(ui.note, 300, y0 + rh * items.length + 80); }
+  sx.textAlign = 'left';
 }
 const stex = new THREE.CanvasTexture(sc); stex.colorSpace = THREE.SRGBColorSpace;
 
@@ -181,6 +216,8 @@ const POSES = {
   island: t => { const s = 1.6; return { x: wx(CXp), y: wy(770) - 1.36 * s, z: 0, s, rx: -0.12, ry: 0.08 * Math.sin(t * 0.6), rz: 0 }; },
   // back with the camera
   back: t => ({ x: wx(CXp), y: band(0.5, 640, 1215), z: 0, s: 0.5, rx: 0.1, ry: Math.PI + 0.3 * Math.sin(t * 0.7), rz: 0 }),
+  // big and readable screen for how-to steps (bottom of the phone may pass under the captions)
+  screen: t => ({ x: wx(CXp), y: wy(962), z: 0, s: 0.72, rx: 0.04, ry: 0.1 * Math.sin(t * 0.6), rz: 0 }), // 575..1348 px, rows in the top half
   // slow full spin
   spin: t => ({ x: wx(CXp), y: band(0.5, 640, 1215), z: 0, s: 0.5, rx: 0.1, ry: t * 0.9, rz: 0 }),
 };
@@ -264,7 +301,10 @@ B.phone3d = (s, i) => {
     pose: t => POSES[focus](t),
     screen(t) {
       const o = {};
-      if (s.screen) { o.big = s.screen.big; o.small = s.screen.small; o.bigA = prog(t, 0.5, 0.5); }
+      if (s.screen && s.screen.ui) { const u = s.screen.ui, tt = u.tap_at ?? 1.0;
+        o.ui = Object.assign({}, u, { tap: t < tt ? 0 : clamp((t - tt) / 0.6), on: eIO((t - tt - 0.15) / 0.35) });
+        if (t < tt) o.ui.hl = u.hl_before ?? null; }
+      else if (s.screen) { o.big = s.screen.big; o.small = s.screen.small; o.bigA = prog(t, 0.5, 0.5); }
       if (fx === 'island') { const k = eIO((t - 0.9) / 1.2); o.islandW = lerp(180, 96, k); o.islandH = lerp(52, 40, k); o.islandGhost = k > 0.05; }
       if (fx === 'udc' || s.udc) o.noUdc = prog(t, 0.6, 0.4);
       return o;

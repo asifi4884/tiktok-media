@@ -10,6 +10,10 @@ Full example: tool3d/example_spec3d.json (copy its structure).
 - Total 25-35 s, 55-80 words of narration. Short sentences. Something new on screen every 2-3 s.
 - Keep a promised payoff for the last fact scene ("Ən maraqlısı isə: ..."), then the cta.
 - cta: a question people will argue about in comments (BƏLİ/XEYR or two options).
+- ALWAYS end with the `engage` scene (after the cta), exactly as in the examples: follow / like / save / share
+  buttons are tapped as the narration says them. Its `say` must contain the words izlə, bəyən, yadda saxla, paylaş
+  in that order (standard: "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!").
+- With the engage scene the video is 30-40 s: keep the news part to 50-70 words.
 - SHOW WHAT YOU SAY: every fact scene should be a `phone3d` scene whose visual matches the narration
   (see focus/fx/screen below). Use cards/stats/bars/bignum/compare only when the phone cannot show it.
 
@@ -22,7 +26,7 @@ Full example: tool3d/example_spec3d.json (copy its structure).
 ## Scene types (every scene: `type`, `say` [sentences], optional `source` short name shown on screen)
 - `hook`: `title1` (white), `title2` (gradient). Phone flies in spinning. No captions.
 - `phone3d`: `title` (white), optional `title2` (gradient), plus:
-  - `focus`: `right` (phone right, callouts left — use with callouts) | `front` (centred, big) | `corner` (close-up of the
+  - `focus`: `screen` (large readable screen, for `screen.ui` how-to steps) | `right` (phone right, callouts left — use with callouts) | `front` (centred, big) | `corner` (close-up of the
     frame/bezel) | `island` (close-up of the top of the screen) | `back` (camera side) | `spin` (slow spin)
   - `fx`: `edges` (edges glow — curved/edge-to-edge display, frame, design) | `bezel` (frame glow; use with `measure`)
     | `island` (Dynamic Island shrinks, old size dashed)
@@ -38,6 +42,17 @@ Full example: tool3d/example_spec3d.json (copy its structure).
 - `bars`: `title`, `subtitle`, `bars` 2-3 × {label, lo, hi, value, color}, `badge`
 - `compare`: `label`, `left` {num, cap}, `right` {num, cap}, `note` {t1, t2}
 - `cta`: `q1`, `q2`, optional `options` [["BƏLİ","green"],["XEYR","red"]], `handle` "@asifi4884". No captions.
+- `engage`: `title` "Faydalı idi?", `title2` "Dəstək ol!", `handle` "@asifi4884", `say` as above. Always last.
+
+## "Bilirdinmi?" how-to videos (kicker "BİLİRDİNMİ?") — example: tool3d/example_tip3d.json
+Goal: the viewer can do it themselves while watching. Hook = the surprising result ("iPhone-un arxası gizli düymədir!").
+Then ONE scene per tap/step: `phone3d` with `focus` "screen", `title` "1-ci addım" / "2-ci addım" … (no title2), and
+`screen.ui` = {"path": "‹ <previous screen>", "header": <screen name>, "items": [{"t": ...}, {"t": ..., "value": "Off"},
+{"t": ..., "toggle": true}], "hl": <index of the row to tap>, optional "note": "Hazırdır!" on the last step}.
+Use the REAL menu names exactly as on an English-language iPhone (Settings, Accessibility, …) and the real order of
+the path; show 3-5 rows around the target row (rows must exist on that screen). The row is tapped about 1 s into the
+scene (a toggle row switches on). Narration names each step in Azerbaijani + the English menu name. Verify the path on
+support.apple.com for the current iOS version. Then cta ("Bunu bilirdin?" BİLİRDİM / YOX) and the engage scene.
 
 ## Layout (enforced by the engine; keep texts short so it holds)
 Header 340-460 px, content 470-1215 px, captions 1250-1450 px. Nothing important below 1460 px or in the right

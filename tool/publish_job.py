@@ -13,7 +13,7 @@ TOOL = os.path.join(ROOT, 'tool')
 def run(job_path):
     job = json.load(open(job_path))
     f = job['file']
-    if not re.fullmatch(r'v/\d{8}-(am|pm|noon|sample)-[a-z0-9-]+\.mp4', f):
+    if not re.fullmatch(r'v/\d{8}-(am|pm|noon|tip|sample)-[a-z0-9-]+\.mp4', f):
         sys.exit(f'bad file name: {f}')
     work = os.path.join('/tmp', 'build-' + os.path.basename(job_path)[:-5])
     os.makedirs(work, exist_ok=True)

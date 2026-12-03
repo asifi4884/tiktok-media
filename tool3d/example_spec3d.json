@@ -1,0 +1,25 @@
+{
+  "engine": "3d",
+  "date": "3 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "accent": "purple",
+  "cover_time": 1.5,
+  "voice": {"voice_id": "ZQJv3hwvRAIC7fvWZ1Qr", "model": "eleven_v4"},
+  "keywords": ["şayiə", "sərhədsiz", "kiçiləcək", "payızını", "güzəştə", "millimetrə", "dörd"],
+  "scenes": [
+    {"type": "hook", "title1": "20 illik iPhone", "title2": "planı pozuldu?", "source": "MacRumors",
+     "say": ["Apple iyirminci ildönümü iPhone-unda güzəştə gedir? Ən maraqlısı sonda."]},
+    {"type": "phone3d", "focus": "right", "fx": "edges", "title": "Tam sərhədsiz?", "title2": "Ehtimalı azdır", "source": "MacRumors, yeux1122",
+     "callouts": [{"t": "4 tərəfə əyilmə", "s": "planda qalır", "anchor": "edgeL", "y": 760},
+                  {"t": "Səbəb:", "s": "xərc və istehsal", "color": "orange", "anchor": "bottom", "y": 960}],
+     "say": ["Koreya mənbələrinə görə, tam sərhədsiz ekran ehtimalı azdır, səbəb xərcdir.", "Amma ekran yenə dörd tərəfə əyiləcək."]},
+    {"type": "phone3d", "focus": "corner", "fx": "bezel", "measure": "~1 mm", "title": "Çərçivə:", "title2": "cəmi ~1 mm (şayiə)", "source": "MacRumors, Ice Universe",
+     "say": ["Çərçivə isə cəmi bir millimetrə yaxın olacaq.", "Önündən demək olar görünməyəcək."]},
+    {"type": "phone3d", "focus": "island", "fx": "island", "udc": true, "title": "Dynamic Island", "title2": "qalır, amma kiçilir", "source": "MacRumors, Ross Young",
+     "say": ["Ekranaltı kamera da gəlmir.", "Əvəzinə Dynamic Island sadəcə kiçiləcək."]},
+    {"type": "phone3d", "focus": "front", "screen": {"big": "2027", "small": "PAYIZ"}, "title": "Nə vaxt?", "source": "MacRumors",
+     "say": ["Ən maraqlısı isə: bu telefonu görmək üçün iki min iyirmi yeddinin payızını gözləməliyik."]},
+    {"type": "cta", "q1": "Sərhədsiz ekran", "q2": "sənə vacibdir?", "handle": "@asifi4884",
+     "say": ["Sənin üçün sərhədsiz ekran vacibdir?", "Şərhdə yaz!"]}
+  ]
+}

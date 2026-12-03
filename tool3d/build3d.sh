@@ -23,5 +23,5 @@ ffmpeg -y -loglevel error -i "$OUT/voice.wav" -i "$OUT/bed.wav" -i "$OUT/sfx.wav
  -map "[a]" -ar 44100 "$OUT/mix.wav"
 ffmpeg -y -loglevel error -i "$OUT/vj.mp4" -i "$OUT/mix.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart "$FINAL.part.mp4"
 mv "$FINAL.part.mp4" "$FINAL"
-python3 "$HERE/render3d.py" "$SPEC" "$OUT" still "${COVER_T:-2.4}" "${FINAL%.mp4}_cover.png"
+python3 "$HERE/render3d.py" "$SPEC" "$OUT" still "$(python3 -c "import json; print(json.load(open('$SPEC')).get('cover_time', 1.5))")" "${FINAL%.mp4}_cover.png"
 ffprobe -v error -show_entries format=duration -of csv=p=0 "$FINAL"

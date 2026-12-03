@@ -14,7 +14,7 @@ import render as R2  # reuse tts(), adur(), voice_key()
 
 FPS, W, H = 30, 1080, 1920
 LEAD = 0.25
-MIN = {'hook': 3.2, 'cards': 4.0, 'bignum': 3.4, 'stats': 4.0, 'bars': 4.5, 'compare': 4.2, 'cta': 3.6, 'phone3d': 4.0}
+MIN = {'hook': 3.2, 'cards': 4.0, 'bignum': 3.4, 'stats': 4.0, 'bars': 4.5, 'compare': 4.2, 'cta': 3.6, 'phone3d': 4.0, 'engage': 4.6}
 
 
 def plan(spec, outdir, need_audio):

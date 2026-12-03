@@ -167,7 +167,7 @@ scene.add(new THREE.Points(pgeo, new THREE.PointsMaterial({ size: 0.07, map: new
 
 // ---------- poses (all keep the phone inside the content band 480..1215 px unless zoomed) ----------
 // a pose places the phone: x,y in world units, s = scale (1 = 3.0 units tall), rx/ry/rz rotation
-const POSE_OFF = { x: 4.6, y: 3.6, z: -6, s: 0.4, rx: 0.4, ry: 5.5, rz: 0.6 };
+const POSE_OFF = { x: 0, y: 0.4, z: -32, s: 0.45, rx: 0.3, ry: 6.5, rz: 0.4 }; // recedes into the distance
 function band(s, topPx, botPx) { // centre y so the phone (height 3*s) sits centred between two pixel rows
   return wy((topPx + botPx) / 2); }
 const POSES = {
@@ -404,6 +404,78 @@ B.cta = (s, i) => {
   };
 };
 
+// engage: animated follow / like / save / share buttons, each "tapped" when the narration says it.
+// s.buttons (optional) = subset/order of ["follow","like","save","share"]; s.taps = word stems that trigger each tap.
+const ICON = {
+  follow: '<circle cx="46" cy="34" r="15"/><path d="M18 82 C18 58 74 58 74 82 Z"/>',
+  like: '<path d="M50 84 C20 63 12 45 20 32 C28 19 45 21 50 34 C55 21 72 19 80 32 C88 45 80 63 50 84 Z"/>',
+  save: '<path d="M30 16 H70 V86 L50 69 L30 86 Z"/>',
+  share: '<path d="M56 18 L88 48 L56 78 V62 C38 62 24 68 12 84 C16 58 32 42 56 38 Z"/>',
+};
+const BTN = { follow: ['İzlə', '#ff3b8d'], like: ['Bəyən', '#ff453a'], save: ['Yadda saxla', '#ffd60a'], share: ['Paylaş', '#30d158'] };
+B.engage = (s, i) => {
+  const e = el('div', 'scene');
+  const h = titleEl({ title: s.title || 'Faydalı idi?', title2: s.title2 || 'Dəstək ol!' }, e);
+  h.style.textAlign = 'center';
+  const keys = s.buttons || ['follow', 'like', 'save', 'share'];
+  const stems = s.taps || { follow: 'izlə', like: 'bəyən', save: 'yadda', share: 'paylaş' };
+  const n = keys.length, bw = 176, gap = 36, x0 = CXp - (n * bw + (n - 1) * gap) / 2, y0 = 760;
+  const svg = sv('svg', { width: W, height: H, style: 'position:absolute;left:0;top:0;overflow:visible' }, e);
+  const bs = keys.map((k, j) => {
+    const x = x0 + j * (bw + gap), c = BTN[k][1];
+    const g = sv('g', {}, svg);
+    const ripple = sv('circle', { cx: x + bw / 2, cy: y0 + bw / 2, r: bw / 2, fill: 'none', stroke: c, 'stroke-width': 6 }, svg);
+    const disc = sv('circle', { cx: x + bw / 2, cy: y0 + bw / 2, r: bw / 2 - 2, fill: 'rgba(255,255,255,.10)', stroke: 'rgba(255,255,255,.3)', 'stroke-width': 3 }, g);
+    const ic = sv('g', { transform: `translate(${x + bw / 2 - 45},${y0 + bw / 2 - 45}) scale(0.9)`, fill: 'none', stroke: '#fff', 'stroke-width': 7, 'stroke-linejoin': 'round' }, g);
+    ic.innerHTML = ICON[k];
+    let badge = null;
+    if (k === 'follow') { badge = sv('g', {}, g);
+      sv('circle', { cx: x + bw / 2 + 34, cy: y0 + bw / 2 + 34, r: 24, fill: c, stroke: '#fff', 'stroke-width': 4 }, badge);
+      badge.mark = sv('path', { d: `M${x + bw / 2 + 22} ${y0 + bw / 2 + 34} h24 M${x + bw / 2 + 34} ${y0 + bw / 2 + 22} v24`, stroke: '#fff', 'stroke-width': 6, 'stroke-linecap': 'round', fill: 'none' }, badge); }
+    const burst = k === 'like' ? [0, 1, 2, 3, 4, 5].map(q => { const p = sv('path', { d: 'M0 8 C-8 2 -9 -5 -4 -8 C-1 -10 0 -7 0 -5 C0 -7 1 -10 4 -8 C9 -5 8 2 0 8 Z', fill: c }, svg); p.ang = -Math.PI / 2 + (q - 2.5) * 0.45; return p; }) : [];
+    const lb = el('div', 'lbl', BTN[k][0], e); setS(lb, { left: (x - 30) + 'px', width: (bw + 60) + 'px', top: (y0 + bw + 18) + 'px', fontSize: '34px', fontWeight: '800' });
+    return { k, x, c, g, disc, ic, badge, ripple, burst, lb, cx: x + bw / 2, cy: y0 + bw / 2 };
+  });
+  const hd = el('div', 'lbl grad', esc(s.handle || '@asifi4884'), e); setS(hd, { top: '1075px', font: '900 64px Inter' });
+  const finger = sv('circle', { r: 34, fill: 'rgba(255,255,255,.85)', stroke: 'rgba(0,0,0,.25)', 'stroke-width': 4 }, svg);
+  let taps = null;
+  return {
+    el: e, caps: true,
+    update(t, dur) {
+      if (!taps) { // tap times from the caption word timing (fallback: evenly spread)
+        const ws = (CAPS[i] || []).flat();
+        taps = bs.map((b, j) => { const st = stems[b.k]; const w = ws.find(x => x.w.toLowerCase().replace(/[.,!?]/g, '').startsWith(st));
+          return w ? w.st + 0.1 : TIM[i].lead + (TIM[i].ad || dur) * (j + 0.5) / n; });
+      }
+      inAnim(h, prog(t, 0, 0.45), 30); inAnim(hd, prog(t, 0.5), 20);
+      let fx = null, fy = null, fa = 0;
+      bs.forEach((b, j) => {
+        const a = prog(t, 0.15 + j * 0.08, 0.35);
+        b.g.style.opacity = a; b.lb.style.opacity = a;
+        const tt = t - taps[j], on = tt >= 0;
+        // press: shrink, then pop
+        const sc = tt < -0.12 ? 1 : tt < 0 ? lerp(1, 0.82, (tt + 0.12) / 0.12) : lerp(1.28, 1, eOut(tt / 0.35));
+        b.g.setAttribute('transform', `translate(${b.cx},${b.cy}) scale(${lerp(0.5, 1, eBack((t - 0.15 - j * 0.08) / 0.4)) * sc}) translate(${-b.cx},${-b.cy})`);
+        b.ic.setAttribute('fill', on ? b.c : 'none'); b.ic.setAttribute('stroke', on ? b.c : '#fff');
+        b.disc.setAttribute('fill', on ? b.c + '33' : 'rgba(255,255,255,.10)'); b.disc.setAttribute('stroke', on ? b.c : 'rgba(255,255,255,.3)');
+        b.lb.style.color = on ? b.c : '#c0c0ca';
+        if (b.badge) b.badge.mark.setAttribute('d', on
+          ? `M${b.cx + 22} ${b.cy + 34} l8 8 l14 -16` : `M${b.cx + 22} ${b.cy + 34} h24 M${b.cx + 34} ${b.cy + 22} v24`);
+        const rp = clamp(tt / 0.5); b.ripple.setAttribute('r', 88 + 70 * rp); b.ripple.style.opacity = on ? (1 - rp) * 0.9 : 0;
+        b.burst.forEach((p, q) => { const bt = clamp(tt / 0.9), d = 60 + 170 * eOut(bt);
+          p.setAttribute('transform', `translate(${b.cx + Math.cos(p.ang) * d},${b.cy + Math.sin(p.ang) * d}) scale(${2.2 * (1 - bt * 0.5)}) rotate(${(q - 2.5) * 12})`);
+          p.style.opacity = on && bt < 1 ? 1 - bt : 0; });
+        // finger travels to the next button just before its tap
+        if (tt > -0.45 && tt < 0.25 && fx == null) { const k = clamp((tt + 0.45) / 0.3); const pb = bs[j - 1] || { cx: b.cx, cy: b.cy + 220 };
+          fx = lerp(pb.cx, b.cx, eIO(k)) + 18; fy = lerp(pb.cy, b.cy, eIO(k)) + 26 + (tt > -0.12 && tt < 0.05 ? 0 : 6); fa = tt < 0.15 ? 1 : 1 - (tt - 0.15) / 0.1; }
+      });
+      if (fx != null) { finger.setAttribute('cx', fx); finger.setAttribute('cy', fy); finger.setAttribute('r', t > 0 ? 30 : 34); finger.style.opacity = fa; }
+      else finger.style.opacity = 0;
+    },
+    pose: () => null, screen: () => ({}), fx: () => ({ edge: 0 })
+  };
+};
+
 // ---------- build scenes ----------
 const SC = SPEC.scenes.map((s, i) => { const b = (B[s.type] || B.cards)(s, i); b.el.style.display = 'none'; $('stage').appendChild(b.el); return b; });
 
@@ -461,6 +533,7 @@ window.renderAt = function (t) {
   let P = poseOf(i, lt);
   if (i > 0 && lt < 0.75) P = mixPose(poseOf(i - 1, TIM[i - 1].dur), P, eIO(lt / 0.75));
   phone.position.set(P.x, P.y, P.z); phone.scale.setScalar(P.s); phone.rotation.set(P.rx, P.ry, P.rz);
+  phone.visible = P.z > -28;
   phone.updateMatrixWorld(true);
   // chrome
   $('bar').firstElementChild.style.width = (W * t / total) + 'px';

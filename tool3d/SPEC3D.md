@@ -7,7 +7,7 @@ Full example: tool3d/example_spec3d.json (copy its structure).
 ## Goal: views
 - HOOK in the first 1.5 s: one short shocking/curious question in `say` (one sentence, max ~8 words) plus a teaser
   ("Ən maraqlısı sonda."). title1/title2 <= 18 chars each; the hook frame at `cover_time` (1.5) is the TikTok cover.
-- Total 25-35 s, 55-80 words of narration. Short sentences. Something new on screen every 2-3 s.
+- Total 30-40 s including the engage ending (50-70 words before it). Short sentences. Something new on screen every 2-3 s.
 - Keep a promised payoff for the last fact scene ("Ən maraqlısı isə: ..."), then the cta.
 - cta: a question people will argue about in comments (BƏLİ/XEYR or two options).
 - ALWAYS end with the `engage` scene (after the cta), exactly as in the examples: follow / like / save / share

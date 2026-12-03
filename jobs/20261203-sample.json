@@ -1,0 +1,129 @@
+{
+ "file": "v/20261203-sample-glass-iphone20pro.mp4",
+ "date": "2026-12-03",
+ "slot": "sample",
+ "topic": "NÜMUNƏ (glass üslubu): iPhone 20 Pro dizayn şayiəsi — paylaşılmayıb",
+ "spec": {
+  "date": "3 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "accent": "purple",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4",
+   "key_file": "el.key"
+  },
+  "cover_time": 2.6,
+  "scenes": [
+   {
+    "type": "hook",
+    "accent": "purple",
+    "device": "phone",
+    "effect": "glow",
+    "wall": "warm",
+    "title1": "iPhone 20 Pro",
+    "title2": "sərhədsiz olmayacaq?",
+    "source": "MacRumors",
+    "say": [
+     "İyirminci ildönümü iPhone-u gözlənildiyi qədər radikal olmaya bilər.",
+     "Bu, hələlik şayiədir."
+    ]
+   },
+   {
+    "type": "cards",
+    "heading": "Yeni şayiə",
+    "source": "MacRumors, yeux1122",
+    "items": [
+     {
+      "color": "red",
+      "t1": "Tam sərhədsiz ekran",
+      "t2": "ehtimalı azdır"
+     },
+     {
+      "color": "orange",
+      "t1": "Səbəb:",
+      "t2": "xərc və istehsal"
+     },
+     {
+      "color": "blue",
+      "t1": "Amma ekran",
+      "t2": "4 tərəfdən əyiləcək"
+     }
+    ],
+    "say": [
+     "Koreya mənbələrinə görə, tam sərhədsiz ekran ehtimalı azdır.",
+     "Səbəb yüksək xərc və istehsal problemləridir.",
+     "Amma ekran dörd tərəfdən əyiləcək."
+    ]
+   },
+   {
+    "type": "bignum",
+    "accent": "teal",
+    "label": "Çərçivə qalınlığı",
+    "number": 1,
+    "prefix": "~",
+    "suffix": " mm",
+    "pill": "şayiə: Ice Universe",
+    "source": "MacRumors",
+    "say": [
+     "Başqa bir şayiəyə görə, kənarlar təxminən bir millimetr olacaq.",
+     "Önündən baxanda demək olar ki, görünməyəcək."
+    ]
+   },
+   {
+    "type": "stats",
+    "accent": "purple",
+    "heading1": "Dynamic Island",
+    "heading2": "kiçilir",
+    "visual": "arrow",
+    "source": "MacRumors, Ross Young",
+    "stats": [
+     {
+      "big": "Kiçilir",
+      "small": "Dynamic Island qalır"
+     },
+     {
+      "big": "Yox",
+      "small": "ekranaltı kamera hələ ki",
+      "color": "red"
+     }
+    ],
+    "say": [
+     "Ekranaltı kamera əvəzinə kiçilmiş Dynamic Island daha real görünür."
+    ]
+   },
+   {
+    "type": "bignum",
+    "accent": "purple",
+    "label": "Gözlənilən təqdimat",
+    "number": 2027,
+    "pill": "payız",
+    "source": "MacRumors",
+    "say": [
+     "Telefonun iki min iyirmi yeddinci ilin payızında təqdim olunacağı gözlənilir."
+    ]
+   },
+   {
+    "type": "cta",
+    "q1": "Sərhədsiz ekran",
+    "q2": "sənə vacibdir?",
+    "options": [
+     [
+      "BƏLİ",
+      "green"
+     ],
+     [
+      "XEYR",
+      "red"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Bəs sənin üçün sərhədsiz ekran vacibdir?",
+     "Fikrini şərhdə yaz və iPhone xəbərləri üçün izlə."
+    ],
+    "accent": "purple"
+   }
+  ],
+  "style": "glass"
+ }
+}

@@ -74,6 +74,79 @@ def glow_bg(color, cy):
         _glow[k] = g.filter(ImageFilter.GaussianBlur(220)).convert('RGBA')
     return _glow[k]
 
+# ---------- "glass" style (spec "style": "glass"): moving aurora background + frosted-glass panels ----------
+STYLE = {'glass': False, 'idx': 0, 'n': 1, 'blur': None}
+GRAD2 = {(255, 69, 58): (255, 55, 150), (255, 159, 10): (255, 70, 140), (10, 132, 255): (175, 82, 255),
+         (48, 209, 88): (40, 200, 210), (191, 90, 242): (255, 70, 170), (100, 210, 255): (120, 110, 255)}
+def acc2(A): return GRAD2.get(tuple(A), (255, 70, 170))
+
+_blob = {}
+def blob(col, r, alpha):
+    k = (col, r, alpha)
+    if k not in _blob:
+        # radial falloff computed directly (no clipped blur edges)
+        s = int(r * 3.2); q = 4
+        sm = Image.radial_gradient('L').resize((s // q, s // q), Image.BILINEAR)
+        lut = [int(alpha * max(0.0, 1 - (v / 255 * 1.6) ** 1.0) ** 2.2) for v in range(256)]
+        A_ = sm.point(lut).resize((s, s), Image.BICUBIC).filter(ImageFilter.GaussianBlur(4))
+        L = Image.new('RGBA', (s, s), col + (0,)); L.putalpha(A_)
+        _blob[k] = L
+    return _blob[k]
+
+def aurora(gt, A):
+    """Dark base with three soft colour blobs drifting slowly (continuous across scenes)."""
+    base = Image.new('RGBA', (W, H), (8, 6, 16, 255))
+    B2 = acc2(A)
+    deep = tuple(int(c * 0.55) for c in A)
+    for col, r, al, cx, cy, ax, ay, sp, ph in (
+            (deep, 700, 190, 0.10, 0.22, 0.10, 0.06, 0.21, 0.0),
+            (B2, 640, 175, 0.98, 0.70, 0.08, 0.07, 0.17, 1.7),
+            (A, 560, 160, 0.40, 1.00, 0.12, 0.04, 0.25, 3.1)):
+        x = W * (cx + ax * math.sin(gt * sp + ph)); y = H * (cy + ay * math.cos(gt * sp * 0.8 + ph))
+        L = blob(col, r, al)
+        base.alpha_composite(L, dest=(int(x - L.width / 2), int(y - L.height / 2)))
+    return base
+
+def blurred(bg):
+    sm = bg.resize((W // 6, H // 6), Image.BILINEAR).filter(ImageFilter.GaussianBlur(6))
+    return sm.resize((W, H), Image.BILINEAR)
+
+def glass_panel(base, x, y, w, h, r, a=1.0, tint=(255, 255, 255), strength=1.0):
+    """Frosted glass: blurred background, light tint, thin bright edge, top sheen."""
+    if a <= 0.003: return
+    x, y, w, h = int(round(x)), int(round(y)), max(int(w), 2), max(int(h), 2)
+    src = STYLE['blur'] if STYLE['blur'] is not None else base
+    P = src.crop((x, y, x + w, y + h)).convert('RGBA')
+    P.alpha_composite(Image.new('RGBA', (w, h), tint + (int(22 * strength),)))
+    sheen = Image.new('L', (1, h))
+    for j in range(h): sheen.putpixel((0, j), int(26 * strength * max(0, 1 - j / (h * 0.55))))
+    P.alpha_composite(Image.merge('RGBA', [Image.new('L', (w, h), 255)] * 3 + [sheen.resize((w, h))]))
+    m = Image.new('L', (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), r, fill=255)
+    P.putalpha(m)
+    ImageDraw.Draw(P).rounded_rectangle((0, 0, w - 1, h - 1), r, outline=(255, 255, 255, 70), width=2)
+    paste(base, P, (x, y), a)
+
+def card(base, x, y, w, h, r, a=1.0):
+    if STYLE['glass']: glass_panel(base, x, y, w, h, r, a)
+    else: paste(base, rrect(w, h, r, CARD + (255,)), (x, y), a)
+
+def gtext(base, txt, font, A, x, y, a=1.0, anchor='l', dy=0):
+    """Accent text; in glass style a horizontal gradient accent -> second colour with a soft glow."""
+    if not STYLE['glass']: return text(base, txt, font, A, x, y, a, anchor, dy)
+    bb = font.getbbox(txt); w, h = bb[2] - bb[0] + 6, bb[3] - bb[1] + 6
+    M = Image.new('L', (w, h), 0); ImageDraw.Draw(M).text((-bb[0] + 3, -bb[1] + 3), txt, font=font, fill=255)
+    g = Image.linear_gradient('L').rotate(90).resize((w, h))
+    G = Image.composite(Image.new('RGB', (w, h), acc2(A)), Image.new('RGB', (w, h), tuple(A)), g).convert('RGBA')
+    G.putalpha(M)
+    pad = 30
+    GL = Image.new('RGBA', (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
+    GL.paste(Image.new('RGBA', (w, h), tuple(A) + (150,)), (pad, pad), M)
+    GL = GL.filter(ImageFilter.GaussianBlur(16))
+    if anchor == 'c': x -= w / 2
+    elif anchor == 'r': x -= w
+    paste(base, GL, (x - pad, y + bb[1] - 3 + dy - pad), a * 0.8)
+    paste(base, G, (x, y + bb[1] - 3 + dy), a)
+
 _wall = {}
 def wallpaper(w, h, key='warm'):
     k = (int(w), int(h), key)
@@ -221,7 +294,34 @@ def draw_conveyor(base, t, y, a, reduce=True):
         draw_phone(base, x + 30, y + 75, 140, a * fade * (0.25 if gone else 1), wall='cool', dim=0.5 if gone else 0)
 
 # ---------- chrome & subtitles ----------
+def chrome_glass(base, gt, total, spec, src, accent):
+    d = ImageDraw.Draw(base)
+    d.rectangle((0, 0, W, 8), fill=(255, 255, 255, 30))
+    pw = int(W * gt / total)
+    if pw > 0:
+        g = Image.linear_gradient('L').rotate(90).resize((max(pw, 1), 8))
+        bar = Image.composite(Image.new('RGB', g.size, acc2(accent)), Image.new('RGB', g.size, tuple(accent)), g)
+        base.paste(bar, (0, 0))
+    pill = spec.get('kicker', 'iPHONE XƏBƏRLƏRİ')
+    f = F('Bold', 28); tw = f.getlength(pill)
+    glass_panel(base, SL, ST, tw + 54, 56, 28, strength=1.3)
+    d = ImageDraw.Draw(base)
+    d.ellipse((SL + 20, ST + 23, SL + 30, ST + 33), fill=accent)
+    text(base, pill, f, WHITE, SL + 40, ST + 15)
+    text(base, spec.get('date', ''), F('Medium', 28), GRAY, SR_, ST + 15, anchor='r')
+    # scene steps (like "1 · 2 · 3" pills in the reference): current one long and glowing
+    n, i = STYLE['n'], STYLE['idx']
+    x = SR_
+    for k in reversed(range(n)):
+        wk = 46 if k == i else 14
+        x -= wk
+        col = tuple(accent) + (255,) if k == i else ((255, 255, 255, 150) if k < i else (255, 255, 255, 55))
+        base.alpha_composite(rrect(wk, 14, 7, col), dest=(int(x), ST + 86))
+        x -= 10
+    if src: text(base, 'Mənbə: ' + src, F('Regular', 25), DIM, SL + 2, ST + 76)
+
 def chrome(base, gt, total, spec, src, accent):
+    if STYLE['glass']: return chrome_glass(base, gt, total, spec, src, accent)
     d = ImageDraw.Draw(base)
     d.rectangle((0, 0, W, 8), fill=(40, 40, 48))
     d.rectangle((0, 0, int(W * gt / total), 8), fill=accent)
@@ -265,14 +365,32 @@ def draw_sub(base, sched, t):
         f = F('Bold', 44); lines = wrap(c, f, CW - 70)
     lh = int(f.size * 1.32)
     bh = len(lines) * lh + 40
-    base.alpha_composite(rrect(CW, bh, 26, (0, 0, 0, 190)), dest=(SL, SUB_TOP))
+    if STYLE['glass']:
+        glass_panel(base, SL, SUB_TOP, CW, bh, 26, strength=0.6)
+        base.alpha_composite(rrect(CW, bh, 26, (0, 0, 0, 105)), dest=(SL, SUB_TOP))
+    else:
+        base.alpha_composite(rrect(CW, bh, 26, (0, 0, 0, 190)), dest=(SL, SUB_TOP))
     for j, ln in enumerate(lines):
         text(base, ln, f, WHITE, CX, SUB_TOP + 24 + j * lh, a, 'c', dy=(1 - a) * 8)
 
 # ---------- scene types ----------
+def glass_ring(base, cx, cy, r, a, t):
+    """Large thin glass ring behind the hook object (reference-style intro)."""
+    if a <= 0: return
+    s = int(r * 2 + 80)
+    L = Image.new('RGBA', (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    o = 40
+    d.ellipse((o, o, s - o, s - o), outline=(255, 255, 255, 90), width=3)
+    G = L.filter(ImageFilter.GaussianBlur(10))
+    G.alpha_composite(L)
+    rr = r * (0.96 + 0.04 * ease(t / 0.9))
+    G = G.resize((int(s * rr / r), int(s * rr / r)))
+    paste(base, G, (cx - G.width / 2, cy - G.height / 2), a)
+
 def sc_hook(base, t, s, A):
     dev = s.get('device', 'phone')
     a = prog(t, 0.0, 0.5)
+    if STYLE['glass']: glass_ring(base, CX, 800, 345, a * 0.9, t)
     if dev == 'foldable':
         u = eio((t - 0.15) / 0.9)
         draw_foldable(base, CX, 820 + (1 - a) * 30, 470, unfold=u, a=a,
@@ -286,7 +404,7 @@ def sc_hook(base, t, s, A):
     f1 = fit_font(s['title1'], 'ExtraBold', 96, CW)
     f2 = fit_font(s['title2'], 'ExtraBold', 96, CW)
     text(base, s['title1'], f1, WHITE, CX, 1140, ta, 'c', dy=(1 - ta) * 30)
-    text(base, s['title2'], f2, A, CX, 1253, ta, 'c', dy=(1 - ta) * 30)
+    gtext(base, s['title2'], f2, A, CX, 1253, ta, 'c', dy=(1 - ta) * 30)
 
 def sc_cards(base, t, s, A):
     ha = prog(t, 0.0)
@@ -297,7 +415,7 @@ def sc_cards(base, t, s, A):
         a = prog(t, 0.4 + i * step, 0.45)
         y = 590 + i * 190
         x = SL + (1 - a) * 80
-        paste(base, rrect(CW, 170, 30, CARD + (255,)), (x, y), a)
+        card(base, x, y, CW, 170, 30, a)
         paste(base, rrect(10, 104, 5, C(it.get('color', 'orange')) + (255,)), (x + 32, y + 33), a)
         text(base, it['t1'], fit_font(it['t1'], 'SemiBold', 42, CW - 110), GRAY, x + 74, y + 35, a)
         text(base, it['t2'], fit_font(it['t2'], 'Bold', 50, CW - 110), WHITE, x + 74, y + 93, a)
@@ -330,7 +448,7 @@ def sc_bignum(base, t, s, A):
 def sc_stats(base, t, s, A):
     a = prog(t, 0.0)
     text(base, s['heading1'], fit_font(s['heading1'], 'ExtraBold', 78, CW), WHITE, SL, 460, a)
-    text(base, s['heading2'], fit_font(s['heading2'], 'ExtraBold', 78, CW), A, SL, 550, a)
+    gtext(base, s['heading2'], fit_font(s['heading2'], 'ExtraBold', 78, CW), A, SL, 550, a)
     if s.get('visual') == 'conveyor':
         draw_conveyor(base, t, 640, prog(t, 0.3, 0.5))
     elif s.get('visual') == 'arrow':
@@ -338,7 +456,7 @@ def sc_stats(base, t, s, A):
     for i, st in enumerate(s['stats']):
         ca = prog(t, 0.9 + i * 0.45)
         y = 855 + i * 185 + (1 - ca) * 30
-        paste(base, rrect(CW, 168, 30, CARD + (255,)), (SL, y), ca)
+        card(base, SL, y, CW, 168, 30, ca)
         text(base, st['big'], fit_font(st['big'], 'ExtraBold', 62, CW - 80), C(st.get('color', 'white')), SL + 40, y + 30, ca)
         text(base, st['small'], fit_font(st['small'], 'Medium', 36, CW - 80), GRAY, SL + 40, y + 110, ca)
 
@@ -377,19 +495,19 @@ def sc_compare(base, t, s, A):
     fl = fit_font(s['left']['num'], 'Black', 240, 320); fr = fit_font(s['right']['num'], 'Black', 240, 320)
     text(base, s['left']['num'], fl, WHITE, CX - 250, 590 + (240 - fl.size) * 0.7, la, 'c')
     text(base, '→', F('Bold', 150), GRAY, CX, 645, ra, 'c')
-    text(base, s['right']['num'], fr, A, CX + 250, 590 + (240 - fr.size) * 0.7, pa, 'c', dy=(1 - pa) * -40)
+    gtext(base, s['right']['num'], fr, A, CX + 250, 590 + (240 - fr.size) * 0.7, pa, 'c', dy=(1 - pa) * -40)
     text(base, s['left']['cap'], F('Medium', 34), GRAY, CX - 250, 885, la, 'c')
     text(base, s['right']['cap'], F('Medium', 34), GRAY, CX + 250, 885, pa, 'c')
     if s.get('note'):
         ca = prog(t, 2.0); y = 965 + (1 - ca) * 30
-        paste(base, rrect(CW, 190, 30, CARD + (255,)), (SL, y), ca)
+        card(base, SL, y, CW, 190, 30, ca)
         text(base, s['note']['t1'], fit_font(s['note']['t1'], 'SemiBold', 42, CW - 60), GRAY, CX, y + 40, ca, 'c')
         text(base, s['note']['t2'], fit_font(s['note']['t2'], 'Bold', 50, CW - 60), WHITE, CX, y + 106, ca, 'c')
 
 def sc_cta(base, t, s, A):
     a = prog(t, 0.0)
     text(base, s['q1'], fit_font(s['q1'], 'ExtraBold', 92, CW), WHITE, CX, 560, a, 'c', dy=(1 - a) * 30)
-    text(base, s['q2'], fit_font(s['q2'], 'ExtraBold', 92, CW), A, CX, 672, a, 'c', dy=(1 - a) * 30)
+    gtext(base, s['q2'], fit_font(s['q2'], 'ExtraBold', 92, CW), A, CX, 672, a, 'c', dy=(1 - a) * 30)
     b = prog(t, 0.6)
     opts = s.get('options', [['BƏLİ', 'green'], ['XEYR', 'red']])
     for i, (lab, col) in enumerate(opts):
@@ -399,7 +517,7 @@ def sc_cta(base, t, s, A):
         text(base, lab, F('ExtraBold', 54), col, x + 180, 906 + (1 - b) * 30, b, 'c')
     c = prog(t, 1.2)
     text(base, s.get('line', 'Fikrini şərhdə yaz'), F('Bold', 50), WHITE, CX, 1070, c, 'c')
-    text(base, s.get('handle', '@asifi4884'), F('ExtraBold', 58), A, CX, 1148, c, 'c')
+    gtext(base, s.get('handle', '@asifi4884'), F('ExtraBold', 58), A, CX, 1148, c, 'c')
 
 TYPES = {'hook': (sc_hook, 4.2), 'cards': (sc_cards, 5.0), 'bignum': (sc_bignum, 4.2), 'stats': (sc_stats, 5.0),
          'bars': (sc_bars, 5.5), 'compare': (sc_compare, 5.0), 'cta': (sc_cta, 4.2)}
@@ -454,10 +572,16 @@ def plan(spec, outdir):
 def frame(spec, scenes, idx, t):
     sc = scenes[idx]; s = sc['s']
     A = C(s.get('accent', spec.get('accent', 'orange')))
-    bg = glow_bg(A, GLOWY[s['type']])
-    base = bg.copy()
     gt = sum(x['dur'] for x in scenes[:idx]) + t
     total = sum(x['dur'] for x in scenes)
+    STYLE['glass'] = spec.get('style') == 'glass'
+    STYLE['idx'], STYLE['n'] = idx, len(scenes)
+    if STYLE['glass']:
+        bg = aurora(gt, C(spec.get('accent', 'blue')))
+        STYLE['blur'] = blurred(bg)
+    else:
+        bg = glow_bg(A, GLOWY[s['type']])
+    base = bg.copy()
     chrome(base, gt, total, spec, s.get('source'), C(spec.get('accent', 'orange')))
     TYPES[s['type']][0](base, t, s, A)
     if s['type'] != 'hook': draw_sub(base, sc['sched'], t)

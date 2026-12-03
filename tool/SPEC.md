@@ -38,3 +38,9 @@ The ElevenLabs key lives only in the repo secret `ELEVENLABS_KEY`. Never write i
 3. The workflow `.github/workflows/render.yml` renders with the real voice, adds the video to `v/`,
    the cover to `previews/`, updates `manifest.json` (drops videos older than 7 days), deletes the job
    file and pushes. `git pull` until the video file exists (usually 4-8 min).
+
+## Style
+Top-level `"style": "glass"` = frosted-glass look: moving aurora background (accent + a second gradient colour),
+glass cards and subtitle box, gradient accent text with glow, step dots, glass ring on the hook, and soft
+whoosh sound effects on scene cuts (tool/sfx.py). `accent` "purple" gives the purple-pink look.
+Without "style" the original flat look is used.

@@ -1,0 +1,135 @@
+{
+ "file": "v/20261204-am-iphone20pro-titan.mp4",
+ "date": "2026-12-04",
+ "slot": "am",
+ "topic": "iPhone 20 Pro şayiəsi: titan çərçivəyə qayıdış, titan sifarişləri artır, 17/18 Pro alüminium, sentyabr 2027 (MacRumors/AppleInsider 3 dekabr, GSMArena)",
+ "spec": {
+  "engine": "3d",
+  "date": "4 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "accent": "teal",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "titan",
+   "titana",
+   "Şayiəyə",
+   "alüminiuma",
+   "yumru",
+   "sifarişləri",
+   "sentyabrında"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Alüminium gedir?",
+    "title2": "Titan qayıdır!",
+    "source": "MacRumors",
+    "say": [
+     "iPhone yenidən titana qayıdır? Ən maraqlısı sonda."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "spin",
+    "fx": "edges",
+    "title": "iPhone 20 Pro",
+    "title2": "titan çərçivə (şayiə)",
+    "source": "MacRumors, AppleInsider",
+    "screen": {
+     "big": "TİTAN",
+     "small": "ŞAYİƏ"
+    },
+    "say": [
+     "Şayiəyə görə, iPhone iyirmi Pro yenidən titan çərçivə alacaq."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "front",
+    "title": "İndi: alüminium",
+    "source": "GSMArena",
+    "screen": {
+     "big": "ALU",
+     "small": "17-18 PRO"
+    },
+    "say": [
+     "Titan iPhone on beş Pro ilə gəlmişdi.",
+     "On yeddi və on səkkiz Pro isə alüminiuma keçdi."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "right",
+    "fx": "bezel",
+    "title": "Yeni çərçivə",
+    "title2": "daha yumru",
+    "source": "Fixed Focus Digital, MacRumors",
+    "callouts": [
+     {
+      "t": "Air kimi",
+      "s": "amma daha yumru",
+      "anchor": "edgeL",
+      "y": 760
+     },
+     {
+      "t": "Titan sifarişi",
+      "s": "artır (şayiə)",
+      "color": "orange",
+      "anchor": "bottom",
+      "y": 960
+     }
+    ],
+    "say": [
+     "İnsayderə görə, çərçivə Air-ə bənzəyəcək, amma daha yumru olacaq.",
+     "Titan sifarişləri də artıb."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "front",
+    "screen": {
+     "big": "2027",
+     "small": "SENTYABR"
+    },
+    "title": "Nə vaxt?",
+    "source": "GSMArena",
+    "say": [
+     "Ən maraqlısı isə: bu iPhone iki min iyirmi yeddinin sentyabrında, iyirminci ildönümündə gözlənilir."
+    ]
+   },
+   {
+    "type": "cta",
+    "q1": "Titan, yoxsa",
+    "q2": "alüminium?",
+    "options": [
+     [
+      "TİTAN",
+      "green"
+     ],
+     [
+      "ALÜMİNİUM",
+      "red"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Sən hansını seçərdin: titan, yoxsa alüminium?",
+     "Şərhdə yaz!"
+    ]
+   },
+   {
+    "type": "engage",
+    "title": "Faydalı idi?",
+    "title2": "Dəstək ol!",
+    "handle": "@asifi4884",
+    "say": [
+     "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+    ]
+   }
+  ]
+ }
+}

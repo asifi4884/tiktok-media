@@ -19,6 +19,10 @@ scene; its numbers are layout demo values, not facts).
   - talking about a watch → `"device": "watch"`; AirPods → `airpods`; Mac → `laptop`; iPad → `tablet`; AirTag → `tag`;
     old vs new / two models / two colours → `duo`; iPhone → `phone`. Never show an iPhone while the narration is about
     another product. Use `"color"` to show the product colour (e.g. "red", "orange", "blue", "#c0c0c8").
+  - Topics that are not a device still get a matching picture: an iOS / app / service update → the device it runs on
+    with the version or name big on its screen ("iOS 27.3", "Siri"); money, sales, market share → `bignum`/`bars`/
+    `compare`; dates and plans → `timeline`; features gained or lost → `checks`. Ask for every sentence: "what would
+    the viewer expect to SEE here?" and show that, as realistically as the engine allows.
   - Prices, percentages, dates, sales figures → a graphic scene (`bignum`, `bars`, `compare`, `stats`) or the number big
     on the device screen. Release history / "when" → `timeline`. What is new vs missing, pros/cons → `checks`.
 - KEEP IT MOVING (owner's rule: "not one iPhone with changing words"):

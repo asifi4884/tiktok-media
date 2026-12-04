@@ -1,0 +1,181 @@
+{
+ "file": "v/20261204-tip-keyboard-haptic.mp4",
+ "date": "2026-12-04",
+ "slot": "tip",
+ "topic": "Bilirdinmi: klaviatura titrəməsi — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)",
+ "spec": {
+  "engine": "3d",
+  "date": "4 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "accent": "purple",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "titrəyə",
+   "Sounds",
+   "Haptics",
+   "Keyboard",
+   "Feedback",
+   "Haptic",
+   "Sound",
+   "Vibration",
+   "hazırdır"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Yazanda titrəyən",
+    "title2": "klaviatura!",
+    "source": "Apple Support",
+    "say": [
+     "Bilirdinmi, iPhone klaviaturası hər hərfdə yüngülcə titrəyə bilər? Necə açıldığını göstərirəm."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "screen",
+    "title": "1-ci addım",
+    "source": "Apple Support",
+    "screen": {
+     "ui": {
+      "header": "Settings",
+      "items": [
+       {
+        "t": "Notifications"
+       },
+       {
+        "t": "Sounds & Haptics"
+       },
+       {
+        "t": "Focus"
+       },
+       {
+        "t": "Screen Time"
+       }
+      ],
+      "hl": 1
+     }
+    },
+    "say": [
+     "Ayarları aç və Sounds and Haptics bölməsinə gir."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "screen",
+    "title": "2-ci addım",
+    "source": "Apple Support",
+    "screen": {
+     "ui": {
+      "path": "‹ Settings",
+      "header": "Sounds & Haptics",
+      "items": [
+       {
+        "t": "Calendar Alerts"
+       },
+       {
+        "t": "Reminder Alerts"
+       },
+       {
+        "t": "Keyboard Feedback"
+       },
+       {
+        "t": "Lock Sound",
+        "toggle": true
+       }
+      ],
+      "hl": 2
+     }
+    },
+    "say": [
+     "Aşağı sürüşdür və Keyboard Feedback-ə toxun."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "screen",
+    "title": "3-cü addım",
+    "source": "Apple Support",
+    "screen": {
+     "ui": {
+      "path": "‹ Sounds & Haptics",
+      "header": "Keyboard Feedback",
+      "items": [
+       {
+        "t": "Sound",
+        "toggle": true
+       },
+       {
+        "t": "Haptic",
+        "toggle": true
+       }
+      ],
+      "hl": 1,
+      "note": "Hazırdır!"
+     }
+    },
+    "say": [
+     "Haptic düyməsini aç. Hazırdır!",
+     "İndi hər hərf yazanda yüngül titrəmə hiss edəcəksən."
+    ]
+   },
+   {
+    "type": "checks",
+    "title": "Yadda saxla",
+    "source": "Apple Support",
+    "items": [
+     {
+      "t": "Haptic",
+      "s": "yüngül titrəmə",
+      "ok": true
+     },
+     {
+      "t": "Sound",
+      "s": "klik səsi",
+      "ok": true
+     },
+     {
+      "t": "Vibration",
+      "s": "Accessibility → Touch",
+      "ok": true
+     }
+    ],
+    "say": [
+     "Klik səsi də istəyirsənsə, Sound düyməsini aç.",
+     "Titrəmə yoxdursa, Accessibility, Touch bölməsində Vibration açıq olsun."
+    ]
+   },
+   {
+    "type": "cta",
+    "q1": "Bunu bilirdin?",
+    "q2": "Şərhdə yaz!",
+    "options": [
+     [
+      "BİLİRDİM",
+      "green"
+     ],
+     [
+      "YOX",
+      "red"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Sən bunu bilirdin? Şərhdə yaz!"
+    ]
+   },
+   {
+    "type": "engage",
+    "title": "Faydalı idi?",
+    "title2": "Dəstək ol!",
+    "handle": "@asifi4884",
+    "say": [
+     "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+    ]
+   }
+  ]
+ }
+}

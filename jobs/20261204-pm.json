@@ -1,0 +1,171 @@
+{
+ "file": "v/20261204-pm-siri-turkce.mp4",
+ "date": "2026-12-04",
+ "slot": "pm",
+ "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada, cəmi 10 dil (Apple, MacRumors 26 okt, 9to5Mac 2-3 noy/dek)",
+ "spec": {
+  "engine": "3d",
+  "date": "4 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "accent": "blue",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "türkcə",
+   "türk",
+   "Siri",
+   "dil",
+   "ingiliscə",
+   "beta"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "device": "phone",
+    "color": "blue",
+    "title1": "Siri türkcə",
+    "title2": "danışacaq?",
+    "source": "Apple, 9to5Mac",
+    "say": [
+     "Yeni Siri türkcə danışacaq? Ən maraqlısı sonda."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "phone",
+    "color": "blue",
+    "focus": "right",
+    "title": "Siri AI",
+    "title2": "əvvəl ingiliscə",
+    "source": "MacRumors",
+    "screen": {
+     "big": "Siri",
+     "small": "AI"
+    },
+    "callouts": [
+     {
+      "t": "Sentyabr",
+      "s": "yalnız ingiliscə",
+      "anchor": "edgeL",
+      "y": 780
+     }
+    ],
+    "say": [
+     "Süni intellektli Siri sentyabrda yalnız ingiliscə başladı."
+    ]
+   },
+   {
+    "type": "bignum",
+    "label": "Siri AI: yeni dil",
+    "number": "5",
+    "pill": "FR JA KO PT ES",
+    "pill_color": "blue",
+    "source": "MacRumors",
+    "say": [
+     "iOS iyirmi yeddi nöqtə ikidə beş dil gəldi: fransız, yapon, koreya, portuqal və ispan."
+    ]
+   },
+   {
+    "type": "checks",
+    "title": "İlin sonunadək",
+    "title2": "daha 4 dil",
+    "source": "Apple",
+    "items": [
+     {
+      "t": "Türk dili",
+      "ok": true
+     },
+     {
+      "t": "Norveç dili",
+      "ok": true
+     },
+     {
+      "t": "Vyetnam dili",
+      "ok": true
+     },
+     {
+      "t": "Çin (ənənəvi)",
+      "ok": true
+     }
+    ],
+    "say": [
+     "Apple deyir ki, ilin sonunadək daha dörd dil gəlir: türk, norveç, vyetnam və ənənəvi çin."
+    ]
+   },
+   {
+    "type": "timeline",
+    "title": "Nə vaxt?",
+    "source": "9to5Mac",
+    "items": [
+     {
+      "date": "Sentyabr",
+      "t": "ingiliscə"
+     },
+     {
+      "date": "iOS 27.2",
+      "t": "+5 dil"
+     },
+     {
+      "date": "iOS 27.3",
+      "t": "+4 dil (beta)",
+      "color": "green"
+     }
+    ],
+    "say": [
+     "Bu dillər artıq iOS iyirmi yeddi nöqtə üç betasındadır.",
+     "Rəsmi versiya bu ay gözlənilir."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "phone",
+    "color": "blue",
+    "focus": "front",
+    "title": "Siri AI",
+    "title2": "cəmi 10 dildə",
+    "source": "9to5Mac",
+    "screen": {
+     "big": "10",
+     "small": "DİL"
+    },
+    "say": [
+     "Ən maraqlısı isə: türkcə Siri bizə ən yaxın dil olacaq.",
+     "Siri cəmi on dildə danışacaq."
+    ]
+   },
+   {
+    "type": "cta",
+    "device": "phone",
+    "color": "blue",
+    "q1": "Siri-ni türkcə",
+    "q2": "işlədəcəksən?",
+    "options": [
+     [
+      "BƏLİ",
+      "green"
+     ],
+     [
+      "XEYR",
+      "red"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Siri-ni türkcə işlədəcəksən? Şərhdə yaz!"
+    ]
+   },
+   {
+    "type": "engage",
+    "title": "Faydalı idi?",
+    "title2": "Dəstək ol!",
+    "handle": "@asifi4884",
+    "say": [
+     "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+    ]
+   }
+  ]
+ }
+}

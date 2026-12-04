@@ -41,6 +41,12 @@
    "date": "2026-12-04",
    "slot": "tip",
    "topic": "Bilirdinmi: klaviatura titrəməsi — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)"
+  },
+  {
+   "file": "v/20261204-pm-siri-turkce.mp4",
+   "date": "2026-12-04",
+   "slot": "pm",
+   "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada, cəmi 10 dil (Apple, MacRumors 26 okt, 9to5Mac 2-3 noy/dek)"
   }
  ]
 }

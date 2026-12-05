@@ -1,0 +1,150 @@
+{
+ "file": "v/20261205-am-iphone-revenue-share.mp4",
+ "date": "2026-12-05",
+ "slot": "am",
+ "topic": "iPhone 3-cü rüb 2026-da qlobal smartfon gəlirinin rekord 50%-ni aldı; satış -19%, gəlir +3%, orta qiymət $1,031 (Counterpoint 3 noyabr, VnExpress)",
+ "spec": {
+  "engine": "3d",
+  "date": "5 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "accent": "teal",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "yarısı",
+   "Rekord",
+   "azaldı",
+   "artdı",
+   "orta qiyməti",
+   "Samsung",
+   "Xiaomi"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "device": "phone",
+    "color": "orange",
+    "title1": "Hər 2 dollardan",
+    "title2": "1-i iPhone-un!",
+    "source": "Counterpoint",
+    "say": [
+     "Telefonlara xərclənən pulun yarısı bir şirkətə gedir? Ən maraqlısı sonda."
+    ]
+   },
+   {
+    "type": "bignum",
+    "label": "Qlobal smartfon gəliri",
+    "number": "50",
+    "suffix": "%",
+    "pill": "APPLE · REKORD",
+    "pill_color": "green",
+    "source": "Counterpoint, 3-cü rüb 2026",
+    "say": [
+     "Counterpoint-a görə, üçüncü rübdə dünya smartfon gəlirinin yarısı Apple-ın oldu. Rekord!"
+    ]
+   },
+   {
+    "type": "bars",
+    "title": "Gəlir payı",
+    "subtitle": "3-cü rüb 2026",
+    "source": "Counterpoint, VnExpress",
+    "bars": [
+     {
+      "label": "Apple",
+      "lo": 50,
+      "hi": 50,
+      "value": "50%",
+      "color": "green"
+     },
+     {
+      "label": "Samsung",
+      "lo": 19,
+      "hi": 19,
+      "value": "19%",
+      "color": "blue"
+     },
+     {
+      "label": "Xiaomi",
+      "lo": 6,
+      "hi": 6,
+      "value": "6%",
+      "color": "orange"
+     }
+    ],
+    "say": [
+     "Samsung on doqquz faizdə qaldı, Xiaomi isə cəmi altı faiz."
+    ]
+   },
+   {
+    "type": "stats",
+    "heading1": "Bazar paradoksu",
+    "heading2": "illik dəyişmə",
+    "source": "Counterpoint",
+    "stats": [
+     {
+      "big": "-19%",
+      "small": "satılan telefon sayı",
+      "color": "red"
+     },
+     {
+      "big": "+3%",
+      "small": "ümumi gəlir",
+      "color": "green"
+     }
+    ],
+    "say": [
+     "Satılan telefon sayı on doqquz faiz azaldı, amma gəlir üç faiz artdı."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "phone",
+    "color": "orange",
+    "focus": "front",
+    "title": "Ən maraqlısı:",
+    "title2": "orta qiymət",
+    "source": "VnExpress, Counterpoint",
+    "screen": {
+     "big": "$1,031",
+     "small": "ORTA QİYMƏT"
+    },
+    "say": [
+     "Ən maraqlısı isə: iPhone-un orta qiyməti min otuz bir dollara çatdı."
+    ]
+   },
+   {
+    "type": "cta",
+    "device": "phone",
+    "color": "blue",
+    "q1": "Telefona 1000$",
+    "q2": "verərdin?",
+    "options": [
+     [
+      "BƏLİ",
+      "green"
+     ],
+     [
+      "XEYR",
+      "red"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Sən telefona min dollar verərdin? Şərhdə yaz!"
+    ]
+   },
+   {
+    "type": "engage",
+    "title": "Faydalı idi?",
+    "title2": "Dəstək ol!",
+    "handle": "@asifi4884",
+    "say": [
+     "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+    ]
+   }
+  ]
+ }
+}

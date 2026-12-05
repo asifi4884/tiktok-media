@@ -1,0 +1,201 @@
+{
+ "file": "v/20261205-tip-haptic-touch-fast.mp4",
+ "date": "2026-12-05",
+ "slot": "tip",
+ "topic": "Bilirdinmi: uzun basmanı sürətləndirmək — Settings → Accessibility → Touch → Haptic Touch → Fast (Apple Support, MacRumors)",
+ "spec": {
+  "engine": "3d",
+  "date": "5 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "accent": "purple",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "sürətli",
+   "Accessibility",
+   "Physical",
+   "Motor",
+   "Touch",
+   "Haptic",
+   "Fast",
+   "hazırdır"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Uzun basma",
+    "title2": "daha sürətli!",
+    "source": "Apple Support",
+    "say": [
+     "Bilirdinmi, iPhone-da uzun basmanı daha sürətli etmək olar? Necə edildiyini göstərirəm."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "screen",
+    "title": "1-ci addım",
+    "source": "Apple Support",
+    "screen": {
+     "ui": {
+      "header": "Settings",
+      "items": [
+       {
+        "t": "General"
+       },
+       {
+        "t": "Accessibility"
+       },
+       {
+        "t": "Privacy & Security"
+       },
+       {
+        "t": "Battery"
+       }
+      ],
+      "hl": 1
+     }
+    },
+    "say": [
+     "Ayarları aç və Accessibility bölməsinə gir."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "screen",
+    "title": "2-ci addım",
+    "source": "Apple Support",
+    "screen": {
+     "ui": {
+      "path": "‹ Settings",
+      "header": "Accessibility",
+      "items": [
+       {
+        "t": "VoiceOver"
+       },
+       {
+        "t": "Zoom"
+       },
+       {
+        "t": "Display & Text Size"
+       },
+       {
+        "t": "Touch"
+       }
+      ],
+      "hl": 3
+     }
+    },
+    "say": [
+     "Aşağı sürüşdür, Physical and Motor hissəsində Touch seç."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "screen",
+    "title": "3-cü addım",
+    "source": "Apple Support",
+    "screen": {
+     "ui": {
+      "path": "‹ Accessibility",
+      "header": "Touch",
+      "items": [
+       {
+        "t": "AssistiveTouch"
+       },
+       {
+        "t": "Haptic Touch"
+       },
+       {
+        "t": "Tap to Wake",
+        "toggle": true,
+        "on": true
+       },
+       {
+        "t": "Shake to Undo",
+        "toggle": true,
+        "on": true
+       }
+      ],
+      "hl": 1
+     }
+    },
+    "say": [
+     "Burada Haptic Touch bölməsinə toxun, bu uzun basma ayarıdır."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "screen",
+    "title": "4-cü addım",
+    "source": "Apple Support",
+    "screen": {
+     "ui": {
+      "path": "‹ Touch",
+      "header": "Haptic Touch",
+      "items": [
+       {
+        "t": "Fast"
+       },
+       {
+        "t": "Default"
+       },
+       {
+        "t": "Slow"
+       }
+      ],
+      "hl": 0,
+      "note": "Hazırdır!"
+     }
+    },
+    "say": [
+     "Burada Fast seç.",
+     "Aşağıdakı şəkildə dərhal yoxlaya bilərsən."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "focus": "spin",
+    "title": "Menyular daha tez",
+    "source": "Apple Support",
+    "screen": {
+     "big": "Fast",
+     "small": "HAPTIC TOUCH"
+    },
+    "say": [
+     "Hazırdır! İndi ikonlara və linklərə uzun basanda menyu daha tez açılır."
+    ]
+   },
+   {
+    "type": "cta",
+    "q1": "Bunu bilirdin?",
+    "q2": "Şərhdə yaz!",
+    "options": [
+     [
+      "BİLİRDİM",
+      "green"
+     ],
+     [
+      "YOX",
+      "red"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Sən bunu bilirdin? Şərhdə yaz!"
+    ]
+   },
+   {
+    "type": "engage",
+    "title": "Faydalı idi?",
+    "title2": "Dəstək ol!",
+    "handle": "@asifi4884",
+    "say": [
+     "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+    ]
+   }
+  ]
+ }
+}

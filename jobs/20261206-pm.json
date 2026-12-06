@@ -1,0 +1,177 @@
+{
+ "file": "v/20261206-pm-app-store-awards-2026.mp4",
+ "date": "2026-12-06",
+ "slot": "pm",
+ "topic": "2026 App Store mükafatları: 45 finalçıdan 17 qalib; iPhone — (Not Boring) Camera, iPad — Mockup, Mac — Things 3, Watch — Bevel, Hearing Buddy canlı altyazı (Apple Newsroom 3 dek, 9to5Mac)",
+ "spec": {
+  "engine": "3d",
+  "date": "6 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "accent": "teal",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "qalib",
+   "Camera",
+   "Mockup",
+   "Things",
+   "Bevel",
+   "Hearing Buddy",
+   "altyazı"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "device": "phone",
+    "color": "blue",
+    "title1": "İlin ən yaxşı",
+    "title2": "tətbiqi hansıdır?",
+    "source": "Apple",
+    "say": [
+     "İlin ən yaxşı iPhone tətbiqi hansıdır? Ən maraqlısı sonda."
+    ]
+   },
+   {
+    "type": "bignum",
+    "label": "App Store mükafatları 2026",
+    "number": "17",
+    "suffix": " qalib",
+    "pill": "45 finalçıdan",
+    "pill_color": "teal",
+    "source": "Apple Newsroom",
+    "say": [
+     "Apple ilin App Store qaliblərini açıqladı: qırx beş finalçıdan on yeddi."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "phone",
+    "color": "blue",
+    "focus": "front",
+    "title": "iPhone tətbiqi:",
+    "title2": "Not Boring Camera",
+    "screen": {
+     "big": "Camera",
+     "small": "İLİN TƏTBİQİ"
+    },
+    "source": "Apple",
+    "say": [
+     "iPhone-da qalib Not Boring Camera oldu, effektli kamera tətbiqi."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "tablet",
+    "color": "#c0c0c8",
+    "focus": "right",
+    "title": "iPad tətbiqi:",
+    "title2": "Mockup",
+    "screen": {
+     "big": "Mockup",
+     "small": "DİZAYN"
+    },
+    "callouts": [
+     {
+      "t": "Tətbiq və sayt",
+      "s": "dizaynı iPad-də",
+      "anchor": "edgeL",
+      "y": 780
+     }
+    ],
+    "source": "Apple",
+    "say": [
+     "iPad-də Mockup qazandı, planşetdə tətbiq və sayt dizayn edirsən."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "laptop",
+    "color": "#c0c0c8",
+    "focus": "front",
+    "title": "Mac tətbiqi:",
+    "title2": "Things 3",
+    "screen": {
+     "big": "Things 3",
+     "small": "TAPŞIRIQLAR"
+    },
+    "source": "Apple",
+    "say": [
+     "Mac-də tapşırıq meneceri Things 3 qazandı."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "watch",
+    "color": "orange",
+    "focus": "front",
+    "title": "Watch tətbiqi:",
+    "title2": "Bevel",
+    "screen": {
+     "big": "Bevel",
+     "small": "SAĞLAMLIQ"
+    },
+    "source": "Apple",
+    "say": [
+     "Saatda isə Bevel, sağlamlıq göstəricilərini plana çevirir."
+    ]
+   },
+   {
+    "type": "checks",
+    "title": "Ən maraqlısı:",
+    "title2": "Hearing Buddy",
+    "source": "Apple",
+    "items": [
+     {
+      "t": "Canlı altyazı",
+      "s": "eşitmə çətinliyi olanlar üçün",
+      "ok": true
+     },
+     {
+      "t": "Cihazın özündə işləyir",
+      "ok": true
+     },
+     {
+      "t": "Mədəni təsir mükafatı",
+      "ok": true
+     }
+    ],
+    "say": [
+     "Ən maraqlısı isə: Hearing Buddy eşitmə çətinliyi olanlar üçün canlı altyazı yaradır."
+    ]
+   },
+   {
+    "type": "cta",
+    "device": "phone",
+    "color": "blue",
+    "q1": "Bunlardan birini",
+    "q2": "işlədirsən?",
+    "options": [
+     [
+      "BƏLİ",
+      "green"
+     ],
+     [
+      "XEYR",
+      "red"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Bunlardan birini işlədirsən? Şərhdə yaz!"
+    ]
+   },
+   {
+    "type": "engage",
+    "title": "Faydalı idi?",
+    "title2": "Dəstək ol!",
+    "handle": "@asifi4884",
+    "say": [
+     "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+    ]
+   }
+  ]
+ }
+}

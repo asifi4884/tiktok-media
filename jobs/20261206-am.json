@@ -1,0 +1,165 @@
+{
+ "file": "v/20261206-am-iphone18-vs-18e.mp4",
+ "date": "2026-12-06",
+ "slot": "am",
+ "topic": "iPhone 18 şayiəsi: istehsal 18e ilə eyniləşir, hər ikisində A20 + 9 GB RAM, 18e-yə Dynamic Island; fərq 120 Hz və 2-ci kamera, 2027 əvvəli (Cult of Mac 2 dek, MacRumors 1/5 dek, Fixed Focus Digital)",
+ "spec": {
+  "engine": "3d",
+  "date": "6 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "accent": "teal",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "şayiə",
+   "eyni",
+   "sadələşəcək",
+   "Dynamic Island",
+   "iki şeydə",
+   "ikinci kamera"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone 18",
+    "title2": "= 18e olur?",
+    "device": "phone",
+    "color": "blue",
+    "source": "Cult of Mac",
+    "say": [
+     "iPhone on səkkiz ucuz modelə çevrilir? Ən maraqlısı sonda."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "duo",
+    "focus": "front",
+    "color": [
+     "blue",
+     "white"
+    ],
+    "title": "Şayiə:",
+    "title2": "eyni istehsal",
+    "source": "MacRumors, Fixed Focus Digital",
+    "screens": [
+     {
+      "big": "18",
+      "small": "iPHONE"
+     },
+     {
+      "big": "18e",
+      "small": "iPHONE"
+     }
+    ],
+    "say": [
+     "Şayiəyə görə, iPhone on səkkizin istehsalı sadələşəcək.",
+     "Bəzi hissələri on səkkiz e ilə eyni olacaq."
+    ]
+   },
+   {
+    "type": "checks",
+    "title": "Hər ikisində",
+    "title2": "eyni (şayiə)",
+    "source": "Cult of Mac",
+    "items": [
+     {
+      "t": "A20 çip",
+      "ok": true
+     },
+     {
+      "t": "9 GB RAM",
+      "ok": true
+     },
+     {
+      "t": "6.3\" ekran",
+      "ok": true
+     },
+     {
+      "t": "4430 mAh batareya",
+      "ok": true
+     }
+    ],
+    "say": [
+     "İkisində də A iyirmi çip, doqquz gigabayt yaddaş və eyni ekran ölçüsü."
+    ]
+   },
+   {
+    "type": "phone3d",
+    "device": "phone",
+    "color": "white",
+    "focus": "island",
+    "title": "18e-də",
+    "title2": "Dynamic Island",
+    "source": "Sonny Dickson",
+    "callouts": [
+     {
+      "t": "Çentik yox",
+      "s": "maketlərə görə",
+      "anchor": "island",
+      "y": 760
+     }
+    ],
+    "say": [
+     "On səkkiz e isə çentiyi atıb Dynamic Island alacaq."
+    ]
+   },
+   {
+    "type": "compare",
+    "label": "iPhone 18 vs 18e",
+    "source": "Cult of Mac",
+    "left": {
+     "num": "120",
+     "cap": "Hz · 2 kamera"
+    },
+    "right": {
+     "num": "60",
+     "cap": "Hz · 1 kamera"
+    },
+    "note": {
+     "t1": "Təqdimat:",
+     "t2": "2027-nin əvvəli"
+    },
+    "say": [
+     "Ən maraqlısı: fərq cəmi iki şeydə qalır, yüz iyirmi hersli ekran və ikinci kamera."
+    ]
+   },
+   {
+    "type": "cta",
+    "device": "duo",
+    "color": [
+     "blue",
+     "white"
+    ],
+    "q1": "Sən hansını",
+    "q2": "alardın?",
+    "options": [
+     [
+      "18",
+      "blue"
+     ],
+     [
+      "18e",
+      "green"
+     ]
+    ],
+    "handle": "@asifi4884",
+    "say": [
+     "Sən hansını alardın?",
+     "Şərhdə yaz!"
+    ]
+   },
+   {
+    "type": "engage",
+    "title": "Faydalı idi?",
+    "title2": "Dəstək ol!",
+    "handle": "@asifi4884",
+    "say": [
+     "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+    ]
+   }
+  ]
+ }
+}

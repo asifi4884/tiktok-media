@@ -89,6 +89,16 @@
    "date": "2026-12-06",
    "slot": "pm",
    "topic": "2026 App Store mükafatları: 45 finalçıdan 17 qalib; iPhone — (Not Boring) Camera, iPad — Mockup, Mac — Things 3, Watch — Bevel, Hearing Buddy canlı altyazı (Apple Newsroom 3 dek, 9to5Mac)"
+  },
+  {
+   "file": "v/20261207-sample-ios-27-3.mp4",
+   "date": "2026-12-07",
+   "slot": "sample",
+   "topic": "Nümunə (Remotion formatı): iOS 27.3 dekabrda — Siri AI, Safari şaquli tablar, adaptiv qaranlıq rejim, yeni Sağlamlıq, Çində Apple Intelligence (MacRumors)",
+   "cover": {
+    "variant": 1,
+    "palette": 4
+   }
   }
  ]
 }

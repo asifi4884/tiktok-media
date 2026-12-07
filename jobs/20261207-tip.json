@@ -1,0 +1,144 @@
+{
+ "file": "v/20261207-tip-vehicle-motion-cues.mp4",
+ "date": "2026-12-07",
+ "slot": "tip",
+ "topic": "Bilirdinmi: maşında ürəkbulanmanı azaldan nöqtələr — Settings → Accessibility → Motion → Vehicle Motion Cues → Automatic (Apple Support, MacRumors)",
+ "spec": {
+  "engine": "remotion",
+  "date": "7 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Settings",
+   "Accessibility",
+   "Motion",
+   "Vehicle",
+   "Cues",
+   "Automatic",
+   "iPhone",
+   "nöqtələr"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Maşında",
+    "title2": "ürək bulanır?",
+    "device": "phone",
+    "color": "blue",
+    "big": "STOP",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone",
+     "big": "STOP"
+    },
+    "say": "Bilirdinmi, iPhone maşında ürəkbulanmanı azalda bilər? Gəl, göstərim."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "orange",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "General",
+      "Accessibility",
+      "Camera",
+      "Control Center"
+     ],
+     "hi": 1
+    },
+    "say": "Əvvəlcə Settings-i aç və Accessibility bölməsinə gir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Accessibility",
+     "rows": [
+      "VoiceOver",
+      "Zoom",
+      "Display & Text Size",
+      "Motion"
+     ],
+     "hi": 3
+    },
+    "say": "Burada Motion sətrinə toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "3-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Motion",
+     "rows": [
+      "Vehicle Motion Cues",
+      "Reduce Motion",
+      "Dim Flashing Lights"
+     ],
+     "hi": 0
+    },
+    "say": "İndi Vehicle Motion Cues seçiminə daxil ol."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "Hazırdır!",
+    "screen": {
+     "kind": "list",
+     "title": "Vehicle Motion Cues",
+     "rows": [
+      "On",
+      "Automatic"
+     ],
+     "hi": 1
+    },
+    "say": "Automatic seç. Hazırdır! Maşın hərəkət edəndə nöqtələr özü görünəcək."
+   },
+   {
+    "type": "bignum",
+    "value": "•••",
+    "label": "NÖQTƏLƏR",
+    "sub": "maşınla birlikdə hərəkət edir",
+    "say": "Ekranın kənarındakı nöqtələr maşınla birlikdə hərəkət edir. Gözün də hərəkəti görür, ürəkbulanma azala bilər."
+   },
+   {
+    "type": "checks",
+    "title": "KİM ÜÇÜN?",
+    "items": [
+     {
+      "t": "Sərnişin",
+      "ok": true
+     },
+     {
+      "t": "Sürücü",
+      "ok": false
+     }
+    ],
+    "say": "Amma unutma: bu, yalnız sərnişin üçündür, sükan arxasında istifadə etmə."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Bunu bilirdin? Şərhdə yaz!"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "file": "v/20261207-sample-ios-27-3.mp4",
+ "date": "2026-12-07",
+ "slot": "sample",
+ "topic": "Nümunə (Remotion formatı): iOS 27.3 dekabrda — Siri AI, Safari şaquli tablar, adaptiv qaranlıq rejim, yeni Sağlamlıq, Çində Apple Intelligence (MacRumors)",
+ "spec": {
+  "engine": "remotion",
+  "date": "7 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "iOS",
+   "Siri",
+   "Safari",
+   "Çin"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone-un",
+    "title2": "dəyişir!",
+    "device": "phone",
+    "color": "blue",
+    "screen": {
+     "kind": "big",
+     "top": "iOS",
+     "big": "27.3"
+    },
+    "say": "Bu ay iPhone-un dəyişəcək! Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "3 noy",
+      "sub": "Beta 1"
+     },
+     {
+      "label": "Dekabr",
+      "sub": "Hamı üçün"
+     }
+    ],
+    "say": "iOS 27.3 dekabrda hamı üçün çıxır."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "SIRI AI",
+    "screen": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "t": "Bu şəkli Anama göndər",
+       "me": true
+      },
+      {
+       "t": "Göndərdim"
+      },
+      {
+       "t": "Sabah 9-a xatırlatma qoy",
+       "me": true
+      },
+      {
+       "t": "Hazırdır"
+      }
+     ]
+    },
+    "say": "Siri-yə yeni süni intellekt əmrləri gəlir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "ŞAQULİ TABLAR",
+    "screen": {
+     "kind": "list",
+     "title": "Tablar",
+     "rows": [
+      "apple.com",
+      "youtube.com",
+      "azercell.com",
+      "wikipedia.org",
+      "github.com"
+     ],
+     "hi": 2
+    },
+    "say": "Safari-də tablar indi şaquli düzülür."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "QARANLIQ REJİM",
+    "screen": {
+     "kind": "wipe"
+    },
+    "say": "Safari-yə adaptiv qaranlıq rejim gəlir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "pink",
+    "title": "YENİ SAĞLAMLIQ",
+    "screen": {
+     "kind": "rings",
+     "labels": [
+      "Ürək",
+      "Addım"
+     ]
+    },
+    "say": "Sağlamlıq tətbiqi tamamilə yenilənib."
+   },
+   {
+    "type": "bignum",
+    "value": "4",
+    "label": "HƏFTƏLİK PLAN",
+    "sub": "Fitness+ güc məşqi",
+    "blocks": 4,
+    "say": "Fitness+-da dörd həftəlik güc məşqi planı var."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "ÇİN",
+    "sub": "Apple Intelligence + Qwen",
+    "say": "Ən maraqlısı isə: Apple Intelligence Çinə gəlir!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "SIRI",
+    "b": "SAFARI",
+    "say": "Sən hansını gözləyirsən: Siri, yoxsa Safari?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

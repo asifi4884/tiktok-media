@@ -23,7 +23,9 @@ def run(job_path):
     json.dump(spec, open(sp, 'w'), ensure_ascii=False)
     out = os.path.join(work, 'out')
     final = os.path.join(work, 'final.mp4')
-    if spec.get('engine') == '3d':
+    if spec.get('engine') == 'remotion':
+        subprocess.run(['python3', os.path.join(ROOT, 'remotion', 'render.py'), sp, out, final, os.path.join(ROOT, 'manifest.json')], check=True)
+    elif spec.get('engine') == '3d':
         subprocess.run(['bash', os.path.join(ROOT, 'tool3d', 'build3d.sh'), sp, out, final], check=True)
     else:
         subprocess.run(['bash', os.path.join(TOOL, 'build.sh'), sp, out, final], check=True)
@@ -35,7 +37,11 @@ def run(job_path):
     mp = os.path.join(ROOT, 'manifest.json')
     m = json.load(open(mp))
     vids = [v for v in m['videos'] if v.get('file') != f]
-    vids.append({'file': f, 'date': job['date'], 'slot': job['slot'], 'topic': job['topic']})
+    entry = {'file': f, 'date': job['date'], 'slot': job['slot'], 'topic': job['topic']}
+    cj = final[:-4] + '_cover.json'
+    if os.path.exists(cj):  # remotion engine: remember the cover layout/palette so the next videos pick different ones
+        entry['cover'] = json.load(open(cj))
+    vids.append(entry)
     # drop videos older than 7 days (keep topic lines), keep last 60 entries
     cutoff = (datetime.date.fromisoformat(job['date']) - datetime.timedelta(days=7)).isoformat()
     for v in vids:

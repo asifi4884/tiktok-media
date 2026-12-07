@@ -1,0 +1,147 @@
+{
+ "file": "v/20261207-pm-8-yeni-mehsul.mp4",
+ "date": "2026-12-07",
+ "slot": "pm",
+ "topic": "Şayiə: Apple 2027-nin ilk yarısında 8 yeni məhsul — MacBook Neo (12 GB), iPad (A19), MacBook Air M6, iPhone 18/18e, iPhone Air 2, iPad Air OLED, iPad Pro; iki dalğa (Gurman/Bloomberg, MacRumors, 9to5Mac 7 dekabr)",
+ "spec": {
+  "engine": "remotion",
+  "date": "7 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Apple",
+   "MacBook",
+   "iPad",
+   "iPhone",
+   "OLED",
+   "səkkiz",
+   "şayiə",
+   "Şayiəyə"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "8 yeni",
+    "title2": "Apple məhsulu",
+    "device": "laptop",
+    "color": "yellow",
+    "big": "8",
+    "screen": {
+     "kind": "big",
+     "top": "ŞAYİƏ",
+     "big": "2027",
+     "sub": "8 yeni məhsul"
+    },
+    "say": "Şayiəyə görə, Apple səkkiz yeni məhsul hazırlayır! Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT? (ŞAYİƏ)",
+    "points": [
+     {
+      "label": "Dalğa 1",
+      "sub": "fevral-mart"
+     },
+     {
+      "label": "Dalğa 2",
+      "sub": "mart-aprel"
+     }
+    ],
+    "say": "İlk dalğa fevral və ya martda gözlənilir."
+   },
+   {
+    "type": "device",
+    "device": "laptop",
+    "color": "pink",
+    "title": "MACBOOK NEO",
+    "title2": "şayiə: 12 GB yaddaş",
+    "screen": {
+     "kind": "big",
+     "top": "MacBook Neo",
+     "big": "A19 Pro",
+     "sub": "12 GB RAM"
+    },
+    "say": "Yeni MacBook Neo on iki giqabayt operativ yaddaş ala bilər."
+   },
+   {
+    "type": "device",
+    "device": "tablet",
+    "color": "blue",
+    "title": "SADƏ iPAD",
+    "title2": "şayiə: A19 çipi",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Apple Intelligence",
+       "ok": true
+      },
+      {
+       "t": "A19 çipi",
+       "ok": true
+      },
+      {
+       "t": "Wi-Fi 7",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Ən sadə iPad-ə isə Apple Intelligence gözlənilir."
+   },
+   {
+    "type": "bignum",
+    "value": "M6",
+    "label": "YENİ MACBOOK AIR",
+    "sub": "şayiə: yeni nəsil çip",
+    "say": "MacBook Air yeni M6 çipinə keçə bilər."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "gold",
+    "title": "iPHONE AIR 2",
+    "title2": "şayiə: 2-ci dalğa",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Ultra Wide kamera",
+       "ok": true
+      },
+      {
+       "t": "Güclü batareya",
+       "ok": true
+      },
+      {
+       "t": "A20 Pro",
+       "ok": true
+      }
+     ]
+    },
+    "say": "iPhone Air ikiyə ikinci kamera əlavə oluna bilər."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ŞAYİƏ",
+    "big": "iPAD AIR",
+    "sub": "OLED ekran, daha nazik",
+    "say": "Ən maraqlısı isə: iPad Air OLED ekran ala, həm də nazilə bilər!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "iPAD",
+    "b": "MAC",
+    "say": "Dərs və iş üçün hansı yaxşıdır: iPad, yoxsa Mac?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

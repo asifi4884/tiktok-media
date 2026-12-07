@@ -105,6 +105,28 @@
    "date": "2026-12-07",
    "slot": "ep",
    "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir"
+  },
+  {
+   "file": "v/20261207-am-duo-face-unlock.mp4",
+   "date": "2026-12-07",
+   "slot": "am",
+   "topic": "iOS 27.3: iPhone Duo qatlanmış halda xarici kamera ilə üzlə açılır (Apple Pay/parollar üçün Touch ID, 45 dəq), Close to Lock, bir əl rejimi; Face ID-yə yer yoxdur (MacRumors 16 noy, ghacks, iClarified, 9to5Mac 2-4 dek)",
+   "cover": {
+    "variant": 0,
+    "palette": 1
+   }
+  },
+  {
+   "file": "v/20261207-ep-evening-v2.mp4",
+   "date": "2026-12-07",
+   "slot": "ep",
+   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir"
+  },
+  {
+   "file": "v/20261207-ep-morning.mp4",
+   "date": "2026-12-07",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu həftə Azərbaycanda — 7 dekabr – 13 dekabr · 95 tədbir"
   }
  ]
 }

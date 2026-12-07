@@ -127,6 +127,16 @@
    "date": "2026-12-07",
    "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 7 dekabr – 13 dekabr · 95 tədbir"
+  },
+  {
+   "file": "v/20261207-tip-vehicle-motion-cues.mp4",
+   "date": "2026-12-07",
+   "slot": "tip",
+   "topic": "Bilirdinmi: maşında ürəkbulanmanı azaldan nöqtələr — Settings → Accessibility → Motion → Vehicle Motion Cues → Automatic (Apple Support, MacRumors)",
+   "cover": {
+    "variant": 2,
+    "palette": 0
+   }
   }
  ]
 }

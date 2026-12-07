@@ -1,0 +1,46 @@
+{
+ "file": "v/20261207-ep-evening.mp4",
+ "date": "2026-12-07",
+ "slot": "ep",
+ "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir",
+ "spec": {
+  "engine": "slides",
+  "accent": "#7c5cff",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "scenes": [
+   {
+    "type": "slide",
+    "img": "https://eventpulse.az/social/2026-12-07-evening/tt-01.jpg",
+    "say": "Bakıdan kənarda bu həftə! doqquz şəhər və rayonda on iki tədbir. Bakıdan kənarda da həyat qaynayır."
+   },
+   {
+    "type": "slide",
+    "img": "https://eventpulse.az/social/2026-12-07-evening/tt-02.jpg",
+    "say": "Araz-Naxçıvan, Qarabağ, Misli Premyer Liqası. Həmçinin Xankəndi, Gəncəbasar, və daha çoxu."
+   },
+   {
+    "type": "slide",
+    "img": "https://eventpulse.az/social/2026-12-07-evening/tt-03.jpg",
+    "say": "Şamaxı, Sumqayıt, Misli Premyer Liqası. Həmçinin Cüdo üzrə U-on dörd ölkə birinciliyi, və daha çoxu."
+   },
+   {
+    "type": "slide",
+    "img": "https://eventpulse.az/social/2026-12-07-evening/tt-04.jpg",
+    "say": "Xanuma. Həmçinin Yaşım Yolun Yarısı, İzzət Bağırovun solo, və daha çoxu."
+   },
+   {
+    "type": "slide",
+    "img": "https://eventpulse.az/social/2026-12-07-evening/tt-05.jpg",
+    "say": "Bilirdinizmi? Böyük tədbir xəbərdarlığı. beş mindən çox insanın gözləndiyi tədbirlər növbəti yeddi gün üçün saytın yuxarısında ayrıca göstərilir."
+   },
+   {
+    "type": "slide",
+    "img": "https://eventpulse.az/social/2026-12-07-evening/tt-06.jpg",
+    "say": "Tam siyahı və xəritə saytımızda. İzləyin ki, heç nəyi qaçırmayasınız!"
+   }
+  ]
+ }
+}

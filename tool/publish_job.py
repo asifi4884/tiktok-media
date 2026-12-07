@@ -13,7 +13,7 @@ TOOL = os.path.join(ROOT, 'tool')
 def run(job_path):
     job = json.load(open(job_path))
     f = job['file']
-    if not re.fullmatch(r'v/\d{8}-(am|pm|noon|tip|sample)-[a-z0-9-]+\.mp4', f):
+    if not re.fullmatch(r'v/\d{8}-(am|pm|noon|tip|sample|ep)-[a-z0-9-]+\.mp4', f):
         sys.exit(f'bad file name: {f}')
     work = os.path.join('/tmp', 'build-' + os.path.basename(job_path)[:-5])
     os.makedirs(work, exist_ok=True)
@@ -23,7 +23,7 @@ def run(job_path):
     json.dump(spec, open(sp, 'w'), ensure_ascii=False)
     out = os.path.join(work, 'out')
     final = os.path.join(work, 'final.mp4')
-    if spec.get('engine') == 'remotion':
+    if spec.get('engine') in ('remotion', 'slides'):
         subprocess.run(['python3', os.path.join(ROOT, 'remotion', 'render.py'), sp, out, final, os.path.join(ROOT, 'manifest.json')], check=True)
     elif spec.get('engine') == '3d':
         subprocess.run(['bash', os.path.join(ROOT, 'tool3d', 'build3d.sh'), sp, out, final], check=True)

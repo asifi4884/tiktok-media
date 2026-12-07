@@ -6,7 +6,7 @@ usage:
   render.py spec.json outdir --still out.png [frame]      one still (default: the cover frame), no key needed
 The cover (hook layout 0-4 + palette 0-5) is picked so it differs from the last videos in manifest.json.
 """
-import sys, os, json, math, hashlib, random, subprocess
+import sys, os, json, math, hashlib, random, subprocess, shutil, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -15,7 +15,7 @@ import render as R2  # tts(), adur(), voice_key()
 
 FPS = 30
 LEAD = 0.25
-MIN = {'hook': 3.4, 'device': 3.6, 'timeline': 4.0, 'bignum': 3.4, 'checks': 4.0, 'versus': 3.8, 'surprise': 3.6, 'engage': 4.8}
+MIN = {'hook': 3.4, 'device': 3.6, 'timeline': 4.0, 'bignum': 3.4, 'checks': 4.0, 'versus': 3.8, 'surprise': 3.6, 'engage': 4.8, 'slide': 2.8}
 N_VARIANTS, N_PALETTES = 5, 6
 
 
@@ -65,19 +65,36 @@ def main():
     full = not mode.startswith('--')
     manifest = sys.argv[4] if full and len(sys.argv) > 4 else os.path.join(ROOT, 'manifest.json')
     tim = plan(spec, outdir, need_audio=full)
-    cover = pick_cover(spec, manifest)
-    props = {'spec': spec, 'tim': [{k: t[k] for k in ('frames', 'lead', 'ad')} for t in tim], 'cover': cover}
+    T = [{k: t[k] for k in ('frames', 'lead', 'ad')} for t in tim]
+    if spec.get('engine') == 'slides':  # EventPulse: animate ready-made 9:16 slides (see eventpulse/video_job.py)
+        comp, cover = 'Slides', None
+        tag = 'job-' + hashlib.sha1(outdir.encode()).hexdigest()[:8]
+        pub = os.path.join(HERE, 'public', tag); os.makedirs(pub, exist_ok=True)
+        imgs = []
+        for i, s in enumerate(spec['scenes']):
+            dst = os.path.join(pub, f'{i:02d}.jpg')
+            if s['img'].startswith('http'):
+                req = urllib.request.Request(s['img'], headers={'User-Agent': 'Mozilla/5.0 tiktok-media renderer'})
+                open(dst, 'wb').write(urllib.request.urlopen(req, timeout=60).read())
+            else:
+                shutil.copy(s['img'], dst)
+            imgs.append(f'{tag}/{i:02d}.jpg')
+        props = {'images': imgs, 'tim': T, 'accent': spec.get('accent', '#7c5cff')}
+        cover_frame = 20
+    else:
+        comp, cover = 'News', pick_cover(spec, manifest)
+        props = {'spec': spec, 'tim': T, 'cover': cover}
+        cover_frame = int(spec.get('cover_time', 1.5) * FPS)
     pp = os.path.join(outdir, 'props.json')
     json.dump(props, open(pp, 'w'), ensure_ascii=False)
-    cover_frame = int(spec.get('cover_time', 1.5) * FPS)
     if mode == '--props':
-        print(pp, json.dumps(cover)); return
+        print(pp, json.dumps(cover), 'frames:', [t['frames'] for t in T]); return
     if mode == '--still':
         fr = sys.argv[5] if len(sys.argv) > 5 else str(cover_frame)
-        npx('still', 'News', os.path.abspath(sys.argv[4]), f'--props={pp}', f'--frame={fr}'); return
+        npx('still', comp, os.path.abspath(sys.argv[4]), f'--props={pp}', f'--frame={fr}'); return
 
     final = os.path.abspath(mode); out = outdir
-    npx('render', 'News', f'{out}/vj.mp4', f'--props={pp}', '--codec=h264', '--crf=18', '--x264-preset=veryfast', f'--concurrency={os.cpu_count() or 2}')
+    npx('render', comp, f'{out}/vj.mp4', f'--props={pp}', '--codec=h264', '--crf=18', '--x264-preset=veryfast', f'--concurrency={os.cpu_count() or 2}')
     # voice: each scene's speech starts LEAD s into its scene, padded to the scene length
     lst = []
     for i, t in enumerate(tim):
@@ -97,8 +114,9 @@ def main():
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{out}/vj.mp4', '-i', f'{out}/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                     '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', final + '.part.mp4'], check=True)
     os.replace(final + '.part.mp4', final)
-    npx('still', 'News', final[:-4] + '_cover.png', f'--props={pp}', f'--frame={cover_frame}')
-    json.dump(cover, open(final[:-4] + '_cover.json', 'w'))
+    npx('still', comp, final[:-4] + '_cover.png', f'--props={pp}', f'--frame={cover_frame}')
+    if cover:
+        json.dump(cover, open(final[:-4] + '_cover.json', 'w'))
     print('done', final, json.dumps(cover))
 
 

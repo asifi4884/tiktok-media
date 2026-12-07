@@ -19,7 +19,8 @@ const CAT: Record<string, string> = { music: "#ff2d92", sport: "#30d158", cultur
 const Bg: React.FC<{ c: string }> = ({ c }) => {
   const f = useCurrentFrame();
   const blob = (x: number, y: number, s: number, col: string, sp: number, o: number) => (
-    <div style={{ position: "absolute", left: x + Math.sin(f / sp) * 110, top: y + Math.cos(f / (sp * 1.3)) * 130, width: s, height: s, borderRadius: "50%", background: col, filter: "blur(150px)", opacity: o }} />
+    <div style={{ position: "absolute", left: x + Math.sin(f / sp) * 110 - s * 0.4, top: y + Math.cos(f / (sp * 1.3)) * 130 - s * 0.4, width: s * 1.8, height: s * 1.8,
+      background: `radial-gradient(circle, ${col} 0%, transparent 62%)`, opacity: o }} />
   );
   return (
     <AbsoluteFill style={{ background: `linear-gradient(165deg, ${BRAND[2]}, #0b0820 70%)`, overflow: "hidden" }}>

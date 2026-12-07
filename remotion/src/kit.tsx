@@ -23,8 +23,8 @@ export const grad = (p: number, deg = 90) => `linear-gradient(${deg}deg,${PALETT
 export const Background: React.FC<{ hue: number; light?: boolean }> = ({ hue, light }) => {
   const f = useCurrentFrame();
   const blob = (x: number, y: number, s: number, h: number, sp: number) => (
-    <div style={{ position: "absolute", left: x + Math.sin(f / sp) * 120, top: y + Math.cos(f / (sp * 1.3)) * 140, width: s, height: s,
-      borderRadius: "50%", background: `hsl(${h} 90% ${light ? 75 : 55}%)`, filter: "blur(160px)", opacity: light ? 0.6 : 0.55 }} />
+    <div style={{ position: "absolute", left: x + Math.sin(f / sp) * 120 - s * 0.4, top: y + Math.cos(f / (sp * 1.3)) * 140 - s * 0.4, width: s * 1.8, height: s * 1.8,
+      background: `radial-gradient(circle, hsl(${h} 90% ${light ? 75 : 55}%) 0%, transparent 62%)`, opacity: light ? 0.6 : 0.55 }} />
   );
   return (
     <AbsoluteFill style={{ background: light ? "#f2f2f5" : "#05060b", overflow: "hidden" }}>

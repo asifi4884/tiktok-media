@@ -135,9 +135,9 @@ def build_spec(bs, slot, day):
     cities = bs.city_names(); events = bs.load_events()
     kind, title, sub, sections = bs.plan(slot, day, events, cities)
     if kind == "week":
-        picked = [evs[0] for _, evs, _ in sections if evs][:7]
+        picked = [evs[0] for _, evs, _ in sections if evs][:6]
     else:
-        picked = sorted([e for _, evs, _ in sections for e in evs][:6], key=lambda e: (max(e["_s"], day), e.get("time") or "99"))
+        picked = sorted([e for _, evs, _ in sections for e in evs][:5], key=lambda e: (max(e["_s"], day), e.get("time") or "99"))
     m = re.search(r"(\d+)\s*tədbir", sub)
     n = int(m.group(1)) if m else len({e["id"] for _, evs, _ in sections for e in evs})
     icons = []

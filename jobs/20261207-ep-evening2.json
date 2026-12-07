@@ -1,0 +1,150 @@
+{
+ "file": "v/20261207-ep-evening-v2.mp4",
+ "date": "2026-12-07",
+ "slot": "ep",
+ "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "REGİONLAR",
+    "title": "Bakıdan kənarda bu həftə",
+    "sub": "9 şəhər və rayonda 12 tədbir",
+    "count": 12,
+    "icons": [
+     "⚽"
+    ],
+    "say": "Bu həftə Bakıdan kənarda on iki tədbir var! Bölgələrdə nələr olur, baxaq."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Araz-Naxçıvan – Qarabağ, Misli Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "7",
+     "mon": "dek",
+     "wday": "Bazar ertəsi",
+     "time": "14:30",
+     "venue": "Şamaxı şəhər stadionu",
+     "city": "Şamaxı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bazar ertəsi, yeddi dekabr saat on dörd otuzda Şamaxı şəhər stadionunda Araz-Naxçıvan ilə Qarabağ qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Karvan-Yevlax – Şahdağ Qusar, Azərbaycan Birinci Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "9",
+     "mon": "dek",
+     "wday": "Çərşənbə",
+     "time": "14:00",
+     "venue": "Yevlax şəhər stadionu",
+     "city": "Yevlax",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin çərşənbə, doqquz dekabr saat on dörddə Yevlax şəhər stadionunda Karvan-Yevlax ilə Şahdağ Qusar qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Xankəndi – Gəncəbasar, Azərbaycan Birinci Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "10",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "18:30",
+     "venue": "Xankəndi şəhər stadionu",
+     "city": "Xankəndi",
+     "big": false,
+     "range": null
+    },
+    "say": "Ardınca cümə axşamı, on dekabr saat on səkkiz otuzda Xankəndi şəhər stadionunda Xankəndi ilə Gəncəbasar qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Şamaxı – Sumqayıt, Misli Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "11",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "14:00",
+     "venue": "Şamaxı şəhər stadionu",
+     "city": "Şamaxı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də cümə, on bir dekabr saat on dörddə Şamaxı şəhər stadionunda Şamaxı ilə Sumqayıt qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Qəbələ – Kəpəz, Misli Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "11",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "16:30",
+     "venue": "Qəbələ şəhər stadionu",
+     "city": "Qəbələ",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra cümə, on bir dekabr saat on altı otuzda Qəbələ şəhər stadionunda Qəbələ ilə Kəpəz qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Cüdo üzrə U-14 ölkə birinciliyi",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "13",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "10:00",
+     "venue": "Abşeron Olimpiya İdman Kompleksi",
+     "city": "Abşeron",
+     "big": false,
+     "range": "13 dekabr – 15 dekabr"
+    },
+    "say": "Həmçinin bazar, on üç dekabr saat onda Abşeron Olimpiya İdman Kompleksində: Cüdo üzrə U on dörd ölkə birinciliyi."
+   },
+   {
+    "type": "feature",
+    "icon": "🔔",
+    "title": "Böyük tədbir xəbərdarlığı",
+    "text": "5 000-dən çox insanın gözləndiyi tədbirlər növbəti 7 gün üçün saytın yuxarısında ayrıca göstərilir.",
+    "say": "Bilirdinizmi? Böyük tədbir xəbərdarlığı. Beş mindən çox insanın gözləndiyi tədbirlər növbəti yeddi gün üçün saytın yuxarısında ayrıca göstərilir."
+   },
+   {
+    "type": "cta",
+    "line": "Həftənizi indidən planlayın",
+    "say": "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"
+   }
+  ]
+ }
+}

@@ -23,7 +23,7 @@ def run(job_path):
     json.dump(spec, open(sp, 'w'), ensure_ascii=False)
     out = os.path.join(work, 'out')
     final = os.path.join(work, 'final.mp4')
-    if spec.get('engine') in ('remotion', 'slides'):
+    if spec.get('engine') in ('remotion', 'slides', 'events'):
         subprocess.run(['python3', os.path.join(ROOT, 'remotion', 'render.py'), sp, out, final, os.path.join(ROOT, 'manifest.json')], check=True)
     elif spec.get('engine') == '3d':
         subprocess.run(['bash', os.path.join(ROOT, 'tool3d', 'build3d.sh'), sp, out, final], check=True)

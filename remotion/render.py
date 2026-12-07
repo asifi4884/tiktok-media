@@ -15,7 +15,7 @@ import render as R2  # tts(), adur(), voice_key()
 
 FPS = 30
 LEAD = 0.25
-MIN = {'hook': 3.4, 'device': 3.6, 'timeline': 4.0, 'bignum': 3.4, 'checks': 4.0, 'versus': 3.8, 'surprise': 3.6, 'engage': 4.8, 'slide': 2.8}
+MIN = {'hook': 3.4, 'device': 3.6, 'timeline': 4.0, 'bignum': 3.4, 'checks': 4.0, 'versus': 3.8, 'surprise': 3.6, 'engage': 4.8, 'slide': 2.8, 'cover': 3.6, 'event': 3.4, 'feature': 4.2, 'cta': 5.2}
 N_VARIANTS, N_PALETTES = 5, 6
 
 
@@ -81,6 +81,10 @@ def main():
             imgs.append(f'{tag}/{i:02d}.jpg')
         props = {'images': imgs, 'tim': T, 'accent': spec.get('accent', '#7c5cff')}
         cover_frame = 20
+    elif spec.get('engine') == 'events':  # EventPulse: video built from event data (see eventpulse/video_job.py)
+        comp, cover = 'Events', None
+        props = {'spec': spec, 'tim': T}
+        cover_frame = 45
     else:
         comp, cover = 'News', pick_cover(spec, manifest)
         props = {'spec': spec, 'tim': T, 'cover': cover}

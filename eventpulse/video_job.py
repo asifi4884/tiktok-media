@@ -1,4 +1,4 @@
-"""Make render jobs for EventPulse daily videos (voice-over + animated slides) from the day's post.json.
+"""Make render jobs for EventPulse daily videos (voiced, built from the event data) from the day's post.json.
 
 usage: python3 eventpulse/video_job.py --ep-root ~/eventpulse [--date YYYY-MM-DD] [--slot morning|evening|both]
 Writes jobs/<YYYYMMDD>-ep-<slot>.json in this repo (tiktok-media). Pushing them makes the "Render video" workflow
@@ -14,7 +14,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
 VOICE = {"voice_id": "ZQJv3hwvRAIC7fvWZ1Qr", "model": "eleven_v4"}
-ACCENT = {"morning": "#ff9f0a", "evening": "#7c5cff"}
 
 ONES = ["", "bir", "iki", "üç", "dörd", "beş", "altı", "yeddi", "səkkiz", "doqquz"]
 TENS = ["", "on", "iyirmi", "otuz", "qırx", "əlli", "altmış", "yetmiş", "səksən", "doxsan"]
@@ -46,6 +45,7 @@ def ordinal(w):
 def speak(s):
     """Text as it should be read aloud: times, date ranges, ordinals and numbers in words, symbols out."""
     M = "|".join(MONTHS)
+    s = re.sub(r"\b([A-Z])-(?=\d)", r"\1 ", s)
     s = re.sub(r"\b(\d{1,2}):(\d{2})\b", lambda m: "saat " + words(m.group(1)) + ("" if m.group(2) == "00" else " " + words(m.group(2))), s)
     s = re.sub(rf"(\d+) ({M}) [–—-] (\d+) ({M})",
                lambda m: f"{words(m.group(1))} {m.group(2)}{'dən' if m.group(2) == 'aprel' else 'dan'} {words(m.group(3))} {m.group(4)}{'ə' if m.group(4) == 'aprel' else 'a'} qədər", s)
@@ -57,41 +57,115 @@ def speak(s):
     return re.sub(r"\s+", " ", s).strip(" ,.")
 
 
-def short(title, limit=46):
+def short(title, limit=50):
     t = title.strip()
+    if len(t) > limit and " və " in t[:limit]: t = t[:t[:limit].rindex(" və ")]
     if len(t) > limit and " — " in t: t = t.split(" — ")[0]
     if len(t) > limit and ", " in t: t = t.split(", ")[0]
     if len(t) > limit: t = t[:limit].rsplit(" ", 1)[0]
     return t
 
 
-HOOK = {"today": "Bu gün hara gedək?", "week": "Həftəni birlikdə planlayaq.", "tomorrow": "Sabahı indidən planlayın.",
-        "weekend": "Həftəsonu planınız hazırdır?", "family": "Uşaqlarla həftəsonu üçün ideyalar.",
-        "regions": "Bakıdan kənarda da həyat qaynayır.", "nextweek": "Gələn həftəyə hazırlaşaq.", "big": "Bu tədbirləri qaçırmayın!"}
-OUTRO = ["Hamısı EventPulse saytında, link profildədir. Bizi izləyin!",
-         "Tam siyahı və xəritə saytımızda. İzləyin ki, heç nəyi qaçırmayasınız!",
-         "Hər gün yeni tədbirlər. Yadda saxlayın və dostunuzla paylaşın!",
-         "Daha çoxu üçün profildəki linkə keçin. Bizi izləyin!"]
+KICK = {"week": "BU HƏFTƏ", "today": "BU GÜN", "tomorrow": "SABAH", "weekend": "HƏFTƏSONU", "family": "UŞAQLARLA",
+        "regions": "REGİONLAR", "nextweek": "GƏLƏN HƏFTƏ", "big": "ƏN BÖYÜKLƏR"}
+COVER_SAY = {
+    "week": "Bu həftə Azərbaycanda {n} tədbir var! Ən maraqlılarını sizin üçün seçdik.",
+    "today": "Bu gün Azərbaycanda {n} tədbir var. Gəlin baxaq, hara gedək!",
+    "tomorrow": "Sabah {n} tədbir var. Planınızı indidən qurun!",
+    "weekend": "Həftəsonu {n} tədbir gözləyir. Hara gedəcəksiniz?",
+    "family": "Həftəsonu uşaqlarla hara getmək olar? Sizin üçün seçdik.",
+    "regions": "Bu həftə Bakıdan kənarda {n} tədbir var! Bölgələrdə nələr olur, baxaq.",
+    "nextweek": "Gələn həftənin ən maraqlı tədbirləri. Qaçırmayın!",
+    "big": "Qarşıdakı otuz günün ən böyük tədbirləri. Bunları qaçırmayın!"}
+OPENERS = ["Sonra", "Həmçinin", "Ardınca", "Bir də"]
+CTA_LINE = ["Heç bir tədbiri qaçırmayın", "Bütün tədbirlər bir yerdə", "Həftənizi indidən planlayın"]
+CTA_SAY = ["Bütün tədbirlər, xəritə və filtrlər Event Pulse nöqtə a zet saytında. Link profildədir, bizi izləyin!",
+           "Daha çox tədbir üçün Event Pulse nöqtə a zet saytına keçin. Hər gün yenilənir, izləməyi unutmayın!",
+           "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"]
 
 
-def narration(bs, slot, day):
+def loc(phrase, poss=True):
+    """Locative case: 'Baku Arena' -> 'Baku Arenada', 'Muğam Mərkəzi' -> 'Muğam Mərkəzində', 'Gəncə' -> 'Gəncədə'."""
+    p = phrase.strip()
+    v = [c for c in p.lower() if c in "aıoueəiöü"]
+    suf = "da" if (v and v[-1] in "aıou") else "də"
+    if poss and " " in p and p[-1] in "ıiuü":
+        suf = "n" + suf
+    return p + suf
+
+
+def when_say(e, kind, day, bs, first):
+    s, en = e["_s"], e["_e"]
+    t = e.get("time")
+    tm = ""
+    if t and re.fullmatch(r"\d{1,2}:\d{2}", t):
+        h, m = t.split(":")
+        tm = "saat " + loc(words(h) + ("" if m == "00" else " " + words(m)), poss=False)
+    if kind == "today":
+        if s < day:
+            return f"{words(en.day)} {bs.MONTHS[en.month - 1]}{'ə' if en.month == 4 else 'a'} qədər davam edir"
+        return tm or "bu gün"
+    d = max(s, day)
+    wd = bs.WDAYS[d.weekday()]
+    if kind != "week":
+        wd = f"{wd}, {words(d.day)} {bs.MONTHS[d.month - 1]}"
+    out = f"{wd} {tm}".strip()
+    return out if first else out[0].lower() + out[1:]
+
+
+def event_say(e, kind, day, bs, cities, i):
+    title = e["title"]["az"]
+    city = cities.get(e["city"], "")
+    venue = e["venue"]["az"].split(",")[0].strip()
+    place = loc(venue) if len(venue) <= 38 else (loc(city) if city else "")
+    when = when_say(e, kind, day, bs, first=(i == 0))
+    lead = ("" if i == 0 else OPENERS[(i - 1 + day.toordinal()) % len(OPENERS)] + " ")
+    core = title.split(", ")[0]
+    core = core.split(": ", 1)[1] if ": " in core else core
+    teams = core.split(" – ")
+    is_team = lambda x: len(x) < 30 and len(x.split()) <= 3 and all(w[:1].isupper() for w in x.split())
+    if e["category"] == "sport" and len(teams) == 2 and all(is_team(x) for x in teams):
+        return f"{lead}{when} {place} {speak(teams[0])} ilə {speak(teams[1])} qarşılaşır.".replace("  ", " ")
+    if "davam edir" in when:
+        return f"{lead}{speak(short(title))} {place} {when}.".replace("  ", " ")
+    return f"{lead}{when} {place}: {speak(short(title))}.".replace("  ", " ").replace(" :", ":")
+
+
+def build_spec(bs, slot, day):
     cities = bs.city_names(); events = bs.load_events()
     kind, title, sub, sections = bs.plan(slot, day, events, cities)
-    says = [f"{title}! {speak(sub)}. {HOOK.get(kind, '')}"]
-    for head, evs, sday in sections:
-        names = [speak(short(e["title"]["az"])) for e in evs[:2]]
-        lead = speak(head) + ": " if head else ""
-        first = evs[0]
-        t = first.get("time") if kind == "today" else None
-        line = lead + (names[0] + (f", {speak(t)}" if t else ""))
-        if len(names) > 1: line += f". Həmçinin {names[1]}"
-        says.append(line + (", və daha çoxu." if len(evs) > 2 else "."))
+    if kind == "week":
+        picked = [evs[0] for _, evs, _ in sections if evs][:7]
+    else:
+        picked = sorted([e for _, evs, _ in sections for e in evs][:6], key=lambda e: (max(e["_s"], day), e.get("time") or "99"))
+    m = re.search(r"(\d+)\s*tədbir", sub)
+    n = int(m.group(1)) if m else len({e["id"] for _, evs, _ in sections for e in evs})
+    icons = []
+    for e in picked:
+        ic = bs.CATS.get(e["category"], ("", "🎉"))[1]
+        if ic not in icons: icons.append(ic)
+    scenes = [{"type": "cover", "kicker": KICK.get(kind, "TƏDBİRLƏR"), "title": title, "sub": sub, "count": n, "icons": icons[:4],
+               "say": COVER_SAY.get(kind, "Ən maraqlı tədbirləri sizin üçün seçdik.").format(n=words(n))}]
+    for i, e in enumerate(picked):
+        d = max(e["_s"], day) if kind == "today" else e["_s"]
+        label, icon = bs.CATS.get(e["category"], ("Tədbir", "🎉"))
+        ev = {"title": e["title"]["az"], "cat": e["category"], "icon": icon, "catLabel": label,
+              "day": str(d.day), "mon": bs.MONTHS[d.month - 1][:3], "wday": bs.WDAYS[d.weekday()],
+              "time": e.get("time") or None, "venue": e["venue"]["az"], "city": cities.get(e["city"], ""),
+              "big": e.get("attendance", 0) >= 5000,
+              "range": f"{bs.dstr(e['_s'])} – {bs.dstr(e['_e'])}" if e["_s"] != e["_e"] else None}
+        scenes.append({"type": "event", "ev": ev, "say": event_say(e, kind, day, bs, cities, i)})
     if slot == "evening":
         up = [e for e in events if e["_e"] >= day]
         feat = bs.fill(bs.feature_for(day), {"total": len(up), "cities": len({e["city"] for e in up})})
-        says.append(f"Bilirdinizmi? {speak(feat['title'])}. {speak(feat['text'].split('. ')[0])}.")
-    says.append(OUTRO[day.toordinal() % len(OUTRO)])
-    return title, sub, says
+        first = feat["text"].split(". ")[0].rstrip(".")
+        scenes.append({"type": "feature", "icon": feat["icon"], "title": feat["title"], "text": first + ".",
+                       "say": f"Bilirdinizmi? {speak(feat['title'])}. {speak(first)}."})
+    k = day.toordinal() + (0 if slot == "morning" else 1)
+    scenes.append({"type": "cta", "line": CTA_LINE[k % len(CTA_LINE)], "say": CTA_SAY[k % len(CTA_SAY)]})
+    for sc in scenes:  # capital letter after every sentence end
+        sc["say"] = re.sub(r"(^|[.!?] )([a-zçəğıöşü])", lambda m: m.group(1) + m.group(2).upper(), sc["say"])
+    return title, sub, {"engine": "events", "voice": VOICE, "keywords": ["Event", "Pulse"], "scenes": scenes}
 
 
 def main():
@@ -109,20 +183,14 @@ def main():
         pj = ep / "public" / "social" / f"{day.isoformat()}-{slot}" / "post.json"
         if not pj.exists():
             print(f"{slot}: no post.json ({pj}) — skipped"); continue
-        post = json.loads(pj.read_text(encoding="utf-8"))
-        title, sub, says = narration(bs, slot, day)
-        imgs = post["images_tt"]
-        if len(imgs) != len(says):
-            sys.exit(f"{slot}: {len(imgs)} slides but {len(says)} narration lines — events.json changed since the slides were built; rebuild the slides first")
-        spec = {"engine": "slides", "accent": ACCENT[slot], "voice": VOICE,
-                "scenes": [{"type": "slide", "img": u, "say": s} for u, s in zip(imgs, says)]}
+        title, sub, spec = build_spec(bs, slot, day)
         name = f"{day.strftime('%Y%m%d')}-ep-{slot}"
         job = {"file": f"v/{name}.mp4", "date": day.isoformat(), "slot": "ep",
                "topic": f"EventPulse {slot}: {title} — {sub}", "spec": spec}
         out = REPO / "jobs" / f"{name}.json"
         out.write_text(json.dumps(job, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"{slot}: {len(says)} slides → {out.relative_to(REPO)}")
-        for s in says: print("   ", s)
+        print(f"{slot}: {len(spec['scenes'])} scenes → {out.relative_to(REPO)}")
+        for sc in spec["scenes"]: print("   ", sc["say"])
 
 
 if __name__ == "__main__":

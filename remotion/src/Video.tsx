@@ -11,7 +11,7 @@ export type Props = {
 };
 
 /* Word-by-word captions: the current chunk (<= ~22 chars) is shown, the spoken word turns yellow and pops. */
-const Caption: React.FC<{ text: string; t: Timing; keywords: string[]; dark: boolean; hideUntil: number }> = ({ text, t, keywords, dark, hideUntil }) => {
+export const Caption: React.FC<{ text: string; t: Timing; keywords: string[]; dark: boolean; hideUntil: number }> = ({ text, t, keywords, dark, hideUntil }) => {
   const f = useCurrentFrame();
   if (f < hideUntil) return null;
   const words = text.split(/\s+/).filter(Boolean);

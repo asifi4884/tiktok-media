@@ -169,6 +169,16 @@
    "date": "2026-12-08",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 8 dekabr · 28 tədbir"
+  },
+  {
+   "file": "v/20261208-tip-background-sounds.mp4",
+   "date": "2026-12-08",
+   "slot": "tip",
+   "topic": "Bilirdinmi: tətbiqsiz yağış səsi — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain, taymer iOS 26+ (Apple Support, MacRumors)",
+   "cover": {
+    "variant": 4,
+    "palette": 5
+   }
   }
  ]
 }

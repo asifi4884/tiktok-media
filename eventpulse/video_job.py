@@ -46,6 +46,7 @@ def speak(s):
     """Text as it should be read aloud: times, date ranges, ordinals and numbers in words, symbols out."""
     M = "|".join(MONTHS)
     s = re.sub(r"\b([A-Z])-(?=\d)", r"\1 ", s)
+    s = re.sub(r"([A-ZÇƏĞİÖŞÜ])(?=\d)", r"\1 ", s)  # "O2" -> "O iki", "U19" -> "U on doqquz"
     s = re.sub(r"\b(\d{1,2}):(\d{2})\b", lambda m: "saat " + words(m.group(1)) + ("" if m.group(2) == "00" else " " + words(m.group(2))), s)
     s = re.sub(rf"(\d+) ({M}) [–—-] (\d+) ({M})",
                lambda m: f"{words(m.group(1))} {m.group(2)}{'dən' if m.group(2) == 'aprel' else 'dan'} {words(m.group(3))} {m.group(4)}{'ə' if m.group(4) == 'aprel' else 'a'} qədər", s)
@@ -94,6 +95,40 @@ def loc(phrase, poss=True):
     return p + suf
 
 
+def loc_say(venue):
+    """Spoken locative; numbers are read as words: 'Teatr O2' -> 'Teatr O ikidə', 'Passage 1901' -> '... birdə'."""
+    if re.search(r"\d", venue):
+        return loc(speak(venue), poss=not venue.strip()[-1].isdigit())
+    return loc(venue)
+
+
+def genitive(name):
+    """'Həbib Bayramov' -> 'Həbib Bayramovun', 'Ramiz Rövşən' -> 'Ramiz Rövşənin'."""
+    v = [c for c in name.replace("I", "ı").replace("İ", "i").lower() if c in "aıoueəiöü"]
+    suf = {"a": "ın", "ı": "ın", "o": "un", "u": "un", "ö": "ün", "ü": "ün"}.get(v[-1] if v else "", "in")
+    return name + ("n" if name[-1].lower() in "aıoueəiöü" else "") + suf
+
+
+def jubilee(e):
+    """'Həbib Bayramov – 100' (person – round age) -> 'Həbib Bayramovun yüz illik yubiley konserti', else None."""
+    m = re.fullmatch(r"(\D+?)\s+[–—-]\s+(\d{2,3})", re.sub(r"[«»\"“”]", "", e["title"]["az"]).strip())
+    if not m or int(m.group(2)) % 5: return None
+    name = m.group(1)
+    if not (2 <= len(name.split()) <= 3 and all(w[:1].isupper() for w in name.split())): return None
+    return f"{genitive(name)} {words(m.group(2))} illik yubiley {'konserti' if e['category'] == 'music' else 'gecəsi'}"
+
+
+# Instagram stories take videos up to 60 s. Same timing as remotion/render.py, with a speech rate slower than the
+# voice's measured 13.7-14.5 characters/s, so the real video ends up shorter than the estimate.
+MAX_SECONDS = 58
+CHARS_PER_SECOND = 13.0
+MIN_SCENE = {"cover": 3.6, "event": 3.4, "feature": 4.2, "cta": 5.2}
+
+
+def seconds(scenes):
+    return sum(max(MIN_SCENE[s["type"]], 0.6 + len(s["say"]) / CHARS_PER_SECOND) for s in scenes)
+
+
 def when_say(e, kind, day, bs, first):
     s, en = e["_s"], e["_e"]
     t = e.get("time")
@@ -117,27 +152,38 @@ def event_say(e, kind, day, bs, cities, i):
     title = e["title"]["az"]
     city = cities.get(e["city"], "")
     venue = e["venue"]["az"].split(",")[0].strip()
-    place = loc(venue) if len(venue) <= 38 else (loc(city) if city else "")
+    place = loc_say(venue) if len(venue) <= 38 else (loc(city) if city else "")
     when = when_say(e, kind, day, bs, first=(i == 0))
     lead = ("" if i == 0 else OPENERS[(i - 1 + day.toordinal()) % len(OPENERS)] + " ")
     core = title.split(", ")[0]
     core = core.split(": ", 1)[1] if ": " in core else core
-    teams = core.split(" – ")
+    teams = re.split(r"\s+[–—-]\s+", re.sub(r"[«»\"“”]", "", core).strip())  # basketball titles have quoted team names
     is_team = lambda x: len(x) < 30 and len(x.split()) <= 3 and all(w[:1].isupper() for w in x.split())
     if e["category"] == "sport" and len(teams) == 2 and all(is_team(x) for x in teams):
         return f"{lead}{when} {place} {speak(teams[0])} ilə {speak(teams[1])} qarşılaşır.".replace("  ", " ")
     if "davam edir" in when:
         return f"{lead}{speak(short(title))} {place} {when}.".replace("  ", " ")
-    return f"{lead}{when} {place}: {speak(short(title))}.".replace("  ", " ").replace(" :", ":")
+    return f"{lead}{when} {place}: {jubilee(e) or speak(short(title))}.".replace("  ", " ").replace(" :", ":")
 
 
 def build_spec(bs, slot, day):
+    """The day's video; while it could be longer than a story allows, the least attended event is left out."""
+    skip = set()
+    while True:
+        title, sub, spec, picked = build_scenes(bs, slot, day, skip)
+        if seconds(spec["scenes"]) <= MAX_SECONDS or len(picked) <= 2:
+            return title, sub, spec
+        skip.add(min(picked, key=lambda e: e.get("attendance") or 0)["id"])
+
+
+def build_scenes(bs, slot, day, skip):
     cities = bs.city_names(); events = bs.load_events()
     kind, title, sub, sections = bs.plan(slot, day, events, cities)
     if kind == "week":
         picked = [evs[0] for _, evs, _ in sections if evs][:6]
     else:
         picked = sorted([e for _, evs, _ in sections for e in evs][:5], key=lambda e: (max(e["_s"], day), e.get("time") or "99"))
+    picked = [e for e in picked if e["id"] not in skip]
     m = re.search(r"(\d+)\s*tədbir", sub)
     n = int(m.group(1)) if m else len({e["id"] for _, evs, _ in sections for e in evs})
     icons = []
@@ -165,7 +211,7 @@ def build_spec(bs, slot, day):
     scenes.append({"type": "cta", "line": CTA_LINE[k % len(CTA_LINE)], "say": CTA_SAY[k % len(CTA_SAY)]})
     for sc in scenes:  # capital letter after every sentence end
         sc["say"] = re.sub(r"(^|[.!?] )([a-zçəğıöşü])", lambda m: m.group(1) + m.group(2).upper(), sc["say"])
-    return title, sub, {"engine": "events", "voice": VOICE, "keywords": ["Event", "Pulse"], "scenes": scenes}
+    return title, sub, {"engine": "events", "voice": VOICE, "keywords": ["Event", "Pulse"], "scenes": scenes}, picked
 
 
 def main():
@@ -189,7 +235,7 @@ def main():
                "topic": f"EventPulse {slot}: {title} — {sub}", "spec": spec}
         out = REPO / "jobs" / f"{name}.json"
         out.write_text(json.dumps(job, ensure_ascii=False, indent=1), encoding="utf-8")
-        print(f"{slot}: {len(spec['scenes'])} scenes → {out.relative_to(REPO)}")
+        print(f"{slot}: {len(spec['scenes'])} scenes, at most ~{seconds(spec['scenes']):.0f} s → {out.relative_to(REPO)}")
         for sc in spec["scenes"]: print("   ", sc["say"])
 
 

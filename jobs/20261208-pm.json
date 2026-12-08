@@ -1,0 +1,117 @@
+{
+ "file": "v/20261208-pm-watch-dinleyir.mp4",
+ "date": "2026-12-08",
+ "slot": "pm",
+ "topic": "Apple Watch Live Rewind (son 15 saniyə mətnə) və Siri Recap: Nyu-Hempşir ştatı məxfiliyi araşdırır, Series 12/Ultra 4, beta, yalnız ingiliscə (iClarified/404 Media 7 dekabr, MacRumors 3 noyabr)",
+ "spec": {
+  "engine": "remotion",
+  "date": "8 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Apple",
+   "Watch",
+   "Siri",
+   "saniyəni",
+   "mətnə"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Bu saat səni",
+    "title2": "dinləyir?",
+    "device": "watch",
+    "color": "orange",
+    "big": "15 san",
+    "screen": {
+     "kind": "big",
+     "top": "Son",
+     "big": "15",
+     "sub": "saniyə"
+    },
+    "say": "Yanındakının saatı səni dinləyə bilər? Ən maraqlısı sonda."
+   },
+   {
+    "type": "bignum",
+    "value": "15",
+    "label": "SON SANİYƏ",
+    "sub": "Live Rewind: nitq → mətn",
+    "blocks": 5,
+    "say": "Apple Watch-un sınaqdakı funksiyası son on beş saniyəlik söhbəti mətnə çevirir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "SIRI RECAP",
+    "title2": "Söhbətlərin xülasəsi",
+    "screen": {
+     "kind": "list",
+     "title": "Siri Recap",
+     "rows": [
+      "Səhər: iş görüşü",
+      "Günorta: kafe",
+      "Axşam: ailə"
+     ],
+     "hi": 1
+    },
+    "say": "Siri Recap isə ətrafdakı söhbətlərin xülasəsini yazır."
+   },
+   {
+    "type": "checks",
+    "title": "APPLE NƏ DEYİR?",
+    "items": [
+     {
+      "t": "Özün aktiv edirsən",
+      "ok": true
+     },
+     {
+      "t": "Mətn qala bilər",
+      "ok": true
+     },
+     {
+      "t": "Səs yazısı qalmır",
+      "ok": true
+     }
+    ],
+    "say": "Apple deyir: səs yazısı saxlanmır. Amma mətn qala bilir."
+   },
+   {
+    "type": "device",
+    "device": "watch",
+    "color": "black",
+    "title": "HANSI SAATLAR?",
+    "title2": "Beta · yalnız ingiliscə",
+    "screen": {
+     "kind": "big",
+     "top": "Series",
+     "big": "12",
+     "sub": "Ultra 4"
+    },
+    "say": "Series on iki və Ultra dörddə sınaqdadır, hələlik yalnız ingiliscə."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "KAFEDƏ",
+    "sub": "Yad adamların söhbəti də tutuldu",
+    "say": "Ən maraqlısı isə: jurnalistin saatı kafedə yad adamların söhbətini də tutub! ABŞ-ın Nyu-Hempşir ştatı məsələni araşdırır."
+   },
+   {
+    "type": "versus",
+    "title": "SƏNCƏ NƏDİR?",
+    "a": "FAYDA",
+    "b": "RİSK",
+    "say": "Səncə, bu faydadır, yoxsa risk?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

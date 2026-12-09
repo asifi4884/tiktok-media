@@ -1,0 +1,126 @@
+{
+ "file": "v/20261209-tip-charge-limit.mp4",
+ "date": "2026-12-09",
+ "slot": "tip",
+ "topic": "Bilirdinmi: şarjı 80%-də dayandırmaq — Settings → Battery → Charging → 80% (Apple Support)",
+ "spec": {
+  "engine": "remotion",
+  "date": "9 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Settings",
+   "Battery",
+   "Charging",
+   "80%",
+   "Optimized Battery Charging",
+   "iPhone 15"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Batareyanı",
+    "title2": "qoru: 80%",
+    "device": "phone",
+    "color": "green",
+    "screen": {
+     "kind": "big",
+     "top": "Charging",
+     "big": "80%",
+     "sub": "Charge Limit"
+    },
+    "big": "80%",
+    "say": "Bilirdinmi, iPhone-u yüz faiz yox, səksən faizə qədər doldurmaq olar? İndi göstərirəm, necə."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Cellular",
+      "Personal Hotspot",
+      "Battery"
+     ],
+     "hi": 4
+    },
+    "say": "Settings-i aç və Battery bölməsinə toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "blue",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Battery",
+     "rows": [
+      "Power Mode",
+      "Charging",
+      "Battery Health"
+     ],
+     "hi": 1
+    },
+    "say": "Burada Charging sətrini seç."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "Hazırdır!",
+    "screen": {
+     "kind": "list",
+     "title": "Charging",
+     "rows": [
+      "80%",
+      "85%",
+      "90%",
+      "95%",
+      "100%"
+     ],
+     "hi": 0
+    },
+    "say": "İndi limiti seç: səksən, səksən beş, doxsan, doxsan beş və ya yüz faiz. Səksən faiz seçsən, telefon orada dayanır."
+   },
+   {
+    "type": "checks",
+    "title": "NƏ VERİR?",
+    "items": [
+     {
+      "t": "Batareya qorunur",
+      "ok": true
+     },
+     {
+      "t": "Az istilik",
+      "ok": true
+     },
+     {
+      "t": "iPhone 14 və köhnə",
+      "ok": false
+     }
+    ],
+    "say": "Bu, batareyanın ömrünü uzadır. Amma yalnız iPhone on beş və daha yeni modellərdə var. Hərdən telefon yenə yüz faizə qədər dolur, bu normaldır."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Sən bunu bilirdin? Şərhdə yaz!"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

@@ -211,6 +211,16 @@
    "date": "2026-12-09",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 9 dekabr · 32 tədbir"
+  },
+  {
+   "file": "v/20261209-tip-charge-limit.mp4",
+   "date": "2026-12-09",
+   "slot": "tip",
+   "topic": "Bilirdinmi: şarjı 80%-də dayandırmaq — Settings → Battery → Charging → 80% (Apple Support)",
+   "cover": {
+    "variant": 2,
+    "palette": 5
+   }
   }
  ]
 }

@@ -1,0 +1,144 @@
+{
+ "file": "v/20261209-am-firefox-vpn-iphone.mp4",
+ "date": "2026-12-09",
+ "slot": "am",
+ "topic": "Firefox iPhone tətbiqinə pulsuz daxili VPN: ayda 5 GB, hesabsız, yalnız Firefox-da, iPad-də də, 8 dekabrdan tədricən dəstəklənən ölkələrə (MacRumors, 9to5Mac 8 dekabr)",
+ "spec": {
+  "engine": "remotion",
+  "date": "9 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "VPN",
+   "Firefox",
+   "5 GB",
+   "iPad",
+   "pulsuz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone-da",
+    "title2": "PULSUZ VPN!",
+    "device": "phone",
+    "color": "black",
+    "big": "5 GB",
+    "screen": {
+     "kind": "big",
+     "top": "Firefox",
+     "big": "VPN",
+     "sub": "5 GB / ay"
+    },
+    "say": "iPhone-da artıq pulsuz VPN var! Ən maraqlısı sonda."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "orange",
+    "title": "FIREFOX VPN",
+    "title2": "Daxili VPN",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "General",
+      "Built-in VPN",
+      "Privacy",
+      "Search",
+      "Tabs"
+     ],
+     "hi": 1
+    },
+    "say": "Mozilla Firefox-un iPhone tətbiqinə daxili VPN əlavə etdi."
+   },
+   {
+    "type": "bignum",
+    "value": "5",
+    "label": "GB HƏR AY PULSUZ",
+    "sub": "Kompüterdə 50 GB",
+    "blocks": 5,
+    "say": "Hər ay beş giqabayt pulsuz. Kompüterdə isə əlli giqabayt."
+   },
+   {
+    "type": "checks",
+    "title": "HARADA İŞLƏYİR?",
+    "items": [
+     {
+      "t": "Firefox brauzeri",
+      "ok": true
+     },
+     {
+      "t": "Digər tətbiqlər",
+      "ok": false
+     },
+     {
+      "t": "Saytda video zəng",
+      "ok": false
+     }
+    ],
+    "say": "Amma VPN yalnız Firefox-da işləyir. Digər tətbiqlərə təsir etmir."
+   },
+   {
+    "type": "device",
+    "device": "tablet",
+    "color": "purple",
+    "title": "ÖLKƏ SEÇ",
+    "title2": "iPad-də də var",
+    "screen": {
+     "kind": "list",
+     "title": "Location",
+     "rows": [
+      "Recommended",
+      "Germany",
+      "France",
+      "Canada",
+      "United Kingdom"
+     ],
+     "hi": 0
+    },
+    "say": "Ölkəni özün seçirsən. iPad-də də eyni qaydada işləyir."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "Mart",
+      "sub": "Kompüter"
+     },
+     {
+      "label": "İyul",
+      "sub": "Android"
+     },
+     {
+      "label": "8 dek",
+      "sub": "iPhone"
+     }
+    ],
+    "say": "Yayılma səkkiz dekabrda başladı, amma tədricən, dəstəklənən ölkələrə."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "HESAB YOX",
+    "sub": "Qeydiyyat lazım deyil",
+    "say": "Ən maraqlısı isə: heç bir hesab, qeydiyyat lazım deyil!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "PULSUZ",
+    "b": "PULLU",
+    "say": "Sən hansını seçərsən: pulsuz, yoxsa pullu VPN?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

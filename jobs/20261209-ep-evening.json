@@ -1,0 +1,98 @@
+{
+ "file": "v/20261209-ep-evening.mp4",
+ "date": "2026-12-09",
+ "slot": "ep",
+ "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 10 dekabr · 37 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "SABAH",
+    "title": "Sabah nə var?",
+    "sub": "Cümə axşamı, 10 dekabr · 37 tədbir",
+    "count": 37,
+    "icons": [
+     "🖼️",
+     "🎉",
+     "🎵"
+    ],
+    "say": "Sabah otuz yeddi tədbir var. Planınızı indidən qurun!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "26-cı Arıçılıq Məhsullarının Ənənəvi Respublika Sərgi-Satış Yarmarkası",
+     "cat": "expo",
+     "icon": "🖼️",
+     "catLabel": "Sərgi",
+     "day": "27",
+     "mon": "noy",
+     "wday": "Cümə",
+     "time": "09:00",
+     "venue": "Heydər Əliyev adına İdman və Konsert Kompleksi",
+     "city": "Bakı",
+     "big": true,
+     "range": "27 noyabr – 11 dekabr"
+    },
+    "say": "Heydər Əliyev adına İdman və Konsert Kompleksində iyirmi altıncı Arıçılıq Məhsulları Sərgi-Satış Yarmarkası on bir dekabra qədər davam edir."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Soyuq Əllər, İsti Ürək\" xeyriyyə yarmarkası",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "27",
+     "mon": "noy",
+     "wday": "Cümə",
+     "time": "11:00",
+     "venue": "Fəvvarələr meydanı",
+     "city": "Bakı",
+     "big": true,
+     "range": "27 noyabr – 5 yanvar"
+    },
+    "say": "Bir də Soyuq Əllər, İsti Ürək xeyriyyə yarmarkası Fəvvarələr meydanında beş yanvara qədər davam edir."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Buray — konsert",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "10",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "20:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra cümə axşamı, on dekabr saat iyirmidə Heydər Əliyev Sarayında: Buray, konsert."
+   },
+   {
+    "type": "feature",
+    "icon": "⚡",
+    "title": "Hər səhər avtomatik yenilənir",
+    "text": "Bilet saytları, rəsmi mənbələr və regional xəbərlər hər gün yoxlanılır — 436 tədbir bir yerdə.",
+    "say": "Bilirdinizmi? Hər səhər avtomatik yenilənir. Bilet saytları, rəsmi mənbələr və regional xəbərlər hər gün yoxlanılır, dörd yüz otuz altı tədbir bir yerdə."
+   },
+   {
+    "type": "cta",
+    "line": "Bütün tədbirlər bir yerdə",
+    "say": "Daha çox tədbir üçün Event Pulse nöqtə a zet saytına keçin. Hər gün yenilənir, izləməyi unutmayın!"
+   }
+  ]
+ }
+}

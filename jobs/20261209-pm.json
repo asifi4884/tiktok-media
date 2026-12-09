@@ -1,0 +1,121 @@
+{
+ "file": "v/20261209-pm-iphone-duo-million-folds.mp4",
+ "date": "2026-12-09",
+ "slot": "pm",
+ "topic": "CNET iPhone Duo qatlama testi 1 milyona yaxın: 8 dekabrda 961 377, 23 oktyabrdan bəri, ~4 saniyədə bir; şarnir 390 mindən boşalıb, ekran işləyir, çat yoxdur; Apple rəqəm deməyib, Galaxy Z Fold7 500 min (iPhoneInCanada 8 dek, iThinkDiff, MacRumors 13 noy)",
+ "spec": {
+  "engine": "remotion",
+  "date": "9 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "iPhone Duo",
+   "CNET",
+   "şarnir",
+   "milyon"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "1 MİLYON",
+    "title2": "QATLAMA!",
+    "device": "phone",
+    "color": "titanium",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone Duo",
+     "big": "961K",
+     "sub": "qatlama"
+    },
+    "big": "961K",
+    "say": "Robot iPhone Duo-nu bir milyon dəfə qatlamağa az qalıb! Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "CNET TESTİ",
+    "points": [
+     {
+      "label": "23 okt",
+      "sub": "Start"
+     },
+     {
+      "label": "8 dek",
+      "sub": "961 377"
+     },
+     {
+      "label": "10 dek",
+      "sub": "1 milyon?"
+     }
+    ],
+    "say": "CNET iyirmi üç oktyabrdan bəri onu maşında qatlayır."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "HƏR 4 SANİYƏ",
+    "title2": "saatda ~900 qatlama",
+    "screen": {
+     "kind": "big",
+     "top": "Qatlama",
+     "big": "961 377",
+     "sub": "8 dekabr"
+    },
+    "say": "Hər dörd saniyədə bir dəfə. Artıq doqquz yüz altmış bir min keçib."
+   },
+   {
+    "type": "checks",
+    "title": "NƏ OLDU?",
+    "items": [
+     {
+      "t": "Ekran işləyir",
+      "ok": true
+     },
+     {
+      "t": "Çat yoxdur",
+      "ok": true
+     },
+     {
+      "t": "Şarnir boşalıb",
+      "ok": false
+     },
+     {
+      "t": "Tam açılmır",
+      "ok": false
+     }
+    ],
+    "say": "Ekran işləyir, çat yoxdur. Amma şarnir boşalıb, özü tam açılmır."
+   },
+   {
+    "type": "bignum",
+    "value": "500",
+    "label": "MİN QATLAMA",
+    "sub": "Galaxy Z Fold7 ekranı",
+    "blocks": 3,
+    "say": "Apple rəsmi rəqəm deməyib. Galaxy Z Fold7 ekranı beş yüz min sınaqdan keçib."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "26+ İL",
+    "sub": "gündə 100 qatlama ilə",
+    "say": "Ən maraqlısı isə: gündə yüz dəfə qatlasan, bu, iyirmi altı ildən çoxdur!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "DUO",
+    "b": "ADİ",
+    "say": "Sən hansını seçərsən: qatlanan Duo, yoxsa adi iPhone?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

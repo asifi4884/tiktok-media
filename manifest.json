@@ -1,13 +1,13 @@
 {
  "videos": [
   {
-   "file": "v/20261202-pm-iphone-duo-ekran.mp4",
+   "file": null,
    "date": "2026-12-02",
    "slot": "noon",
    "topic": "iPhone Duo ekran çatları, istehsalın azaldılması, Çin proqnozu yarıya endi (PhoneArena 30 noyabr)"
   },
   {
-   "file": "v/20261202-pm-group-purchases-v2.mp4",
+   "file": null,
    "date": "2026-12-02",
    "slot": "pm",
    "topic": "iOS 27.3 Group Purchases: bir abunəlik 100 nəfərə qədər, per-seat qiymət, bu qış (Apple Developer, iDrop News 1 dekabr)"
@@ -230,6 +230,16 @@
    "cover": {
     "variant": 1,
     "palette": 4
+   }
+  },
+  {
+   "file": "v/20261210-am-top-iphone-apps-2026.mp4",
+   "date": "2026-12-10",
+   "slot": "am",
+   "topic": "Apple 2026 ən çox yüklənən iPhone tətbiqləri (ABŞ): 1 ChatGPT (2 il ardıcıl), 2 Gemini (2025-də 10-cu), 3 TikTok, 4 WhatsApp; iPad: YouTube, ChatGPT, Netflix; oyunlar: Block Blast, pullu Minecraft (MacRumors, Cult of Mac 9 dekabr)",
+   "cover": {
+    "variant": 4,
+    "palette": 3
    }
   }
  ]

@@ -1,0 +1,127 @@
+{
+ "file": "v/20261210-tip-stolen-device-protection.mp4",
+ "date": "2026-12-10",
+ "slot": "tip",
+ "topic": "Bilirdinmi: oğurlanmış cihaz qoruması — Settings → Face ID & Passcode → Stolen Device Protection → On / Always (Apple Support)",
+ "spec": {
+  "engine": "remotion",
+  "date": "10 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Settings",
+   "Face ID & Passcode",
+   "Stolen Device Protection",
+   "Always",
+   "Face ID",
+   "Apple Account"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Oğru kodu",
+    "title2": "bilsə belə!",
+    "device": "phone",
+    "color": "black",
+    "screen": {
+     "kind": "big",
+     "top": "iOS 17.3+",
+     "big": "Face ID",
+     "sub": "Stolen Device Protection"
+    },
+    "say": "Bilirdinmi, oğru telefonunun kodunu bilsə belə, parollarına girə bilməz? Gəl, necə edildiyini göstərim."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "blue",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "Focus",
+      "Screen Time",
+      "Face ID & Passcode",
+      "Emergency SOS",
+      "Privacy & Security"
+     ],
+     "hi": 2
+    },
+    "say": "Settings-i aç və Face ID and Passcode bölməsinə toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "big",
+     "top": "Face ID & Passcode",
+     "big": "••••••",
+     "sub": "Enter Passcode"
+    },
+    "say": "Telefonunun kodunu daxil et."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "3-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Face ID & Passcode",
+     "rows": [
+      "Turn Passcode Off",
+      "Change Passcode",
+      "Stolen Device Protection",
+      "Require Passcode",
+      "Voice Dial"
+     ],
+     "hi": 2
+    },
+    "say": "Aşağı sürüşdür və Stolen Device Protection-a toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "Hazırdır!",
+    "screen": {
+     "kind": "list",
+     "title": "Stolen Device",
+     "rows": [
+      "Stolen Device Protection",
+      "Away from Familiar Locations",
+      "Always"
+     ],
+     "hi": 0
+    },
+    "say": "Onu yandır. İstəsən, Always seç ki, hər yerdə işləsin."
+   },
+   {
+    "type": "bignum",
+    "value": "1 SAAT",
+    "label": "GÖZLƏMƏ",
+    "sub": "Parol dəyişmək üçün",
+    "blocks": 4,
+    "say": "İndi tanış olmayan yerdə Apple Account parolunu dəyişmək üçün bir saat gözləmək və Face ID lazımdır."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Bunu bilirdin? Şərhdə yaz!"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

@@ -253,6 +253,16 @@
    "date": "2026-12-10",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 10 dekabr · 42 tədbir"
+  },
+  {
+   "file": "v/20261210-tip-stolen-device-protection.mp4",
+   "date": "2026-12-10",
+   "slot": "tip",
+   "topic": "Bilirdinmi: oğurlanmış cihaz qoruması — Settings → Face ID & Passcode → Stolen Device Protection → On / Always (Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 5
+   }
   }
  ]
 }

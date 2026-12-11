@@ -1,0 +1,132 @@
+{
+ "file": "v/20261211-ep-evening.mp4",
+ "date": "2026-12-11",
+ "slot": "ep",
+ "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 12 dekabr – 13 dekabr · ailə tədbirləri",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "UŞAQLARLA",
+    "title": "Həftəsonu uşaqlarla hara?",
+    "sub": "12 dekabr – 13 dekabr · ailə tədbirləri",
+    "count": 9,
+    "icons": [
+     "🧸"
+    ],
+    "say": "Həftəsonu uşaqlarla hara getmək olar? Sizin üçün seçdik."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Elmi Yeni il 2027",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "12",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "11:00",
+     "venue": "WorkLab",
+     "city": "Bakı",
+     "big": false,
+     "range": "12 dekabr – 20 dekabr"
+    },
+    "say": "Şənbə, on iki dekabr saat on birdə WorkLabda: Elmi Yeni il iki min iyirmi yeddi."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "NOEL Festivalı",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "12",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "12:00",
+     "venue": "Eventland Mərkəzi",
+     "city": "Bakı",
+     "big": false,
+     "range": "12 dekabr – 13 dekabr"
+    },
+    "say": "Həmçinin şənbə, on iki dekabr saat on ikidə Eventland Mərkəzində: NOEL Festivalı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Çipollino",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "13",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "12:00",
+     "venue": "Azərbaycan Dövlət Milli Gənc Tamaşaçılar Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Ardınca bazar, on üç dekabr saat on ikidə Bakıda: Çipollino."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Çar Saltan, knyaz Qvidon və gözəl Qu şahzadəsi haqqında nağıl",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "13",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "12:00",
+     "venue": "Akademik Rus Dram Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də bazar, on üç dekabr saat on ikidə Akademik Rus Dram Teatrında: Çar Saltan, knyaz Qvidon."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Şelkunçik – rəqs tamaşası",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "13",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "15:00",
+     "venue": "Bakı Musiqi Akademiyası nəzdində Opera Studiyasının Konsert salonu",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra bazar, on üç dekabr saat on beşdə Bakıda: Şelkunçik, rəqs tamaşası."
+   },
+   {
+    "type": "feature",
+    "icon": "🗓️",
+    "title": "Bir kliklə təqvimə əlavə edin",
+    "text": "Bəyəndiyiniz tədbiri telefonunuzun təqviminə saat və məkanla birlikdə əlavə edin — unutmayacaqsınız.",
+    "say": "Bilirdinizmi? Bir kliklə təqvimə əlavə edin. Bəyəndiyiniz tədbiri telefonunuzun təqviminə saat və məkanla birlikdə əlavə edin, unutmayacaqsınız."
+   },
+   {
+    "type": "cta",
+    "line": "Heç bir tədbiri qaçırmayın",
+    "say": "Bütün tədbirlər, xəritə və filtrlər Event Pulse nöqtə a zet saytında. Link profildədir, bizi izləyin!"
+   }
+  ]
+ }
+}

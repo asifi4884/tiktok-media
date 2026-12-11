@@ -13,19 +13,19 @@
    "topic": "iOS 27.3 Group Purchases: bir abunəlik 100 nəfərə qədər, per-seat qiymət, bu qış (Apple Developer, iDrop News 1 dekabr)"
   },
   {
-   "file": "v/20261203-am-iphone20pro-dizayn.mp4",
+   "file": null,
    "date": "2026-12-03",
    "slot": "am",
    "topic": "iPhone 20 Pro şayiəsi: tam sərhədsiz ekran olmayacaq, 4 tərəfdən əyilmiş ekran, ~1 mm çərçivə, kiçik Dynamic Island, payız 2027 (MacRumors/yeux1122 2 dekabr)"
   },
   {
-   "file": "v/20261203-tip-back-tap.mp4",
+   "file": null,
    "date": "2026-12-03",
    "slot": "tip",
    "topic": "Bilirdinmi: Back Tap — iPhone-un arxasına iki dəfə toxunaraq ekran şəkli (Apple Support)"
   },
   {
-   "file": "v/20261203-pm-red-kolleksiya.mp4",
+   "file": null,
    "date": "2026-12-03",
    "slot": "pm",
    "topic": "Apple 5 yeni (RED) məhsul: Watch Series 12 $699, AirPods Max 2 $549, AirTag 2 $59; 20 ildə $250M+ (MacRumors, Gizmodo 30 noyabr)"
@@ -272,6 +272,16 @@
    "cover": {
     "variant": 2,
     "palette": 2
+   }
+  },
+  {
+   "file": "v/20261211-am-curved-flat-iphone-pro-2027.mp4",
+   "date": "2026-12-11",
+   "slot": "am",
+   "topic": "Şayiə: 2027-nin 2-ci yarısında 4 Pro iPhone — 2 dörd tərəfdən əyri OLED (Samsung/LG, 20 illik yubiley), 2 düz; Pro 6.27, Pro Max 6.86 düym; səbəb yaddaş bahalığı; adi iPhone 19 2028-də (ETNews, MacRumors 10 dek, 9to5Mac 18 noy)",
+   "cover": {
+    "variant": 0,
+    "palette": 3
    }
   }
  ]

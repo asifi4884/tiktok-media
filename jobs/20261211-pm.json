@@ -1,0 +1,123 @@
+{
+ "file": "v/20261211-pm-apple-eu-spotify-fine.mp4",
+ "date": "2026-12-11",
+ "slot": "pm",
+ "topic": "Apple Aİ-nin €1.84 mlrd (~$2 mlrd) Spotify cəriməsinə qarşı Lüksemburqda Ümumi Məhkəmədə (9 dek): əsas €40 mln + €1.8 mlrd əlavə, 2019 şikayət, 2024 cərimə; Apple: Spotify 2025-də 'bir avro belə' ödəməyib (Reuters, 9to5Mac 9 dekabr)",
+ "spec": {
+  "engine": "remotion",
+  "date": "11 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Spotify",
+   "Aİ",
+   "App Store",
+   "məhkəmə"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "APPLE vs Aİ",
+    "title2": "2 MİLYARD $",
+    "device": "phone",
+    "color": "red",
+    "screen": {
+     "kind": "big",
+     "top": "CƏRİMƏ",
+     "big": "€1.84",
+     "sub": "milyard avro"
+    },
+    "big": "$2B",
+    "say": "Apple iki milyard dollarlıq cəriməyə qarşı məhkəmədədir. Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "NECƏ BAŞLADI?",
+    "points": [
+     {
+      "label": "2019",
+      "sub": "Spotify şikayəti"
+     },
+     {
+      "label": "2024",
+      "sub": "Aİ cəriməsi"
+     },
+     {
+      "label": "9 dek",
+      "sub": "Məhkəmə"
+     }
+    ],
+    "say": "İki min on doqquzda Spotify şikayət etdi, iki min iyirmi dörddə cərimə gəldi."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "QADAĞA",
+    "title2": "App Store qaydası",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "30% komissiya",
+       "ok": true
+      },
+      {
+       "t": "Ucuz veb qiymət",
+       "ok": false
+      },
+      {
+       "t": "Linklə ödəniş",
+       "ok": false
+      }
+     ]
+    },
+    "say": "Səbəb: Apple ucuz veb abunəlikdən danışmağı qadağan edirdi."
+   },
+   {
+    "type": "bignum",
+    "value": "€1.8B",
+    "label": "ƏLAVƏ CƏRİMƏ",
+    "sub": "Əsas cərimə: cəmi €40 mln",
+    "blocks": 5,
+    "say": "Əsas cərimə qırx milyon avro idi, üstünə bir milyard səkkiz yüz milyon gəldi."
+   },
+   {
+    "type": "device",
+    "device": "laptop",
+    "color": "silver",
+    "title": "5 HAKİM",
+    "title2": "Lüksemburq",
+    "screen": {
+     "kind": "big",
+     "top": "Apple deyir",
+     "big": "Qanun dartılıb",
+     "sub": "Aİ Ümumi Məhkəməsi"
+    },
+    "say": "Apple hakimlərə dedi: Aİ qanunu qırılana qədər dartıb."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "0 AVRO",
+    "sub": "Spotify 2025-də Apple-a ödəyib",
+    "say": "Ən maraqlısı: Apple deyir, Spotify keçən il ona bir avro belə ödəməyib!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN KİMİNLƏ?",
+    "a": "APPLE",
+    "b": "SPOTIFY",
+    "say": "Sən kimin tərəfindəsən: Apple, yoxsa Spotify?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

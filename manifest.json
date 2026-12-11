@@ -295,6 +295,16 @@
    "date": "2026-12-11",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 11 dekabr · 52 tədbir"
+  },
+  {
+   "file": "v/20261211-tip-sound-recognition.mp4",
+   "date": "2026-12-11",
+   "slot": "tip",
+   "topic": "Bilirdinmi: qapı zəngi və körpə ağlamasını tanıyan iPhone — Settings → Accessibility → Sound Recognition → Sounds (Apple Support)",
+   "cover": {
+    "variant": 1,
+    "palette": 1
+   }
   }
  ]
 }

@@ -31,25 +31,25 @@
    "topic": "Apple 5 yeni (RED) məhsul: Watch Series 12 $699, AirPods Max 2 $549, AirTag 2 $59; 20 ildə $250M+ (MacRumors, Gizmodo 30 noyabr)"
   },
   {
-   "file": "v/20261204-am-iphone20pro-titan.mp4",
+   "file": null,
    "date": "2026-12-04",
    "slot": "am",
    "topic": "iPhone 20 Pro şayiəsi: titan çərçivəyə qayıdış, titan sifarişləri artır, 17/18 Pro alüminium, sentyabr 2027 (MacRumors/AppleInsider 3 dekabr, GSMArena)"
   },
   {
-   "file": "v/20261204-tip-keyboard-haptic.mp4",
+   "file": null,
    "date": "2026-12-04",
    "slot": "tip",
    "topic": "Bilirdinmi: klaviatura titrəməsi — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)"
   },
   {
-   "file": "v/20261204-pm-siri-turkce.mp4",
+   "file": null,
    "date": "2026-12-04",
    "slot": "pm",
    "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada, cəmi 10 dil (Apple, MacRumors 26 okt, 9to5Mac 2-3 noy/dek)"
   },
   {
-   "file": "v/20261204-pm-siri-turkce-v2.mp4",
+   "file": null,
    "date": "2026-12-04",
    "slot": "pm",
    "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada (Apple, MacRumors 26 okt, 9to5Mac 3 noy/2 dek)"
@@ -315,6 +315,18 @@
     "variant": 4,
     "palette": 0
    }
+  },
+  {
+   "file": "v/20261212-ep-evening.mp4",
+   "date": "2026-12-12",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Bazar, 13 dekabr · 104 tədbir"
+  },
+  {
+   "file": "v/20261212-ep-morning.mp4",
+   "date": "2026-12-12",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 12 dekabr · 71 tədbir"
   }
  ]
 }

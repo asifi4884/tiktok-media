@@ -1,0 +1,119 @@
+{
+ "file": "v/20261212-pm-apple-grenoble-lab.mp4",
+ "date": "2026-12-12",
+ "slot": "pm",
+ "topic": "Apple Fransadakı Qrenobl Texnologiya Mərkəzini göstərdi: iPhone kamera sensorları, linzalar, lazerlər; iPhone 18 Pro ekran altı Face ID (kiçik Dynamic Island), iPhone Duo ekran altı yaxınlıq sensoru, LiDAR; 300 mm prototip lövhələr, piksellər tükdən ~40 dəfə incə (Apple Newsroom, MacRumors 9 dek, The Apple Post 10 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "12 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Fransa",
+   "Qrenobl",
+   "Face ID",
+   "LiDAR",
+   "iPhone Duo"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone-un",
+    "title2": "gizli lab-ı",
+    "device": "phone",
+    "color": "black",
+    "screen": {
+     "kind": "big",
+     "top": "FRANSA",
+     "big": "LAB",
+     "sub": "Qrenobl"
+    },
+    "say": "Apple iPhone kameralarının doğulduğu laboratoriyanı ilk dəfə göstərdi. Ən maraqlısı sonda."
+   },
+   {
+    "type": "checks",
+    "title": "QRENOBLDA NƏ VAR?",
+    "items": [
+     {
+      "t": "Kamera sensoru",
+      "ok": true
+     },
+     {
+      "t": "Linzalar",
+      "ok": true
+     },
+     {
+      "t": "Lazer sistemləri",
+      "ok": true
+     }
+    ],
+    "say": "Laboratoriya Fransanın Qrenobl şəhərindədir. Burada sensorlar, linzalar və lazerlər hazırlanır."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "orange",
+    "title": "FACE ID",
+    "title2": "iPhone 18 Pro",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone 18 Pro",
+     "big": "Face ID",
+     "sub": "ekran altında"
+    },
+    "say": "iPhone on səkkiz Pro-nun ekran altı Face ID kamerası da buradandır. Dynamic Island buna görə kiçildi."
+   },
+   {
+    "type": "bignum",
+    "value": "300",
+    "label": "MM LÖVHƏ",
+    "sub": "Təmiz otaqda prototiplər",
+    "blocks": 3,
+    "say": "Təmiz otaqda üç yüz millimetrlik prototip lövhələr yoxlanılır."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "iPHONE DUO",
+    "title2": "ekran altı sensor",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Yaxınlıq sensoru",
+       "ok": true
+      },
+      {
+       "t": "LiDAR skaner",
+       "ok": true
+      }
+     ]
+    },
+    "say": "iPhone Duo-nun ekran altı sensoru və LiDAR da buradandır."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "40 DƏFƏ",
+    "sub": "Piksel tükdən incə",
+    "say": "Ən maraqlısı isə: buradakı piksellər insan tükündən qırx dəfə incədir!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "KAMERA",
+    "b": "FACE ID",
+    "say": "Sənin üçün hansı vacibdir: kamera, yoxsa Face ID?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

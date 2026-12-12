@@ -1,0 +1,120 @@
+{
+ "file": "v/20261212-am-ios-27-3-rc.mp4",
+ "date": "2026-12-12",
+ "slot": "am",
+ "topic": "iOS 27.3 RC çıxdı (7 dek, build 24C65), hamı üçün gələn həftə gözlənilir: yeni Sağlamlıq (Health Age, iPhone 15 Pro+), Safari qaranlıq rejim + şaquli tablar, StandBy, 10 hava simvolu, Aİ limiti 12 TB iCloud+ ilə 20x-ə qədər; iPhone 11-dən Duo-ya (9to5Mac 7 dek, iThinkDifferent, Beebom 11 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "12 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "iOS 27.3",
+   "RC",
+   "Safari",
+   "iCloud+",
+   "iPhone 11",
+   "Duo"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone-una",
+    "title2": "yeniləmə!",
+    "device": "phone",
+    "color": "titanium",
+    "big": "27.3",
+    "screen": {
+     "kind": "big",
+     "top": "iOS",
+     "big": "27.3",
+     "sub": "RC"
+    },
+    "say": "iPhone-una böyük yeniləmə gəlir. Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "7 dek",
+      "sub": "RC çıxdı"
+     },
+     {
+      "label": "Tezliklə",
+      "sub": "Hamı üçün (gözlənilir)"
+     }
+    ],
+    "say": "iOS iyirmi yeddi nöqtə üçün son test versiyası, RC çıxdı. Hamı üçün gələn həftə gözlənilir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "pink",
+    "title": "YENİ SAĞLAMLIQ",
+    "title2": "iPhone 15 Pro və yeni",
+    "screen": {
+     "kind": "rings",
+     "labels": [
+      "Health Age",
+      "Insights"
+     ]
+    },
+    "say": "Sağlamlıq tətbiqi tam yenilənir və Sağlamlıq Yaşını göstərir."
+   },
+   {
+    "type": "checks",
+    "title": "DAHA NƏ VAR?",
+    "items": [
+     {
+      "t": "Qaranlıq Safari",
+      "ok": true
+     },
+     {
+      "t": "Şaquli tablar",
+      "ok": true
+     },
+     {
+      "t": "Yeni StandBy",
+      "ok": true
+     },
+     {
+      "t": "10 hava simvolu",
+      "ok": true
+     }
+    ],
+    "say": "Safari-yə qaranlıq rejim və şaquli tablar, Hava tətbiqinə on yeni simvol gəlir."
+   },
+   {
+    "type": "bignum",
+    "value": "20x",
+    "label": "Aİ LİMİTİ",
+    "sub": "12 TB iCloud+ planında",
+    "blocks": 5,
+    "say": "Süni intellekt limiti iCloud planı ilə iyirmi qata qədər artır."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "iPhone 11",
+    "sub": "iPhone 11-dən iPhone Duo-ya qədər",
+    "say": "Ən maraqlısı isə: yeniləmə iPhone on birdən iPhone Duo-ya qədər gəlir!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN NƏ EDİRSƏN?",
+    "a": "YENİLƏ",
+    "b": "GÖZLƏ",
+    "say": "Sən dərhal yeniləyirsən, yoxsa gözləyirsən?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

@@ -327,6 +327,26 @@
    "date": "2026-12-12",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 12 dekabr · 71 tədbir"
+  },
+  {
+   "file": "v/20261212-am-ios-27-3-rc.mp4",
+   "date": "2026-12-12",
+   "slot": "am",
+   "topic": "iOS 27.3 RC çıxdı (7 dek, build 24C65), hamı üçün gələn həftə gözlənilir: yeni Sağlamlıq (Health Age, iPhone 15 Pro+), Safari qaranlıq rejim + şaquli tablar, StandBy, 10 hava simvolu, Aİ limiti 12 TB iCloud+ ilə 20x-ə qədər; iPhone 11-dən Duo-ya (9to5Mac 7 dek, iThinkDifferent, Beebom 11 dek)",
+   "cover": {
+    "variant": 2,
+    "palette": 5
+   }
+  },
+  {
+   "file": "v/20261212-pm-apple-grenoble-lab.mp4",
+   "date": "2026-12-12",
+   "slot": "pm",
+   "topic": "Apple Fransadakı Qrenobl Texnologiya Mərkəzini göstərdi: iPhone kamera sensorları, linzalar, lazerlər; iPhone 18 Pro ekran altı Face ID (kiçik Dynamic Island), iPhone Duo ekran altı yaxınlıq sensoru, LiDAR; 300 mm prototip lövhələr, piksellər tükdən ~40 dəfə incə (Apple Newsroom, MacRumors 9 dek, The Apple Post 10 dek)",
+   "cover": {
+    "variant": 3,
+    "palette": 1
+   }
   }
  ]
 }

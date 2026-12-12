@@ -1,0 +1,128 @@
+{
+ "file": "v/20261212-ep-morning.mp4",
+ "date": "2026-12-12",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 12 dekabr · 71 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Şənbə, 12 dekabr · 71 tədbir",
+    "count": 71,
+    "icons": [
+     "🧸",
+     "🎵",
+     "🎭",
+     "🎬"
+    ],
+    "say": "Bu gün Azərbaycanda yetmiş bir tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Elmi Yeni il 2027",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "12",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "11:00",
+     "venue": "WorkLab",
+     "city": "Bakı",
+     "big": false,
+     "range": "12 dekabr – 20 dekabr"
+    },
+    "say": "Saat on birdə WorkLabda: Elmi Yeni il iki min iyirmi yeddi."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Heydər Əliyevin xatirəsinə həsr olunmuş gecə",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "12",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "19:00",
+     "venue": "Azərbaycan Dövlət Akademik Filarmoniyası",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Ardınca saat on doqquzda Bakıda: Heydər Əliyevin xatirəsinə həsr olunmuş gecə."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Mesenat\"",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "12",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "19:00",
+     "venue": "Azərbaycan Dövlət Akademik Musiqili Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də saat on doqquzda Bakıda: Mesenat."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Mongrel",
+     "cat": "cinema",
+     "icon": "🎬",
+     "catLabel": "Kino",
+     "day": "12",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": null,
+     "venue": "Park Cinema",
+     "city": "Bakı",
+     "big": false,
+     "range": "12 dekabr – 24 dekabr"
+    },
+    "say": "Sonra bu gün Park Cinemada: Mongrel."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Şahmat üzrə kişilər və qadınlar arasında Bakı çempionatı",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "12",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": null,
+     "venue": "“Təhsil” RİM №4",
+     "city": "Bakı",
+     "big": false,
+     "range": "12 dekabr – 20 dekabr"
+    },
+    "say": "Həmçinin bu gün dörd nömrəli Təhsil RİM-də: kişilər və qadınlar arasında şahmat üzrə Bakı çempionatı."
+   },
+   {
+    "type": "cta",
+    "line": "Heç bir tədbiri qaçırmayın",
+    "say": "Bütün tədbirlər, xəritə və filtrlər Event Pulse nöqtə a zet saytında. Link profildədir, bizi izləyin!"
+   }
+  ]
+ }
+}

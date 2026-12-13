@@ -55,19 +55,19 @@
    "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada (Apple, MacRumors 26 okt, 9to5Mac 3 noy/2 dek)"
   },
   {
-   "file": "v/20261205-am-iphone-revenue-share.mp4",
+   "file": null,
    "date": "2026-12-05",
    "slot": "am",
    "topic": "iPhone 3-cü rüb 2026-da qlobal smartfon gəlirinin rekord 50%-ni aldı; satış -19%, gəlir +3%, orta qiymət $1,031 (Counterpoint 3 noyabr, VnExpress)"
   },
   {
-   "file": "v/20261205-tip-haptic-touch-fast.mp4",
+   "file": null,
    "date": "2026-12-05",
    "slot": "tip",
    "topic": "Bilirdinmi: uzun basmanı sürətləndirmək — Settings → Accessibility → Touch → Haptic Touch → Fast (Apple Support, MacRumors)"
   },
   {
-   "file": "v/20261205-pm-iphone-duo-400k-apps.mp4",
+   "file": null,
    "date": "2026-12-05",
    "slot": "pm",
    "topic": "iPhone Duo üçün optimallaşdırılmış tətbiqlər 400 mini keçdi (6 noy 100K, 16 noy 200K); Disney+ hazır, ilin oyunu hələ yox (MacRumors 3-4 dek, 9to5Mac)"
@@ -347,6 +347,18 @@
     "variant": 3,
     "palette": 1
    }
+  },
+  {
+   "file": "v/20261213-ep-evening.mp4",
+   "date": "2026-12-13",
+   "slot": "ep",
+   "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 14 dekabr – 20 dekabr"
+  },
+  {
+   "file": "v/20261213-ep-morning.mp4",
+   "date": "2026-12-13",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 13 dekabr · 113 tədbir"
   }
  ]
 }

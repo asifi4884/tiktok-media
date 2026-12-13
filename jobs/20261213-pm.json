@@ -1,0 +1,127 @@
+{
+ "file": "v/20261213-pm-iphone-restricted-mode.mp4",
+ "date": "2026-12-13",
+ "slot": "pm",
+ "topic": "Apple Managed Financing: kreditlə alınan iPhone ödəniş gecikəndə Məhdud Rejimə düşə bilər — cəmi 11 tətbiq (Phone, Messages, Wallet, Health…) işləyir; iPhone 15+, iOS 27.2+, ilk Cənubi Afrika; zavod sıfırlaması silmir (Apple Support, MacRumors, Engadget 10 dek, Cult of Mac 7 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "13 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "kredit",
+   "Məhdud Rejim",
+   "11",
+   "Cənubi Afrika",
+   "sıfırlama"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Ödəmədin?",
+    "title2": "iPhone blok!",
+    "device": "phone",
+    "color": "black",
+    "big": "11",
+    "screen": {
+     "kind": "big",
+     "top": "Kredit",
+     "big": "BLOK",
+     "sub": "Məhdud Rejim"
+    },
+    "say": "Kreditlə aldığın iPhone tətbiqlərini bağlaya bilər! Ən maraqlısı sonda."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "YENİ SİSTEM",
+    "title2": "Managed Financing",
+    "screen": {
+     "kind": "big",
+     "top": "iOS",
+     "big": "27.2",
+     "sub": "iPhone 15 və yeni"
+    },
+    "say": "Apple kreditlə satılan iPhone-lar üçün yeni sistem açıqladı. iPhone on beş və daha yeniləri üçün."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "red",
+    "title": "MƏHDUD REJİM",
+    "title2": "ödəniş gecikəndə",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Zəng",
+       "ok": true
+      },
+      {
+       "t": "Mesajlar",
+       "ok": true
+      },
+      {
+       "t": "Oyunlar",
+       "ok": false
+      },
+      {
+       "t": "Sosial şəbəkə",
+       "ok": false
+      }
+     ]
+    },
+    "say": "Ödənişi gecikdirsən, kreditor telefonu Məhdud Rejimə sala bilər."
+   },
+   {
+    "type": "bignum",
+    "value": "11",
+    "label": "TƏTBİQ İŞLƏYİR",
+    "sub": "Phone, Messages, Wallet, Health…",
+    "say": "Onda cəmi on bir tətbiq işləyir: zəng, mesajlar, Wallet, Sağlamlıq. Qalanları bağlanır."
+   },
+   {
+    "type": "timeline",
+    "title": "HARADA?",
+    "points": [
+     {
+      "label": "7 dek",
+      "sub": "Apple açıqladı"
+     },
+     {
+      "label": "İndi",
+      "sub": "Cənubi Afrika"
+     },
+     {
+      "label": "Sonra",
+      "sub": "Başqa ölkələr"
+     }
+    ],
+    "say": "Hələlik yalnız Cənubi Afrikada başlayır, sonra başqa ölkələrə də gələcək."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "SİLİNMİR",
+    "sub": "Zavod sıfırlaması da kömək etmir",
+    "say": "Ən maraqlısı isə: telefonu sıfırlasan belə, bu sistem silinmir!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN NECƏ ALIRSAN?",
+    "a": "NAĞD",
+    "b": "KREDİT",
+    "say": "Sən iPhone-u necə alırsan: nağd, yoxsa kreditlə?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

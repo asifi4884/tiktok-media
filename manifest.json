@@ -359,6 +359,16 @@
    "date": "2026-12-13",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 13 dekabr · 113 tədbir"
+  },
+  {
+   "file": "v/20261213-am-iphone21-privacy-island.mp4",
+   "date": "2026-12-13",
+   "slot": "am",
+   "topic": "Şayiə: iPhone 21 'Privacy Island' — Dynamic Island-dakı Live Activities (bəlkə bildirişlər) yandan baxanda qara qutu kimi görünür; Ice Universe/Weibo 11 dek, Apple təsdiqləməyib; Samsung Galaxy S26 Ultra Privacy Display-də var (AppleInsider, iDrop News 11 dekabr)",
+   "cover": {
+    "variant": 0,
+    "palette": 3
+   }
   }
  ]
 }

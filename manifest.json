@@ -369,6 +369,16 @@
     "variant": 0,
     "palette": 3
    }
+  },
+  {
+   "file": "v/20261213-tip-flash-for-alerts.mp4",
+   "date": "2026-12-13",
+   "slot": "tip",
+   "topic": "Bilirdinmi: zəng və bildirişdə işıq yanır — Settings → Accessibility → Audio & Visual → Flash for Alerts (Apple Support)",
+   "cover": {
+    "variant": 4,
+    "palette": 4
+   }
   }
  ]
 }

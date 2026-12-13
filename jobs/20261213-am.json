@@ -1,0 +1,117 @@
+{
+ "file": "v/20261213-am-iphone21-privacy-island.mp4",
+ "date": "2026-12-13",
+ "slot": "am",
+ "topic": "Şayiə: iPhone 21 'Privacy Island' — Dynamic Island-dakı Live Activities (bəlkə bildirişlər) yandan baxanda qara qutu kimi görünür; Ice Universe/Weibo 11 dek, Apple təsdiqləməyib; Samsung Galaxy S26 Ultra Privacy Display-də var (AppleInsider, iDrop News 11 dekabr)",
+ "spec": {
+  "engine": "remotion",
+  "date": "13 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Privacy Island",
+   "Dynamic Island",
+   "Samsung",
+   "şayiə",
+   "qara qutu"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Yad gözlər",
+    "title2": "görməyəcək!",
+    "device": "phone",
+    "color": "black",
+    "screen": {
+     "kind": "big",
+     "top": "ŞAYİƏ",
+     "big": "21",
+     "sub": "Privacy Island"
+    },
+    "big": "21",
+    "say": "Şayiəyə görə, yeni iPhone-a yandan baxan yad gözlər heç nə görməyəcək. Ən maraqlısı sonda."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "PRIVACY ISLAND",
+    "title2": "iPhone 21 · şayiə",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone 21",
+     "big": "GİZLİ",
+     "sub": "yandan baxanda"
+    },
+    "say": "Söhbət iPhone iyirmi birdən gedir: Privacy Island."
+   },
+   {
+    "type": "checks",
+    "title": "NƏ GİZLƏNİR?",
+    "items": [
+     {
+      "t": "Kuryer izləmə",
+      "ok": true
+     },
+     {
+      "t": "Live Activities",
+      "ok": true
+     },
+     {
+      "t": "Bildirişlər (?)",
+      "ok": true
+     }
+    ],
+    "say": "Kuryer izləmə kimi canlı fəaliyyətlər, bəlkə də bildirişlər gizlənəcək."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "QARA QUTU",
+    "title2": "yandan baxanda",
+    "screen": {
+     "kind": "wipe"
+    },
+    "say": "Yandan baxan sadəcə qara qutu görəcək."
+   },
+   {
+    "type": "timeline",
+    "title": "HARADAN?",
+    "points": [
+     {
+      "label": "11 dek",
+      "sub": "Weibo şayiəsi"
+     },
+     {
+      "label": "Apple",
+      "sub": "təsdiq yoxdur"
+     }
+    ],
+    "say": "Şayiəni tanınmış insayder Weibo-da paylaşıb, Apple təsdiqləməyib."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "S26",
+    "sub": "Samsung Galaxy S26 Ultra-da artıq var",
+    "say": "Ən maraqlısı isə: bu texnologiya Samsung Galaxy S iyirmi altı Ultra-da artıq var!"
+   },
+   {
+    "type": "versus",
+    "title": "KİM YAXŞI?",
+    "a": "iPHONE",
+    "b": "GALAXY",
+    "say": "Bunu kim daha yaxşı edəcək: iPhone, yoxsa Galaxy?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

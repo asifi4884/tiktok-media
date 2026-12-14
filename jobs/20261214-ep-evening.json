@@ -1,0 +1,98 @@
+{
+ "file": "v/20261214-ep-evening.mp4",
+ "date": "2026-12-14",
+ "slot": "ep",
+ "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 13 şəhər və rayonda 33 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "REGİONLAR",
+    "title": "Bakıdan kənarda bu həftə",
+    "sub": "13 şəhər və rayonda 33 tədbir",
+    "count": 33,
+    "icons": [
+     "⚽",
+     "🧸",
+     "🎉"
+    ],
+    "say": "Bu həftə Bakıdan kənarda otuz üç tədbir var! Bölgələrdə nələr olur, baxaq."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Turan Tovuz – Araz-Naxçıvan, Misli Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "14",
+     "mon": "dek",
+     "wday": "Bazar ertəsi",
+     "time": "17:00",
+     "venue": "Tovuz şəhər stadionu",
+     "city": "Tovuz",
+     "big": false,
+     "range": null
+    },
+    "say": "Bazar ertəsi, on dörd dekabr saat on yeddidə Tovuz şəhər stadionunda Turan Tovuz ilə Araz-Naxçıvan qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Maşa və Ayı \"Yeni İl Tamaşası\" – Sumqayıt",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "19",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "12:00",
+     "venue": "\"Kimyaçı\" Mədəniyyət Sarayı",
+     "city": "Sumqayıt",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra şənbə, on doqquz dekabr saat on ikidə \"Kimyaçı\" Mədəniyyət Sarayında: Maşa və Ayı Yeni İl Tamaşası, Sumqayıt."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Winter Snow Fest",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "19",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "13:00",
+     "venue": "Şahdağ 2351 m və Shahdag Lake Side Hotel",
+     "city": "Qusar",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin şənbə, on doqquz dekabr saat on üçdə Qusarda: Winter Snow Fest."
+   },
+   {
+    "type": "feature",
+    "icon": "🗺️",
+    "title": "Təkcə Bakı yox — bütün Azərbaycan",
+    "text": "27 şəhər və rayonda tədbirlər: Gəncə, Sumqayıt, Şəki, Qəbələ, Naxçıvan, Şuşa və daha çox.",
+    "say": "Bilirdinizmi? Təkcə Bakı yox, bütün Azərbaycan. Iyirmi yeddi şəhər və rayonda tədbirlər: Gəncə, Sumqayıt, Şəki, Qəbələ, Naxçıvan, Şuşa və daha çox."
+   },
+   {
+    "type": "cta",
+    "line": "Heç bir tədbiri qaçırmayın",
+    "say": "Bütün tədbirlər, xəritə və filtrlər Event Pulse nöqtə a zet saytında. Link profildədir, bizi izləyin!"
+   }
+  ]
+ }
+}

@@ -401,6 +401,16 @@
    "date": "2026-12-14",
    "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 14 dekabr – 20 dekabr · 249 tədbir"
+  },
+  {
+   "file": "v/20261214-am-ios-28-multitasking.mp4",
+   "date": "2026-12-14",
+   "slot": "am",
+   "topic": "Şayiə: iOS 28 iPhone-da çoxişləməni yenidən qurur — tətbiqlər arası keçid əsas yenilik, iyun WWDC-də; iPadOS/macOS 28-ə də gələ bilər, detallar yoxdur; hədəf iPhone Duo və əyri ekranlı iPhone 20 Pro (Bloomberg/Gurman Power On, MacRumors, 9to5Mac 13 dekabr)",
+   "cover": {
+    "variant": 2,
+    "palette": 2
+   }
   }
  ]
 }

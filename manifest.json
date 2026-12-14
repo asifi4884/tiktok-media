@@ -411,6 +411,16 @@
     "variant": 2,
     "palette": 2
    }
+  },
+  {
+   "file": "v/20261214-tip-text-replacement.mp4",
+   "date": "2026-12-14",
+   "slot": "tip",
+   "topic": "Bilirdinmi: 2 hərf yazıb tam cümlə almaq — Settings → General → Keyboard → Text Replacement → + → Phrase/Shortcut → Save (Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 3
+   }
   }
  ]
 }

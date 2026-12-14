@@ -1,0 +1,141 @@
+{
+ "file": "v/20261214-am-ios-28-multitasking.mp4",
+ "date": "2026-12-14",
+ "slot": "am",
+ "topic": "Şayiə: iOS 28 iPhone-da çoxişləməni yenidən qurur — tətbiqlər arası keçid əsas yenilik, iyun WWDC-də; iPadOS/macOS 28-ə də gələ bilər, detallar yoxdur; hədəf iPhone Duo və əyri ekranlı iPhone 20 Pro (Bloomberg/Gurman Power On, MacRumors, 9to5Mac 13 dekabr)",
+ "spec": {
+  "engine": "remotion",
+  "date": "14 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "iOS 28",
+   "WWDC",
+   "iPhone Duo",
+   "şayiə",
+   "Gurman"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iOS 28",
+    "title2": "nə dəyişir?",
+    "device": "phone",
+    "color": "purple",
+    "screen": {
+     "kind": "big",
+     "top": "iOS",
+     "big": "28",
+     "sub": "ŞAYİƏ"
+    },
+    "big": "28",
+    "say": "iOS iyirmi səkkiz iPhone-da tətbiqlərlə işləməni dəyişə bilər. Ən maraqlısı sonda."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ŞAYİƏ",
+    "big": "iOS 28",
+    "sub": "Mark Gurman, Bloomberg",
+    "say": "Şayiə: Bloomberg-dən Mark Gurman yazır ki, Apple çoxişləməni yenidən qurur."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "blue",
+    "title": "TƏTBİQ KEÇİDİ",
+    "title2": "çoxişləmə",
+    "screen": {
+     "kind": "list",
+     "title": "App Switcher",
+     "rows": [
+      "Safari",
+      "Messages",
+      "Maps",
+      "Music",
+      "Photos"
+     ],
+     "hi": 1
+    },
+    "say": "Tətbiqlər arası keçid iOS iyirmi səkkizin əsas yeniliyi ola bilər."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "İyun",
+      "sub": "WWDC təqdimatı"
+     },
+     {
+      "label": "Sentyabr",
+      "sub": "Adətən hamı üçün"
+     }
+    ],
+    "say": "Təqdimat iyunda, WWDC-də gözlənilir."
+   },
+   {
+    "type": "checks",
+    "title": "HARADA?",
+    "items": [
+     {
+      "t": "iOS 28",
+      "ok": true
+     },
+     {
+      "t": "iPadOS 28",
+      "ok": true
+     },
+     {
+      "t": "macOS 28",
+      "ok": true
+     },
+     {
+      "t": "Detallar",
+      "ok": false
+     }
+    ],
+    "say": "iPad və Mac-ə də gələ bilər. Detallar hələ yoxdur."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "titanium",
+    "title": "iPhone DUO",
+    "title2": "+ iPhone 20 Pro",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Böyük ekran",
+       "ok": true
+      },
+      {
+       "t": "Yan-yana tətbiq",
+       "ok": true
+      },
+      {
+       "t": "Əyri şüşə",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Ən maraqlısı isə: bu, iPhone Duo və əyri ekranlı iPhone iyirmi Pro üçündür."
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "YAN-YANA",
+    "b": "SADƏ",
+    "say": "Sən nəyi seçərdin: yan-yana tətbiqlər, yoxsa sadə ekran?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

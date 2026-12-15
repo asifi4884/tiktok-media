@@ -91,7 +91,7 @@
    "topic": "2026 App Store mükafatları: 45 finalçıdan 17 qalib; iPhone — (Not Boring) Camera, iPad — Mockup, Mac — Things 3, Watch — Bevel, Hearing Buddy canlı altyazı (Apple Newsroom 3 dek, 9to5Mac)"
   },
   {
-   "file": "v/20261207-sample-ios-27-3.mp4",
+   "file": null,
    "date": "2026-12-07",
    "slot": "sample",
    "topic": "Nümunə (Remotion formatı): iOS 27.3 dekabrda — Siri AI, Safari şaquli tablar, adaptiv qaranlıq rejim, yeni Sağlamlıq, Çində Apple Intelligence (MacRumors)",
@@ -101,13 +101,13 @@
    }
   },
   {
-   "file": "v/20261207-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-07",
    "slot": "ep",
    "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir"
   },
   {
-   "file": "v/20261207-am-duo-face-unlock.mp4",
+   "file": null,
    "date": "2026-12-07",
    "slot": "am",
    "topic": "iOS 27.3: iPhone Duo qatlanmış halda xarici kamera ilə üzlə açılır (Apple Pay/parollar üçün Touch ID, 45 dəq), Close to Lock, bir əl rejimi; Face ID-yə yer yoxdur (MacRumors 16 noy, ghacks, iClarified, 9to5Mac 2-4 dek)",
@@ -117,19 +117,19 @@
    }
   },
   {
-   "file": "v/20261207-ep-evening-v2.mp4",
+   "file": null,
    "date": "2026-12-07",
    "slot": "ep",
    "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir"
   },
   {
-   "file": "v/20261207-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-07",
    "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 7 dekabr – 13 dekabr · 95 tədbir"
   },
   {
-   "file": "v/20261207-tip-vehicle-motion-cues.mp4",
+   "file": null,
    "date": "2026-12-07",
    "slot": "tip",
    "topic": "Bilirdinmi: maşında ürəkbulanmanı azaldan nöqtələr — Settings → Accessibility → Motion → Vehicle Motion Cues → Automatic (Apple Support, MacRumors)",
@@ -139,7 +139,7 @@
    }
   },
   {
-   "file": "v/20261207-pm-8-yeni-mehsul.mp4",
+   "file": null,
    "date": "2026-12-07",
    "slot": "pm",
    "topic": "Şayiə: Apple 2027-nin ilk yarısında 8 yeni məhsul — MacBook Neo (12 GB), iPad (A19), MacBook Air M6, iPhone 18/18e, iPhone Air 2, iPad Air OLED, iPad Pro; iki dalğa (Gurman/Bloomberg, MacRumors, 9to5Mac 7 dekabr)",
@@ -431,6 +431,18 @@
     "variant": 4,
     "palette": 5
    }
+  },
+  {
+   "file": "v/20261215-ep-evening.mp4",
+   "date": "2026-12-15",
+   "slot": "ep",
+   "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 15 dekabr – 14 yanvar"
+  },
+  {
+   "file": "v/20261215-ep-morning.mp4",
+   "date": "2026-12-15",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 15 dekabr · 86 tədbir"
   }
  ]
 }

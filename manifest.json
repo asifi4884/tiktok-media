@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-02",
-   "slot": "noon",
-   "topic": "iPhone Duo ekran çatları, istehsalın azaldılması, Çin proqnozu yarıya endi (PhoneArena 30 noyabr)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-02",
    "slot": "pm",
    "topic": "iOS 27.3 Group Purchases: bir abunəlik 100 nəfərə qədər, per-seat qiymət, bu qış (Apple Developer, iDrop News 1 dekabr)"
   },
@@ -462,6 +456,16 @@
    "cover": {
     "variant": 2,
     "palette": 1
+   }
+  },
+  {
+   "file": "v/20261215-pm-apple-ai-glasses-airpods-camera.mp4",
+   "date": "2026-12-15",
+   "slot": "pm",
+   "topic": "Şayiə: Apple 2027-də AI gözlük (WWDC iyun, rəqib Meta Ray-Ban) və ilin sonunda sapında kamera olan AirPods (kamera foto üçün deyil, Siri üçün) — Bloomberg/Gurman, Business Standard 14 dekabr",
+   "cover": {
+    "variant": 0,
+    "palette": 0
    }
   }
  ]

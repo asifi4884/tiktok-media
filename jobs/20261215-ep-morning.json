@@ -1,0 +1,128 @@
+{
+ "file": "v/20261215-ep-morning.mp4",
+ "date": "2026-12-15",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 15 dekabr · 86 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Çərşənbə axşamı, 15 dekabr · 86 tədbir",
+    "count": 86,
+    "icons": [
+     "🎉",
+     "💼",
+     "🎭",
+     "🎵"
+    ],
+    "say": "Bu gün Azərbaycanda səksən altı tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Soyuq Əllər, İsti Ürək\" xeyriyyə yarmarkası",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "15",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "11:00",
+     "venue": "Fəvvarələr meydanı",
+     "city": "Bakı",
+     "big": true,
+     "range": "27 noyabr – 5 yanvar"
+    },
+    "say": "Soyuq Əllər, İsti Ürək xeyriyyə yarmarkası Fəvvarələr meydanında beş yanvara qədər davam edir."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Peşəkar gələcəyə doğru körpü\" Karyera Sərgisi",
+     "cat": "business",
+     "icon": "💼",
+     "catLabel": "Biznes",
+     "day": "15",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "12:00",
+     "venue": "Bakı Dövlət Universiteti, əsas tədris binası, 3-cü mərtəbə",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin saat on ikidə Bakı Dövlət Universitetində: Peşəkar gələcəyə doğru körpü Karyera Sərgisi."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Hamlet",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "15",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "20:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": "15 dekabr – 16 dekabr"
+    },
+    "say": "Ardınca saat iyirmidə Heydər Əliyev Sarayında: Hamlet."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Miro — solo konsert",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "15",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "20:00",
+     "venue": "Elektra Events Hall",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də saat iyirmidə Elektra Events Hallda: Miro, solo konsert."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Dənizkənarı Milli Parkda açıq buz meydançası",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "15",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": null,
+     "venue": "Dənizkənarı Milli Park (Bakı Bulvarı)",
+     "city": "Bakı",
+     "big": false,
+     "range": "14 dekabr – 5 yanvar"
+    },
+    "say": "Sonra Dənizkənarı Milli Parkdakı açıq buz meydançası beş yanvara qədər davam edir."
+   },
+   {
+    "type": "cta",
+    "line": "Heç bir tədbiri qaçırmayın",
+    "say": "Bütün tədbirlər, xəritə və filtrlər Event Pulse nöqtə a zet saytında. Link profildədir, bizi izləyin!"
+   }
+  ]
+ }
+}

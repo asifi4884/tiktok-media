@@ -453,6 +453,16 @@
     "variant": 1,
     "palette": 2
    }
+  },
+  {
+   "file": "v/20261215-tip-speak-screen.mp4",
+   "date": "2026-12-15",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone ekranı səslə oxuyur — Settings → Accessibility → Read & Speak → Speak Screen, iki barmaqla aşağı sürüşdür (Apple Support, AbilityNet)",
+   "cover": {
+    "variant": 2,
+    "palette": 1
+   }
   }
  ]
 }

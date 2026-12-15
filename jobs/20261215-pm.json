@@ -1,0 +1,125 @@
+{
+ "file": "v/20261215-pm-apple-ai-glasses-airpods-camera.mp4",
+ "date": "2026-12-15",
+ "slot": "pm",
+ "topic": "Şayiə: Apple 2027-də AI gözlük (WWDC iyun, rəqib Meta Ray-Ban) və ilin sonunda sapında kamera olan AirPods (kamera foto üçün deyil, Siri üçün) — Bloomberg/Gurman, Business Standard 14 dekabr",
+ "spec": {
+  "engine": "remotion",
+  "date": "15 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "şayiə",
+   "gözlük",
+   "AirPods",
+   "Siri",
+   "kamera"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Apple 2027",
+    "title2": "nə gətirir?",
+    "device": "phone",
+    "color": "blue",
+    "screen": {
+     "kind": "big",
+     "top": "ŞAYİƏ",
+     "big": "2027"
+    },
+    "big": "2027",
+    "say": "Apple gələn il tamamilə yeni cihaz hazırlayır! Ən maraqlısı sonda."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ŞAYİƏ · AI",
+    "big": "GÖZLÜK",
+    "sub": "Rəqib: Meta Ray-Ban",
+    "say": "Şayiəyə görə, Apple süni intellektli gözlük hazırlayır. Rəqibi Meta-nın Ray-Ban gözlüyü olacaq."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "İyun",
+      "sub": "WWDC-də gözlük"
+     },
+     {
+      "label": "İl sonu",
+      "sub": "Kameralı AirPods"
+     }
+    ],
+    "say": "Gözlük iyunda, WWDC-də göstərilə bilər. Kameralı AirPods isə ilin sonunda."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "SİRİ GÖRÜR",
+    "title2": "Visual Intelligence",
+    "screen": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "t": "Bu nədir?",
+       "me": true
+      },
+      {
+       "t": "Bu, Qız Qalasıdır"
+      },
+      {
+       "t": "Nə vaxt tikilib?",
+       "me": true
+      },
+      {
+       "t": "Gəl, danışım..."
+      }
+     ]
+    },
+    "say": "Siri ətrafı görüb nə olduğunu izah edəcək."
+   },
+   {
+    "type": "checks",
+    "title": "YENİ AIRPODS",
+    "items": [
+     {
+      "t": "Pro dizaynı",
+      "ok": true
+     },
+     {
+      "t": "Kamera sapda",
+      "ok": true
+     },
+     {
+      "t": "Siri üçün görmə",
+      "ok": true
+     }
+    ],
+    "say": "Qulaqlıqlar AirPods Pro kimi olacaq, kamera isə sapında."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "FOTO YOX",
+    "sub": "Kamera yalnız Siri üçün",
+    "say": "Ən maraqlısı isə: bu kamera şəkil çəkmək üçün deyil, yalnız Siri üçündür."
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "Gözlük",
+    "b": "AirPods",
+    "say": "Sən hansını alardın: gözlük, yoxsa kameralı AirPods?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

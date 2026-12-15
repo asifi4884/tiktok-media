@@ -443,6 +443,16 @@
    "date": "2026-12-15",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 15 dekabr · 86 tədbir"
+  },
+  {
+   "file": "v/20261215-am-ios-27-3-released.mp4",
+   "date": "2026-12-15",
+   "slot": "am",
+   "topic": "iOS 27.3 hamı üçün çıxdı (14 dek): iPhone 11+, yeni Sağlamlıq (Health Age, 15 Pro+), Siri AI 1000-ə qədər fayl tapır, Siri AI gündəlik limit — gündə 20 sorğu, iCloud+ 200GB +20, 2TB +80 (MacRumors, iDrop News 14 dekabr)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
+   }
   }
  ]
 }

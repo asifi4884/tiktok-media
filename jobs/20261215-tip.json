@@ -1,0 +1,118 @@
+{
+ "file": "v/20261215-tip-speak-screen.mp4",
+ "date": "2026-12-15",
+ "slot": "tip",
+ "topic": "Bilirdinmi: iPhone ekranı səslə oxuyur — Settings → Accessibility → Read & Speak → Speak Screen, iki barmaqla aşağı sürüşdür (Apple Support, AbilityNet)",
+ "spec": {
+  "engine": "remotion",
+  "date": "15 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Settings",
+   "Accessibility",
+   "Read & Speak",
+   "Speak Screen",
+   "Show Controller",
+   "iki barmaqla"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone sənə",
+    "title2": "kitab oxuyur!",
+    "device": "phone",
+    "color": "blue",
+    "screen": {
+     "kind": "big",
+     "top": "Speak Screen",
+     "big": "Aa",
+     "sub": "səslə oxuma"
+    },
+    "say": "Bilirdinmi, iPhone ekrandakı istənilən mətni sənə səslə oxuya bilər? İndi necə açıldığını göstərirəm."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "General",
+      "Accessibility",
+      "Camera",
+      "Control Center",
+      "Display & Brightness"
+     ],
+     "hi": 1
+    },
+    "say": "Settings-i aç və Accessibility bölməsinə gir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Accessibility",
+     "rows": [
+      "VoiceOver",
+      "Zoom",
+      "Display & Text Size",
+      "Motion",
+      "Read & Speak",
+      "Audio Descriptions"
+     ],
+     "hi": 4
+    },
+    "say": "Burada Read and Speak sətrinə toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "Hazırdır!",
+    "title2": "3-cü addım",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Speak Screen",
+       "ok": true
+      },
+      {
+       "t": "Show Controller",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Speak Screen düyməsini aç. Show Controller-i də yandır ki, sürəti və fasiləni idarə edəsən."
+   },
+   {
+    "type": "surprise",
+    "kicker": "NECƏ İŞLƏDİLİR?",
+    "big": "2 BARMAQ",
+    "sub": "yuxarıdan aşağı sürüşdür",
+    "say": "İndi ekranın yuxarısından iki barmaqla aşağı sürüşdür. iPhone hər şeyi oxuyacaq: məqalə, mesaj, hətta kitab."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Sən bunu bilirdin? Şərhlərdə yaz: bilirdim, yoxsa yox?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

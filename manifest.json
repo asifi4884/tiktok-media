@@ -2,12 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-03",
-   "slot": "pm",
-   "topic": "Apple 5 yeni (RED) məhsul: Watch Series 12 $699, AirPods Max 2 $549, AirTag 2 $59; 20 ildə $250M+ (MacRumors, Gizmodo 30 noyabr)"
-  },
-  {
-   "file": null,
    "date": "2026-12-04",
    "slot": "am",
    "topic": "iPhone 20 Pro şayiəsi: titan çərçivəyə qayıdış, titan sifarişləri artır, 17/18 Pro alüminium, sentyabr 2027 (MacRumors/AppleInsider 3 dekabr, GSMArena)"
@@ -470,6 +464,16 @@
    "cover": {
     "variant": 4,
     "palette": 5
+   }
+  },
+  {
+   "file": "v/20261216-tip-back-tap.mp4",
+   "date": "2026-12-16",
+   "slot": "tip",
+   "topic": "Bilirdinmi: arxaya iki dəfə toxunub ekran şəkli — Settings → Accessibility → Touch → Back Tap → Double Tap → Screenshot (Apple Support)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
    }
   }
  ]

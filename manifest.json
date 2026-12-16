@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-04",
-   "slot": "am",
-   "topic": "iPhone 20 Pro şayiəsi: titan çərçivəyə qayıdış, titan sifarişləri artır, 17/18 Pro alüminium, sentyabr 2027 (MacRumors/AppleInsider 3 dekabr, GSMArena)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-04",
    "slot": "tip",
    "topic": "Bilirdinmi: klaviatura titrəməsi — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)"
   },
@@ -474,6 +468,16 @@
    "cover": {
     "variant": 1,
     "palette": 2
+   }
+  },
+  {
+   "file": "v/20261216-pm-old-mac-security-fixes.mp4",
+   "date": "2026-12-16",
+   "slot": "pm",
+   "topic": "Apple köhnə Mac-lərə 200+ təhlükəsizlik düzəlişi: macOS Sequoia 15.8.4 (211), Tahoe 26.7.4 (205), iOS 26.7.4 (97); Intel Mac-lər macOS 27 almır (Mənbə: MacRumors, Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 4
    }
   }
  ]

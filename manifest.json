@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-03",
-   "slot": "tip",
-   "topic": "Bilirdinmi: Back Tap — iPhone-un arxasına iki dəfə toxunaraq ekran şəkli (Apple Support)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-03",
    "slot": "pm",
    "topic": "Apple 5 yeni (RED) məhsul: Watch Series 12 $699, AirPods Max 2 $549, AirTag 2 $59; 20 ildə $250M+ (MacRumors, Gizmodo 30 noyabr)"
   },
@@ -467,6 +461,16 @@
    "date": "2026-12-16",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 16 dekabr · 97 tədbir"
+  },
+  {
+   "file": "v/20261216-am-iphone-revenue-17.mp4",
+   "date": "2026-12-16",
+   "slot": "am",
+   "topic": "Counterpoint: 3-cü rüb 2026 — iPhone satışı −1%, gəliri +17%; orta topdan qiymət ilk dəfə $1000+ (+19%); iPhone 18 Pro $1199 (+$100), Pro Max $1299; Çində artım, ABŞ/Yaponiyada azalma; Apple dünya smartfon gəlirinin 50%-i (MacRumors 8 dek, MacDailyNews, Gizmochina)",
+   "cover": {
+    "variant": 4,
+    "palette": 5
+   }
   }
  ]
 }

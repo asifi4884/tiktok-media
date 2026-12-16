@@ -1,0 +1,165 @@
+{
+ "file": "v/20261216-tip-back-tap.mp4",
+ "date": "2026-12-16",
+ "slot": "tip",
+ "topic": "Bilirdinmi: arxaya iki dəfə toxunub ekran şəkli — Settings → Accessibility → Touch → Back Tap → Double Tap → Screenshot (Apple Support)",
+ "spec": {
+  "engine": "remotion",
+  "date": "16 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Back Tap",
+   "Settings",
+   "Accessibility",
+   "Touch",
+   "Double Tap",
+   "Triple Tap",
+   "Screenshot",
+   "Flashlight"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Arxaya toxun",
+    "title2": "ekran şəkli!",
+    "device": "phone",
+    "color": "blue",
+    "screen": {
+     "kind": "big",
+     "top": "Back Tap",
+     "big": "2x",
+     "sub": "Screenshot"
+    },
+    "say": "Bilirdinmi, iPhone-un arxasına iki dəfə toxunub ekran şəkli çəkmək olar? İndi addım-addım göstərirəm."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "General",
+      "Accessibility",
+      "Camera",
+      "Control Center",
+      "Display & Brightness"
+     ],
+     "hi": 1
+    },
+    "say": "Settings-i aç və Accessibility bölməsinə gir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Accessibility",
+     "rows": [
+      "Touch",
+      "Face ID & Attention",
+      "Switch Control",
+      "Voice Control",
+      "Side Button"
+     ],
+     "hi": 0
+    },
+    "say": "Aşağı sürüşdür və Touch-a toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "3-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Touch",
+     "rows": [
+      "Haptic Touch",
+      "Tap to Wake",
+      "Shake to Undo",
+      "Vibration",
+      "Call Audio Routing",
+      "Back Tap"
+     ],
+     "hi": 5
+    },
+    "say": "Ən aşağıda Back Tap-i seç."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "4-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Back Tap",
+     "rows": [
+      "Double Tap",
+      "Triple Tap"
+     ],
+     "hi": 0
+    },
+    "say": "Double Tap-ə toxun, yəni iki dəfə toxunuş."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "orange",
+    "title": "Hazırdır!",
+    "screen": {
+     "kind": "list",
+     "title": "Double Tap",
+     "rows": [
+      "None",
+      "Control Center",
+      "Flashlight",
+      "Lock Screen",
+      "Screenshot"
+     ],
+     "hi": 4
+    },
+    "say": "Siyahıdan Screenshot-u seç. Hazırdır! İndi arxaya iki dəfə toxun."
+   },
+   {
+    "type": "checks",
+    "title": "ARXA TOXUNUŞ",
+    "items": [
+     {
+      "t": "2x → Screenshot",
+      "ok": true
+     },
+     {
+      "t": "3x → Flashlight",
+      "ok": true
+     },
+     {
+      "t": "iPhone 8 və yeni",
+      "ok": true
+     }
+    ],
+    "say": "Triple Tap-ə də ayrı əmr ver, məsələn, Flashlight. iPhone səkkiz və sonrakı modellərdə işləyir."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Bunu bilirdin? Şərhdə yaz: bilirdim, yoxsa yox?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

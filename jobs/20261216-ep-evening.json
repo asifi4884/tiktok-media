@@ -1,0 +1,117 @@
+{
+ "file": "v/20261216-ep-evening.mp4",
+ "date": "2026-12-16",
+ "slot": "ep",
+ "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 17 dekabr · 100 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "SABAH",
+    "title": "Sabah nə var?",
+    "sub": "Cümə axşamı, 17 dekabr · 100 tədbir",
+    "count": 100,
+    "icons": [
+     "⚽",
+     "🎭",
+     "🎵",
+     "🎬"
+    ],
+    "say": "Sabah yüz tədbir var. Planınızı indidən qurun!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Qarabağ – Kəpəz, Azərbaycan Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "18:30",
+     "venue": "Tofiq Bəhramov adına Respublika Stadionu",
+     "city": "Bakı",
+     "big": true,
+     "range": null
+    },
+    "say": "Cümə axşamı, on yeddi dekabr saat on səkkiz otuzda Bakıda Qarabağ ilə Kəpəz qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "“Filumena Marturano” tamaşası",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "19:00",
+     "venue": "Akademik Milli Dram Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Ardınca cümə axşamı, on yeddi dekabr saat on doqquzda Akademik Milli Dram Teatrında: Filumena Marturano tamaşası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "“Yıldızların Altında” Rock Fest",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "19:30",
+     "venue": "Hayal Kahvesi",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də cümə axşamı, on yeddi dekabr saat on doqquz otuzda Hayal Kahvesində: Yıldızların Altında Rock Fest."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Premyera: Dyuna: Üçüncü hissə",
+     "cat": "cinema",
+     "icon": "🎬",
+     "catLabel": "Kino",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": null,
+     "venue": "CineMastercard (CinemaPlus), Park Cinema, City Cinema (City Park Mall)",
+     "city": "Bakı",
+     "big": false,
+     "range": "17 dekabr – 31 yanvar"
+    },
+    "say": "Sonra cümə axşamı, on yeddi dekabr kinoteatrlarda: Dyuna: Üçüncü hissə filminin premyerası."
+   },
+   {
+    "type": "feature",
+    "icon": "🌐",
+    "title": "3 dildə: AZ · RU · EN",
+    "text": "Sayt Azərbaycan, rus və ingilis dillərindədir — qonaqlarınıza və xarici dostlarınıza da göndərin.",
+    "say": "Bilirdinizmi? Üç dildə: AZ, RU, EN. Sayt Azərbaycan, rus və ingilis dillərindədir, qonaqlarınıza və xarici dostlarınıza da göndərin."
+   },
+   {
+    "type": "cta",
+    "line": "Həftənizi indidən planlayın",
+    "say": "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"
+   }
+  ]
+ }
+}

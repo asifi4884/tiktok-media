@@ -2,18 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-02",
-   "slot": "pm",
-   "topic": "iOS 27.3 Group Purchases: bir abunəlik 100 nəfərə qədər, per-seat qiymət, bu qış (Apple Developer, iDrop News 1 dekabr)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-03",
-   "slot": "am",
-   "topic": "iPhone 20 Pro şayiəsi: tam sərhədsiz ekran olmayacaq, 4 tərəfdən əyilmiş ekran, ~1 mm çərçivə, kiçik Dynamic Island, payız 2027 (MacRumors/yeux1122 2 dekabr)"
-  },
-  {
-   "file": null,
    "date": "2026-12-03",
    "slot": "tip",
    "topic": "Bilirdinmi: Back Tap — iPhone-un arxasına iki dəfə toxunaraq ekran şəkli (Apple Support)"
@@ -143,7 +131,7 @@
    }
   },
   {
-   "file": "v/20261208-am-iphone-kredit-kilidi.mp4",
+   "file": null,
    "date": "2026-12-08",
    "slot": "am",
    "topic": "Apple Managed Financing: kredit ödənişi gecikəndə iPhone məhdud rejimə keçə bilər, 11 tətbiq açıq qalır, iPhone 15+ / iOS 27.2+, hələlik Cənubi Afrika (Techaeris, iThinkDifferent 7 dekabr)",
@@ -153,19 +141,19 @@
    }
   },
   {
-   "file": "v/20261208-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-08",
    "slot": "ep",
    "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 8 dekabr – 7 yanvar"
   },
   {
-   "file": "v/20261208-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-08",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 8 dekabr · 28 tədbir"
   },
   {
-   "file": "v/20261208-tip-background-sounds.mp4",
+   "file": null,
    "date": "2026-12-08",
    "slot": "tip",
    "topic": "Bilirdinmi: tətbiqsiz yağış səsi — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain, taymer iOS 26+ (Apple Support, MacRumors)",
@@ -175,7 +163,7 @@
    }
   },
   {
-   "file": "v/20261208-pm-watch-dinleyir.mp4",
+   "file": null,
    "date": "2026-12-08",
    "slot": "pm",
    "topic": "Apple Watch Live Rewind (son 15 saniyə mətnə) və Siri Recap: Nyu-Hempşir ştatı məxfiliyi araşdırır, Series 12/Ultra 4, beta, yalnız ingiliscə (iClarified/404 Media 7 dekabr, MacRumors 3 noyabr)",
@@ -467,6 +455,18 @@
     "variant": 0,
     "palette": 0
    }
+  },
+  {
+   "file": "v/20261216-ep-evening.mp4",
+   "date": "2026-12-16",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 17 dekabr · 100 tədbir"
+  },
+  {
+   "file": "v/20261216-ep-morning.mp4",
+   "date": "2026-12-16",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 16 dekabr · 97 tədbir"
   }
  ]
 }

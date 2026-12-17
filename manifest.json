@@ -2,12 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-04",
-   "slot": "pm",
-   "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada (Apple, MacRumors 26 okt, 9to5Mac 3 noy/2 dek)"
-  },
-  {
-   "file": null,
    "date": "2026-12-05",
    "slot": "am",
    "topic": "iPhone 3-cü rüb 2026-da qlobal smartfon gəlirinin rekord 50%-ni aldı; satış -19%, gəlir +3%, orta qiymət $1,031 (Counterpoint 3 noyabr, VnExpress)"
@@ -479,6 +473,16 @@
    "date": "2026-12-17",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 17 dekabr · 103 tədbir"
+  },
+  {
+   "file": "v/20261217-am-apple-micron-modem.mp4",
+   "date": "2026-12-17",
+   "slot": "am",
+   "topic": "Apple və Micron $8.5 mlrd müqavilə: iPhone-un öz modemləri üçün LPDDR5X yaddaş birgə dizayn, Virciniyada (Manassas) 2028-dən istehsal, ABŞ-da ilk LPDDR5X, 3100+ iş yeri (Mənbə: MacRumors/Apple Newsroom, 9to5Mac)",
+   "cover": {
+    "variant": 2,
+    "palette": 1
+   }
   }
  ]
 }

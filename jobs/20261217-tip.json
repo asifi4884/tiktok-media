@@ -1,0 +1,128 @@
+{
+ "file": "v/20261217-tip-delete-codes.mp4",
+ "date": "2026-12-17",
+ "slot": "tip",
+ "topic": "Bilirdinmi: istifadə olunmuş SMS kodları avtomatik silmək — Settings → General → AutoFill & Passwords → Verification Codes → Delete After Use (Apple Support)",
+ "spec": {
+  "engine": "remotion",
+  "date": "17 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Settings",
+   "General",
+   "AutoFill & Passwords",
+   "Verification Codes",
+   "Delete After Use",
+   "AutoFill"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Kodlar",
+    "title2": "özü silinir!",
+    "device": "phone",
+    "color": "blue",
+    "screen": {
+     "kind": "big",
+     "top": "Kod",
+     "big": "482 913",
+     "sub": "istifadədən sonra silinir"
+    },
+    "say": "Bilirdinmi, iPhone kod mesajlarını istifadədən sonra özü silə bilər? İndi necə edəcəyini göstərirəm.",
+    "big": "SMS"
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "1-ci addım",
+    "title2": "Settings → General",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "Battery",
+      "General",
+      "Accessibility",
+      "Camera",
+      "Control Center"
+     ],
+     "hi": 1
+    },
+    "say": "Əvvəlcə Settings tətbiqini aç və General bölməsinə toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "2-ci addım",
+    "title2": "AutoFill & Passwords",
+    "screen": {
+     "kind": "list",
+     "title": "General",
+     "rows": [
+      "About",
+      "Software Update",
+      "AutoFill & Passwords",
+      "Date & Time",
+      "Keyboard"
+     ],
+     "hi": 2
+    },
+    "say": "Sonra AutoFill and Passwords bölməsini seç."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "Hazırdır!",
+    "title2": "Verification Codes",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Delete After Use",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Verification Codes altında Delete After Use düyməsini aç. Hazırdır!"
+   },
+   {
+    "type": "checks",
+    "title": "NƏ DƏYİŞİR?",
+    "items": [
+     {
+      "t": "Kod avto dolur",
+      "ok": true
+     },
+     {
+      "t": "Mesaj özü silinir",
+      "ok": true
+     },
+     {
+      "t": "Köhnə kod yığını",
+      "ok": false
+     }
+    ],
+    "say": "İndi kodu AutoFill ilə daxil edən kimi, köhnə kod mesajı özü silinəcək. Mesajlar qutusu təmiz qalır."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Bunu bilirdin? Şərhdə yaz: bilirdim, yoxsa yox?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

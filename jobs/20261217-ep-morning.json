@@ -1,0 +1,128 @@
+{
+ "file": "v/20261217-ep-morning.mp4",
+ "date": "2026-12-17",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 17 dekabr · 103 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Cümə axşamı, 17 dekabr · 103 tədbir",
+    "count": 103,
+    "icons": [
+     "💡",
+     "⚽",
+     "🎭",
+     "🎵"
+    ],
+    "say": "Bu gün Azərbaycanda yüz üç tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "TEDxASOIU",
+     "cat": "tech",
+     "icon": "💡",
+     "catLabel": "Texnologiya",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "11:00",
+     "venue": "ADNSU Əsas zal (Azadlıq prospekti 20)",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Saat on birdə ADNSU-nun əsas zalında: TEDxASOIU."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Qarabağ – Kəpəz, Azərbaycan Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "18:30",
+     "venue": "Azersun Arena",
+     "city": "Bakı",
+     "big": true,
+     "range": null
+    },
+    "say": "Bir də saat on səkkiz otuzda Azersun Arenada Qarabağ ilə Kəpəz qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "“Filumena Marturano” tamaşası",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "19:00",
+     "venue": "Akademik Milli Dram Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra saat on doqquzda Akademik Milli Dram Teatrında: Filumena Marturano tamaşası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "“Yıldızların Altında” Rock Fest",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": "19:30",
+     "venue": "Hayal Kahvesi",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin saat on doqquz otuzda Hayal Kahvesində: Yıldızların Altında Rock Fest."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Premyera: Dyuna: Üçüncü hissə",
+     "cat": "cinema",
+     "icon": "🎬",
+     "catLabel": "Kino",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": null,
+     "venue": "CineMastercard (CinemaPlus), Park Cinema, City Cinema (City Park Mall)",
+     "city": "Bakı",
+     "big": false,
+     "range": "17 dekabr – 31 yanvar"
+    },
+    "say": "Ardınca bu gün CinemaPlus kinoteatrlarında premyera: Dyuna, üçüncü hissə."
+   },
+   {
+    "type": "cta",
+    "line": "Həftənizi indidən planlayın",
+    "say": "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"
+   }
+  ]
+ }
+}

@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-05",
-   "slot": "tip",
-   "topic": "Bilirdinmi: uzun basmanı sürətləndirmək — Settings → Accessibility → Touch → Haptic Touch → Fast (Apple Support, MacRumors)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-05",
    "slot": "pm",
    "topic": "iPhone Duo üçün optimallaşdırılmış tətbiqlər 400 mini keçdi (6 noy 100K, 16 noy 200K); Disney+ hazır, ilin oyunu hələ yox (MacRumors 3-4 dek, 9to5Mac)"
   },
@@ -486,6 +480,16 @@
    "cover": {
     "variant": 0,
     "palette": 2
+   }
+  },
+  {
+   "file": "v/20261217-pm-ceramic-iphone.mp4",
+   "date": "2026-12-17",
+   "slot": "pm",
+   "topic": "Şayiə: Apple 20 illik yubiley iPhone-unu keramik daxili hissələrlə sınayır — test nümunələri yığılıb, arxa şüşə + titan kamera bloku, limitli buraxılış ola bilər, 2027 (Fixed Focus Digital/Weibo; MacRumors, iClarified 15 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 0
    }
   }
  ]

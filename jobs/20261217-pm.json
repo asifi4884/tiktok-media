@@ -1,0 +1,130 @@
+{
+ "file": "v/20261217-pm-ceramic-iphone.mp4",
+ "date": "2026-12-17",
+ "slot": "pm",
+ "topic": "Şayiə: Apple 20 illik yubiley iPhone-unu keramik daxili hissələrlə sınayır — test nümunələri yığılıb, arxa şüşə + titan kamera bloku, limitli buraxılış ola bilər, 2027 (Fixed Focus Digital/Weibo; MacRumors, iClarified 15 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "17 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "keramik",
+   "titan",
+   "şayiə",
+   "limitli"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "KERAMİK",
+    "title2": "iPhone?!",
+    "device": "phone",
+    "color": "white",
+    "screen": {
+     "kind": "big",
+     "top": "ŞAYİƏ",
+     "big": "20",
+     "sub": "illik iPhone"
+    },
+    "big": "20",
+    "say": "Apple iyirminci ildönümü iPhone-unu artıq sınayır! Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "20 İL",
+    "points": [
+     {
+      "label": "2007",
+      "sub": "İlk iPhone"
+     },
+     {
+      "label": "2027",
+      "sub": "Yubiley modeli"
+     }
+    ],
+    "say": "İlk iPhone iki min yeddidə çıxdı, yubiley modeli iki min iyirmi yeddidə gözlənilir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "white",
+    "title": "TEST NÜMUNƏ",
+    "title2": "şayiə",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Keramik hissələr",
+       "ok": true
+      },
+      {
+       "t": "Test yığımı",
+       "ok": true
+      },
+      {
+       "t": "EVT testi",
+       "ok": false
+      }
+     ]
+    },
+    "say": "Şayiəyə görə, Apple keramik hissəli test nümunələrini artıq yığıb."
+   },
+   {
+    "type": "checks",
+    "title": "ARXA PANEL",
+    "items": [
+     {
+      "t": "Şüşə arxa",
+      "ok": true
+     },
+     {
+      "t": "Titan kamera bloku",
+      "ok": true
+     },
+     {
+      "t": "Keramik arxa",
+      "ok": false
+     }
+    ],
+    "say": "Arxa panel keramik yox, şüşə olacaq. Kamera bloku isə titandan."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "titanium",
+    "title": "4 TƏRƏF ƏYRİ",
+    "title2": "şayiə",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone",
+     "big": "20 Pro",
+     "sub": "əyri şüşə"
+    },
+    "say": "Ekran şüşəsi isə dörd tərəfdən əyilə bilər."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ŞAYİƏ",
+    "big": "LİMİTLİ",
+    "sub": "Hissələr çox az sayda",
+    "say": "Ən maraqlısı isə: bu versiya limitli ola bilər, hissələr çox az hazırlanır."
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "KERAMİK",
+    "b": "TİTAN",
+    "say": "Sən hansını seçərdin: keramik, yoxsa titan?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

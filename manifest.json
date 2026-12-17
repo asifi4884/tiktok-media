@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-05",
-   "slot": "am",
-   "topic": "iPhone 3-cü rüb 2026-da qlobal smartfon gəlirinin rekord 50%-ni aldı; satış -19%, gəlir +3%, orta qiymət $1,031 (Counterpoint 3 noyabr, VnExpress)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-05",
    "slot": "tip",
    "topic": "Bilirdinmi: uzun basmanı sürətləndirmək — Settings → Accessibility → Touch → Haptic Touch → Fast (Apple Support, MacRumors)"
   },
@@ -482,6 +476,16 @@
    "cover": {
     "variant": 2,
     "palette": 1
+   }
+  },
+  {
+   "file": "v/20261217-tip-delete-codes.mp4",
+   "date": "2026-12-17",
+   "slot": "tip",
+   "topic": "Bilirdinmi: istifadə olunmuş SMS kodları avtomatik silmək — Settings → General → AutoFill & Passwords → Verification Codes → Delete After Use (Apple Support)",
+   "cover": {
+    "variant": 0,
+    "palette": 2
    }
   }
  ]

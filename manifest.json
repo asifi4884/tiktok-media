@@ -3,18 +3,6 @@
   {
    "file": null,
    "date": "2026-12-04",
-   "slot": "tip",
-   "topic": "Bilirdinmi: klaviatura titrəməsi — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-04",
-   "slot": "pm",
-   "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada, cəmi 10 dil (Apple, MacRumors 26 okt, 9to5Mac 2-3 noy/dek)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-04",
    "slot": "pm",
    "topic": "Siri AI ilin sonunadək türk, norveç, vyetnam, ənənəvi çin dillərini alır; iOS 27.3 betada (Apple, MacRumors 26 okt, 9to5Mac 3 noy/2 dek)"
   },
@@ -155,7 +143,7 @@
    }
   },
   {
-   "file": "v/20261209-am-firefox-vpn-iphone.mp4",
+   "file": null,
    "date": "2026-12-09",
    "slot": "am",
    "topic": "Firefox iPhone tətbiqinə pulsuz daxili VPN: ayda 5 GB, hesabsız, yalnız Firefox-da, iPad-də də, 8 dekabrdan tədricən dəstəklənən ölkələrə (MacRumors, 9to5Mac 8 dekabr)",
@@ -165,19 +153,19 @@
    }
   },
   {
-   "file": "v/20261209-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-09",
    "slot": "ep",
    "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 10 dekabr · 37 tədbir"
   },
   {
-   "file": "v/20261209-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-09",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 9 dekabr · 32 tədbir"
   },
   {
-   "file": "v/20261209-tip-charge-limit.mp4",
+   "file": null,
    "date": "2026-12-09",
    "slot": "tip",
    "topic": "Bilirdinmi: şarjı 80%-də dayandırmaq — Settings → Battery → Charging → 80% (Apple Support)",
@@ -187,7 +175,7 @@
    }
   },
   {
-   "file": "v/20261209-pm-iphone-duo-million-folds.mp4",
+   "file": null,
    "date": "2026-12-09",
    "slot": "pm",
    "topic": "CNET iPhone Duo qatlama testi 1 milyona yaxın: 8 dekabrda 961 377, 23 oktyabrdan bəri, ~4 saniyədə bir; şarnir 390 mindən boşalıb, ekran işləyir, çat yoxdur; Apple rəqəm deməyib, Galaxy Z Fold7 500 min (iPhoneInCanada 8 dek, iThinkDiff, MacRumors 13 noy)",
@@ -479,6 +467,18 @@
     "variant": 3,
     "palette": 4
    }
+  },
+  {
+   "file": "v/20261217-ep-evening.mp4",
+   "date": "2026-12-17",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu nə var? — 19 dekabr – 20 dekabr · 179 tədbir"
+  },
+  {
+   "file": "v/20261217-ep-morning.mp4",
+   "date": "2026-12-17",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 17 dekabr · 103 tədbir"
   }
  ]
 }

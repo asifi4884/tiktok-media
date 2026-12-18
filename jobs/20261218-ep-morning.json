@@ -1,0 +1,128 @@
+{
+ "file": "v/20261218-ep-morning.mp4",
+ "date": "2026-12-18",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 18 dekabr · 100 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Cümə, 18 dekabr · 100 tədbir",
+    "count": 100,
+    "icons": [
+     "🧸",
+     "🎵",
+     "🎭",
+     "⚽"
+    ],
+    "say": "Bu gün Azərbaycanda yüz tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Üç donuz balası (kukla tamaşası)",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "18",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "12:00",
+     "venue": "Azərbaycan Dövlət Kukla Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Saat on ikidə Azərbaycan Dövlət Kukla Teatrında: Üç donuz balası kukla tamaşası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Ritmlərin körpüsü\" – Kolumbiya ilə diplomatik münasibətlərin 32 illiyinə həsr olunmuş konsert",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "18",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "19:00",
+     "venue": "Azərbaycan Dövlət Akademik Filarmoniyası",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra saat on doqquzda Dövlət Filarmoniyasında: Ritmlərin körpüsü, Kolumbiya ilə diplomatik münasibətlərin otuz iki illiyinə həsr olunmuş konsert."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Ramiz Rövşən – 80",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "18",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "20:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin saat iyirmidə Heydər Əliyev Sarayında: Ramiz Rövşənin səksən illik yubiley gecəsi."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Akrobatika gimnastikası üzrə XXXI Bakı çempionatı",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "18",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": null,
+     "venue": "Milli Gimnastika Arenası, köməkçi zal",
+     "city": "Bakı",
+     "big": false,
+     "range": "18 dekabr – 19 dekabr"
+    },
+    "say": "Ardınca bu gün Milli Gimnastika Arenasında: Akrobatika gimnastikası üzrə otuz birinci Bakı çempionatı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "AÜDCC elmi-praktik seminarı (aylıq iclas)",
+     "cat": "business",
+     "icon": "💼",
+     "catLabel": "Biznes",
+     "day": "18",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": null,
+     "venue": "LİV Bona Dea Hospital",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də bu gün LİV Bona Dea Hospitalda: AÜDCC elmi-praktik seminarı aylıq iclas."
+   },
+   {
+    "type": "cta",
+    "line": "Heç bir tədbiri qaçırmayın",
+    "say": "Bütün tədbirlər, xəritə və filtrlər Event Pulse nöqtə a zet saytında. Link profildədir, bizi izləyin!"
+   }
+  ]
+ }
+}

@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-06",
-   "slot": "tip",
-   "topic": "Bilirdinmi: ekranı minimumdan da tutqun etmək — Settings → Accessibility → Display & Text Size → Reduce White Point (Apple Support)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-06",
    "slot": "pm",
    "topic": "2026 App Store mükafatları: 45 finalçıdan 17 qalib; iPhone — (Not Boring) Camera, iPad — Mockup, Mac — Things 3, Watch — Bevel, Hearing Buddy canlı altyazı (Apple Newsroom 3 dek, 9to5Mac)"
   },
@@ -491,6 +485,16 @@
    "date": "2026-12-18",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 18 dekabr · 100 tədbir"
+  },
+  {
+   "file": "v/20261218-am-ios-27-4-beta.mp4",
+   "date": "2026-12-18",
+   "slot": "am",
+   "topic": "iOS 27.4 açıq beta çıxdı (17 dek): Safari-də şəkillə axtarış (kamera düyməsi, Google), Siri səs ayarları 3 yeni ingilis ləhcəsi, iPhone Duo dinamik Dunes divar kağızı, Apple Music/App Store-da AI axtarış sınaqda (Mənbə: MacRumors, 9to5Mac 17 dek)",
+   "cover": {
+    "variant": 3,
+    "palette": 3
+   }
   }
  ]
 }

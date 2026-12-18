@@ -2,18 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-05",
-   "slot": "pm",
-   "topic": "iPhone Duo üçün optimallaşdırılmış tətbiqlər 400 mini keçdi (6 noy 100K, 16 noy 200K); Disney+ hazır, ilin oyunu hələ yox (MacRumors 3-4 dek, 9to5Mac)"
-  },
-  {
-   "file": null,
-   "date": "2026-12-06",
-   "slot": "am",
-   "topic": "iPhone 18 şayiəsi: istehsal 18e ilə eyniləşir, hər ikisində A20 + 9 GB RAM, 18e-yə Dynamic Island; fərq 120 Hz və 2-ci kamera, 2027 əvvəli (Cult of Mac 2 dek, MacRumors 1/5 dek, Fixed Focus Digital)"
-  },
-  {
-   "file": null,
    "date": "2026-12-06",
    "slot": "tip",
    "topic": "Bilirdinmi: ekranı minimumdan da tutqun etmək — Settings → Accessibility → Display & Text Size → Reduce White Point (Apple Support)"
@@ -167,7 +155,7 @@
    }
   },
   {
-   "file": "v/20261210-am-top-iphone-apps-2026.mp4",
+   "file": null,
    "date": "2026-12-10",
    "slot": "am",
    "topic": "Apple 2026 ən çox yüklənən iPhone tətbiqləri (ABŞ): 1 ChatGPT (2 il ardıcıl), 2 Gemini (2025-də 10-cu), 3 TikTok, 4 WhatsApp; iPad: YouTube, ChatGPT, Netflix; oyunlar: Block Blast, pullu Minecraft (MacRumors, Cult of Mac 9 dekabr)",
@@ -177,19 +165,19 @@
    }
   },
   {
-   "file": "v/20261210-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-10",
    "slot": "ep",
    "topic": "EventPulse evening: Həftəsonu nə var? — 12 dekabr – 13 dekabr · 83 tədbir"
   },
   {
-   "file": "v/20261210-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-10",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 10 dekabr · 42 tədbir"
   },
   {
-   "file": "v/20261210-tip-stolen-device-protection.mp4",
+   "file": null,
    "date": "2026-12-10",
    "slot": "tip",
    "topic": "Bilirdinmi: oğurlanmış cihaz qoruması — Settings → Face ID & Passcode → Stolen Device Protection → On / Always (Apple Support)",
@@ -199,7 +187,7 @@
    }
   },
   {
-   "file": "v/20261210-pm-robot-homeview-2027.mp4",
+   "file": null,
    "date": "2026-12-10",
    "slot": "pm",
    "topic": "Şayiə: robot qollu HomeView 2027-nin sonunadək — ~9 düym ekran (indi 7), qol yuxarı-aşağı/sağa-sola, 360° altlıq, səssiz, Aİ yoldaş, FaceTime; WWDC-də göstərilə bilər; qiymət bir neçə yüz – $1000 (indiki $299) (Bloomberg/Gurman, 9to5Mac, MacRumors 8 dekabr)",
@@ -491,6 +479,18 @@
     "variant": 1,
     "palette": 0
    }
+  },
+  {
+   "file": "v/20261218-ep-evening.mp4",
+   "date": "2026-12-18",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 19 dekabr – 20 dekabr · ailə tədbirləri"
+  },
+  {
+   "file": "v/20261218-ep-morning.mp4",
+   "date": "2026-12-18",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 18 dekabr · 100 tədbir"
   }
  ]
 }

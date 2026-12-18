@@ -1,0 +1,114 @@
+{
+ "file": "v/20261218-pm-discontinued-2026.mp4",
+ "date": "2026-12-18",
+ "slot": "pm",
+ "topic": "Apple 2026-da dayandırdığı 6 məhsul: Mac Pro (mart, 20 il), Pro Display XDR ($4999) + Pro Stand ($999), iPhone 16 Plus (sentyabr, yerinə iPhone Air), AirPods 4 ANC-siz (AirPods 5), silmə parçası $19 → $9 (Mənbə: MacRumors 17 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "18 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Mac Pro",
+   "iPhone 16 Plus",
+   "AirPods 4",
+   "Pro Display XDR",
+   "Air"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "6 MƏHSUL",
+    "title2": "YOX OLDU!",
+    "device": "phone",
+    "color": "red",
+    "big": "6",
+    "screen": {
+     "kind": "big",
+     "top": "2026",
+     "big": "6",
+     "sub": "məhsul getdi"
+    },
+    "say": "Apple bu il altı məhsulunu birdəfəlik dayandırdı. Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "MAC PRO",
+    "points": [
+     {
+      "label": "2006",
+      "sub": "İlk Mac Pro"
+     },
+     {
+      "label": "Mart 26",
+      "sub": "Satışdan çıxdı"
+     }
+    ],
+    "say": "İyirmi illik Mac Pro martda satışdan çıxdı."
+   },
+   {
+    "type": "bignum",
+    "value": "$4999",
+    "label": "PRO DISPLAY XDR",
+    "sub": "+ $999 stend də getdi",
+    "blocks": 5,
+    "say": "Dörd min doqquz yüz doxsan doqquz dollarlıq Pro Display XDR də getdi."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "pink",
+    "title": "iPHONE 16 PLUS",
+    "title2": "Yerinə: iPhone Air",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone",
+     "big": "16 Plus",
+     "sub": "Sentyabr 2026"
+    },
+    "say": "iPhone 16 Plus sentyabrda yığışdırıldı, yerini iPhone Air tutdu."
+   },
+   {
+    "type": "checks",
+    "title": "AIRPODS",
+    "items": [
+     {
+      "t": "AirPods 4 ANC-siz",
+      "ok": false
+     },
+     {
+      "t": "AirPods 5",
+      "ok": true
+     },
+     {
+      "t": "Səs-küy ləğvi",
+      "ok": true
+     }
+    ],
+    "say": "Səs-küy ləğvi olmayan AirPods 4 də tarixə qovuşdu."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "$19 → $9",
+    "sub": "Silmə parçası ucuzlaşdı",
+    "say": "Ən maraqlısı isə: on doqquz dollarlıq silmə parçası getdi, yenisi doqquz dollardır!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "Mac Pro",
+    "b": "16 Plus",
+    "say": "Sən hansına daha çox heyifsilənirsən: Mac Pro, yoxsa iPhone Plus?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

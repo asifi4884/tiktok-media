@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-07",
-   "slot": "sample",
-   "topic": "Nümunə (Remotion formatı): iOS 27.3 dekabrda — Siri AI, Safari şaquli tablar, adaptiv qaranlıq rejim, yeni Sağlamlıq, Çində Apple Intelligence (MacRumors)",
-   "cover": {
-    "variant": 1,
-    "palette": 4
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-07",
    "slot": "ep",
    "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir"
   },
@@ -498,6 +488,16 @@
    "cover": {
     "variant": 4,
     "palette": 1
+   }
+  },
+  {
+   "file": "v/20261218-pm-discontinued-2026.mp4",
+   "date": "2026-12-18",
+   "slot": "pm",
+   "topic": "Apple 2026-da dayandırdığı 6 məhsul: Mac Pro (mart, 20 il), Pro Display XDR ($4999) + Pro Stand ($999), iPhone 16 Plus (sentyabr, yerinə iPhone Air), AirPods 4 ANC-siz (AirPods 5), silmə parçası $19 → $9 (Mənbə: MacRumors 17 dek)",
+   "cover": {
+    "variant": 2,
+    "palette": 2
    }
   }
  ]

@@ -4,12 +4,6 @@
    "file": null,
    "date": "2026-12-07",
    "slot": "ep",
-   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-07",
-   "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 7 dekabr – 13 dekabr · 95 tədbir"
   },
   {
@@ -495,6 +489,16 @@
    "date": "2026-12-19",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 19 dekabr · 137 tədbir"
+  },
+  {
+   "file": "v/20261219-am-iphone-18-dummies.mp4",
+   "date": "2026-12-19",
+   "slot": "am",
+   "topic": "Şayiə: iPhone 18, 18e, Air 2 maketləri sızdı (2027 əvvəli) — iPhone 18 iki ayrı lens, 18e 6.3\" + Dynamic Island + Camera Control, Air 2 iki kamera amma bir az qalın (Vadim Yuryev; 9to5Mac 18 dek, MacTrast, iClarified)",
+   "cover": {
+    "variant": 0,
+    "palette": 5
+   }
   }
  ]
 }

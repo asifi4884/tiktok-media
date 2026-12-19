@@ -9,22 +9,6 @@
   {
    "file": null,
    "date": "2026-12-07",
-   "slot": "am",
-   "topic": "iOS 27.3: iPhone Duo qatlanmış halda xarici kamera ilə üzlə açılır (Apple Pay/parollar üçün Touch ID, 45 dəq), Close to Lock, bir əl rejimi; Face ID-yə yer yoxdur (MacRumors 16 noy, ghacks, iClarified, 9to5Mac 2-4 dek)",
-   "cover": {
-    "variant": 0,
-    "palette": 1
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-07",
-   "slot": "ep",
-   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 9 şəhər və rayonda 12 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-07",
    "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 7 dekabr – 13 dekabr · 95 tədbir"
   },
@@ -175,7 +159,7 @@
    }
   },
   {
-   "file": "v/20261211-am-curved-flat-iphone-pro-2027.mp4",
+   "file": null,
    "date": "2026-12-11",
    "slot": "am",
    "topic": "Şayiə: 2027-nin 2-ci yarısında 4 Pro iPhone — 2 dörd tərəfdən əyri OLED (Samsung/LG, 20 illik yubiley), 2 düz; Pro 6.27, Pro Max 6.86 düym; səbəb yaddaş bahalığı; adi iPhone 19 2028-də (ETNews, MacRumors 10 dek, 9to5Mac 18 noy)",
@@ -185,19 +169,19 @@
    }
   },
   {
-   "file": "v/20261211-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-11",
    "slot": "ep",
    "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 12 dekabr – 13 dekabr · ailə tədbirləri"
   },
   {
-   "file": "v/20261211-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-11",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 11 dekabr · 52 tədbir"
   },
   {
-   "file": "v/20261211-tip-sound-recognition.mp4",
+   "file": null,
    "date": "2026-12-11",
    "slot": "tip",
    "topic": "Bilirdinmi: qapı zəngi və körpə ağlamasını tanıyan iPhone — Settings → Accessibility → Sound Recognition → Sounds (Apple Support)",
@@ -207,7 +191,7 @@
    }
   },
   {
-   "file": "v/20261211-pm-apple-eu-spotify-fine.mp4",
+   "file": null,
    "date": "2026-12-11",
    "slot": "pm",
    "topic": "Apple Aİ-nin €1.84 mlrd (~$2 mlrd) Spotify cəriməsinə qarşı Lüksemburqda Ümumi Məhkəmədə (9 dek): əsas €40 mln + €1.8 mlrd əlavə, 2019 şikayət, 2024 cərimə; Apple: Spotify 2025-də 'bir avro belə' ödəməyib (Reuters, 9to5Mac 9 dekabr)",
@@ -499,6 +483,18 @@
     "variant": 2,
     "palette": 2
    }
+  },
+  {
+   "file": "v/20261219-ep-evening.mp4",
+   "date": "2026-12-19",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Bazar, 20 dekabr · 130 tədbir"
+  },
+  {
+   "file": "v/20261219-ep-morning.mp4",
+   "date": "2026-12-19",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 19 dekabr · 137 tədbir"
   }
  ]
 }

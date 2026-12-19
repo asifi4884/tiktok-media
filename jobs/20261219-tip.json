@@ -1,0 +1,115 @@
+{
+ "file": "v/20261219-tip-keyboard-haptic.mp4",
+ "date": "2026-12-19",
+ "slot": "tip",
+ "topic": "Bilirdinmi: klaviatura hər hərfdə titrəsin — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)",
+ "spec": {
+  "engine": "remotion",
+  "date": "19 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Settings",
+   "Sounds & Haptics",
+   "Keyboard Feedback",
+   "Haptic",
+   "Vibration",
+   "titrəyir"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "KLAVİATURA",
+    "title2": "TİTRƏSİN!",
+    "device": "phone",
+    "color": "blue",
+    "screen": {
+     "kind": "big",
+     "top": "Keyboard",
+     "big": "Haptic",
+     "sub": "Hər hərfdə titrəmə"
+    },
+    "say": "Bilirdinmi, iPhone klaviaturası hər hərfdə yüngülcə titrəyə bilər? İndi necə açmağı göstərirəm."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "Notifications",
+      "Sounds & Haptics",
+      "Focus",
+      "Screen Time"
+     ],
+     "hi": 1
+    },
+    "say": "Əvvəlcə Settings tətbiqini aç və Sounds & Haptics bölməsinə toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Sounds & Haptics",
+     "rows": [
+      "Ringtone",
+      "Text Tone",
+      "Keyboard Feedback",
+      "Lock Sound",
+      "System Haptics"
+     ],
+     "hi": 2
+    },
+    "say": "Aşağı sürüşdür və Keyboard Feedback sətrini seç."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "Hazırdır!",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Sound",
+       "ok": true
+      },
+      {
+       "t": "Haptic",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Burada Haptic düyməsini yandır. Hazırdır! İndi hər toxunuşu barmağınla hiss edəcəksən."
+   },
+   {
+    "type": "surprise",
+    "kicker": "BİR QEYD",
+    "big": "TİTRƏMƏ",
+    "sub": "Touch → Vibration",
+    "say": "Bir qeyd: Apple deyir ki, bu, batareyaya bir az təsir edə bilər. Titrəmə hiss etmirsənsə, Accessibility, Touch bölməsində Vibration-ı aç."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Bəs sən bunu bilirdin? Şərhlərdə yaz: bilirdim, yoxsa yox?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

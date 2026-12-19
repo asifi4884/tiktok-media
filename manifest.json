@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-07",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu həftə Azərbaycanda — 7 dekabr – 13 dekabr · 95 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-07",
    "slot": "tip",
    "topic": "Bilirdinmi: maşında ürəkbulanmanı azaldan nöqtələr — Settings → Accessibility → Motion → Vehicle Motion Cues → Automatic (Apple Support, MacRumors)",
    "cover": {
@@ -498,6 +492,16 @@
    "cover": {
     "variant": 0,
     "palette": 5
+   }
+  },
+  {
+   "file": "v/20261219-tip-keyboard-haptic.mp4",
+   "date": "2026-12-19",
+   "slot": "tip",
+   "topic": "Bilirdinmi: klaviatura hər hərfdə titrəsin — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 4
    }
   }
  ]

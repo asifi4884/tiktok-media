@@ -1,0 +1,143 @@
+{
+ "file": "v/20261219-am-iphone-18-dummies.mp4",
+ "date": "2026-12-19",
+ "slot": "am",
+ "topic": "Şayiə: iPhone 18, 18e, Air 2 maketləri sızdı (2027 əvvəli) — iPhone 18 iki ayrı lens, 18e 6.3\" + Dynamic Island + Camera Control, Air 2 iki kamera amma bir az qalın (Vadim Yuryev; 9to5Mac 18 dek, MacTrast, iClarified)",
+ "spec": {
+  "engine": "remotion",
+  "date": "19 dekabr 2026",
+  "kicker": "iPHONE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "şayiə",
+   "Dynamic Island",
+   "Air 2",
+   "18e",
+   "2027"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "3 yeni iPhone",
+    "title2": "sızdı!",
+    "device": "phone",
+    "color": "blue",
+    "big": "3",
+    "screen": {
+     "kind": "big",
+     "top": "ŞAYİƏ",
+     "big": "18e",
+     "sub": "2027"
+    },
+    "say": "Gələn ilin üç yeni iPhone-u maketlərdə göründü! Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "2027 ƏVVƏLİ",
+    "points": [
+     {
+      "label": "18",
+      "sub": "iPhone 18"
+     },
+     {
+      "label": "18e",
+      "sub": "iPhone 18e"
+     },
+     {
+      "label": "Air 2",
+      "sub": "iPhone Air 2"
+     }
+    ],
+    "say": "Şayiəyə görə, iki min iyirmi yeddinin əvvəlində üç iPhone gəlir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "iPhone 18",
+    "title2": "şayiə",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "İki ayrı lens",
+       "ok": true
+      },
+      {
+       "t": "Nazik kamera",
+       "ok": true
+      },
+      {
+       "t": "Həb blok",
+       "ok": false
+      }
+     ]
+    },
+    "say": "iPhone on səkkizdə kameralar həb formalı blokdan çıxıb, iki ayrı lens olur."
+   },
+   {
+    "type": "bignum",
+    "value": "6.3",
+    "label": "DÜYM · iPHONE 18e",
+    "sub": "17e: 6.1 düym",
+    "blocks": 5,
+    "say": "On səkkiz e-nin ekranı altı tam onda üç düymə böyüyür."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "white",
+    "title": "iPhone 18e",
+    "title2": "çentik yox",
+    "screen": {
+     "kind": "big",
+     "top": "YENİ",
+     "big": "Dynamic Island",
+     "sub": "+ Camera Control"
+    },
+    "say": "Çentik gedir, yerinə Dynamic Island və Camera Control gəlir."
+   },
+   {
+    "type": "checks",
+    "title": "iPhone Air 2",
+    "items": [
+     {
+      "t": "2 kamera",
+      "ok": true
+     },
+     {
+      "t": "Yeni mikrofon",
+      "ok": true
+     },
+     {
+      "t": "Kiçik Island",
+      "ok": false
+     }
+    ],
+    "say": "Air iki-də iki kamera olacaq, amma kiçik Dynamic Island yoxdur."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ŞAYİƏ",
+    "big": "QALIN!",
+    "sub": "Air 2 incə yox, bir az qalın",
+    "say": "Ən maraqlısı isə: Air iki daha incə yox, bir az qalın olacaq!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "18e",
+    "b": "AIR 2",
+    "say": "Sən hansını alardın: on səkkiz e, yoxsa Air iki?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

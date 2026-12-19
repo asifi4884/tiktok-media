@@ -1,0 +1,120 @@
+{
+ "file": "v/20261219-pm-xs-max-obsolete.mp4",
+ "date": "2026-12-19",
+ "slot": "pm",
+ "topic": "Apple iPhone XS Max və iPhone 6s Plus-ı köhnəlmiş (obsolete) siyahısına saldı (17 dek): rəsmi təmir, batareya, ekran, hissə yoxdur; 7+ il qaydası; adi XS və bəzi 6s hələ vintage (Mənbə: 9to5Mac, The Mac Observer, MacRumors)",
+ "spec": {
+  "engine": "remotion",
+  "date": "19 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "XS Max",
+   "6s Plus",
+   "köhnəlmiş",
+   "təmir",
+   "vintage"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "XS Max-ın",
+    "title2": "sonu gəldi!",
+    "device": "phone",
+    "color": "gold",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone",
+     "big": "XS Max",
+     "sub": "Obsolete"
+    },
+    "big": "7+",
+    "say": "Apple iki köhnə iPhone-a son qoydu. Ən maraqlısı sonda."
+   },
+   {
+    "type": "checks",
+    "title": "KÖHNƏLMİŞ",
+    "items": [
+     {
+      "t": "iPhone XS Max",
+      "ok": false
+     },
+     {
+      "t": "iPhone 6s Plus",
+      "ok": false
+     }
+    ],
+    "say": "On yeddi dekabrda iPhone XS Max və iPhone 6s Plus köhnəlmiş siyahısına düşdü."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "2018",
+      "sub": "XS Max çıxdı"
+     },
+     {
+      "label": "17 dek",
+      "sub": "Köhnəlmiş"
+     }
+    ],
+    "say": "XS Max iki min on səkkizin sentyabrında çıxmışdı."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "TƏMİR YOX",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Batareya",
+       "ok": false
+      },
+      {
+       "t": "Ekran təmiri",
+       "ok": false
+      },
+      {
+       "t": "Ehtiyat hissə",
+       "ok": false
+      }
+     ]
+    },
+    "say": "Artıq rəsmi servislər batareya da, ekran da dəyişməyəcək."
+   },
+   {
+    "type": "bignum",
+    "value": "7+",
+    "label": "İL",
+    "sub": "satışdan sonra = köhnəlmiş",
+    "blocks": 6,
+    "say": "Qayda sadədir: satışdan yeddi ildən çox keçibsə, cihaz köhnəlmiş sayılır."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "XS QALIR",
+    "sub": "Adi XS hələ vintage",
+    "say": "Ən maraqlısı isə: adi iPhone XS və bəzi 6s modelləri hələ təmir oluna bilər."
+   },
+   {
+    "type": "versus",
+    "title": "SƏN NƏ EDƏRDİN?",
+    "a": "TƏMİR",
+    "b": "YENİSİ",
+    "say": "Köhnə iPhone-u təmir etdirərdin, yoxsa yenisini alardın?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

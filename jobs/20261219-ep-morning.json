@@ -1,0 +1,128 @@
+{
+ "file": "v/20261219-ep-morning.mp4",
+ "date": "2026-12-19",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 19 dekabr · 137 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Şənbə, 19 dekabr · 137 tədbir",
+    "count": 137,
+    "icons": [
+     "🎉",
+     "⚽",
+     "🧸",
+     "🎭"
+    ],
+    "say": "Bu gün Azərbaycanda yüz otuz yeddi tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "İçərişəhərin \"Qış Nağılı\" festivalı",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "19",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "12:00",
+     "venue": "İçərişəhər – Qoşa Qala və Qız Qalası meydanları",
+     "city": "Bakı",
+     "big": true,
+     "range": "19 dekabr – 3 yanvar"
+    },
+    "say": "Saat on ikidə Bakıda: İçərişəhərin Qış Nağılı festivalı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Araz-Naxçıvan – Şamaxı, Azərbaycan Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "19",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "14:00",
+     "venue": "Şamaxı şəhər stadionu",
+     "city": "Şamaxı",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin saat on dörddə Şamaxı şəhər stadionunda Araz-Naxçıvan ilə Şamaxı qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Beynəlxalq Yeni il Alqış Sirk Festivalı",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "19",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "14:00",
+     "venue": "Circus Sea Breeze",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Ardınca saat on dörddə Circus Sea Breezedə: Beynəlxalq Yeni il Alqış Sirk Festivalı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Məhşər divanı",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "19",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "19:00",
+     "venue": "Bakı Konqres Mərkəzi",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də saat on doqquzda Bakı Konqres Mərkəzində: Məhşər divanı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "JONY — konsert",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "19",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "20:00",
+     "venue": "Baku Crystal Hall",
+     "city": "Bakı",
+     "big": true,
+     "range": null
+    },
+    "say": "Sonra saat iyirmidə Baku Crystal Hallda: JONY, konsert."
+   },
+   {
+    "type": "cta",
+    "line": "Bütün tədbirlər bir yerdə",
+    "say": "Daha çox tədbir üçün Event Pulse nöqtə a zet saytına keçin. Hər gün yenilənir, izləməyi unutmayın!"
+   }
+  ]
+ }
+}

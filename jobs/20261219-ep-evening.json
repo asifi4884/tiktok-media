@@ -1,0 +1,117 @@
+{
+ "file": "v/20261219-ep-evening.mp4",
+ "date": "2026-12-19",
+ "slot": "ep",
+ "topic": "EventPulse evening: Sabah nə var? — Bazar, 20 dekabr · 130 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "SABAH",
+    "title": "Sabah nə var?",
+    "sub": "Bazar, 20 dekabr · 130 tədbir",
+    "count": 130,
+    "icons": [
+     "🧸",
+     "🎉",
+     "⚽",
+     "🎵"
+    ],
+    "say": "Sabah yüz otuz tədbir var. Planınızı indidən qurun!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Maşa və Ayı \"Yeni İl Tamaşası\" - Bakı",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "20",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "12:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bazar, iyirmi dekabr saat on ikidə Heydər Əliyev Sarayında: Maşa və Ayı Yeni İl Tamaşası - Bakı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"BAKU TALKS\" Festivalı – 90-ların Bakısı",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "20",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "12:00",
+     "venue": "Chevre Community",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin bazar, iyirmi dekabr saat on ikidə Chevre Communitydə: BAKU TALKS Festivalı, doxsanların Bakısı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Neftçi – Qəbələ, Misli Premyer Liqası",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "20",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "17:15",
+     "venue": "Palms Sports Arena",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Ardınca bazar, iyirmi dekabr saat on yeddi on beşdə Palms Sports Arenada Neftçi ilə Qəbələ qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "DJ Berat Mert Demir",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "20",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": "20:00",
+     "venue": "Baku Events Hall, Bülbül pr. 20",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də bazar, iyirmi dekabr saat iyirmidə Baku Events Hallda: DJ Berat Mert Demir."
+   },
+   {
+    "type": "feature",
+    "icon": "🗓️",
+    "title": "Bir kliklə təqvimə əlavə edin",
+    "text": "Bəyəndiyiniz tədbiri telefonunuzun təqviminə saat və məkanla birlikdə əlavə edin — unutmayacaqsınız.",
+    "say": "Bilirdinizmi? Bir kliklə təqvimə əlavə edin. Bəyəndiyiniz tədbiri telefonunuzun təqviminə saat və məkanla birlikdə əlavə edin, unutmayacaqsınız."
+   },
+   {
+    "type": "cta",
+    "line": "Həftənizi indidən planlayın",
+    "say": "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"
+   }
+  ]
+ }
+}

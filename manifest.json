@@ -2,26 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-07",
-   "slot": "pm",
-   "topic": "Şayiə: Apple 2027-nin ilk yarısında 8 yeni məhsul — MacBook Neo (12 GB), iPad (A19), MacBook Air M6, iPhone 18/18e, iPhone Air 2, iPad Air OLED, iPad Pro; iki dalğa (Gurman/Bloomberg, MacRumors, 9to5Mac 7 dekabr)",
-   "cover": {
-    "variant": 3,
-    "palette": 4
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-08",
-   "slot": "am",
-   "topic": "Apple Managed Financing: kredit ödənişi gecikəndə iPhone məhdud rejimə keçə bilər, 11 tətbiq açıq qalır, iPhone 15+ / iOS 27.2+, hələlik Cənubi Afrika (Techaeris, iThinkDifferent 7 dekabr)",
-   "cover": {
-    "variant": 1,
-    "palette": 2
-   }
-  },
-  {
-   "file": null,
    "date": "2026-12-08",
    "slot": "ep",
    "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 8 dekabr – 7 yanvar"
@@ -179,19 +159,19 @@
    }
   },
   {
-   "file": "v/20261212-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-12",
    "slot": "ep",
    "topic": "EventPulse evening: Sabah nə var? — Bazar, 13 dekabr · 104 tədbir"
   },
   {
-   "file": "v/20261212-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-12",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 12 dekabr · 71 tədbir"
   },
   {
-   "file": "v/20261212-am-ios-27-3-rc.mp4",
+   "file": null,
    "date": "2026-12-12",
    "slot": "am",
    "topic": "iOS 27.3 RC çıxdı (7 dek, build 24C65), hamı üçün gələn həftə gözlənilir: yeni Sağlamlıq (Health Age, iPhone 15 Pro+), Safari qaranlıq rejim + şaquli tablar, StandBy, 10 hava simvolu, Aİ limiti 12 TB iCloud+ ilə 20x-ə qədər; iPhone 11-dən Duo-ya (9to5Mac 7 dek, iThinkDifferent, Beebom 11 dek)",
@@ -201,7 +181,7 @@
    }
   },
   {
-   "file": "v/20261212-pm-apple-grenoble-lab.mp4",
+   "file": null,
    "date": "2026-12-12",
    "slot": "pm",
    "topic": "Apple Fransadakı Qrenobl Texnologiya Mərkəzini göstərdi: iPhone kamera sensorları, linzalar, lazerlər; iPhone 18 Pro ekran altı Face ID (kiçik Dynamic Island), iPhone Duo ekran altı yaxınlıq sensoru, LiDAR; 300 mm prototip lövhələr, piksellər tükdən ~40 dəfə incə (Apple Newsroom, MacRumors 9 dek, The Apple Post 10 dek)",
@@ -503,6 +483,18 @@
     "variant": 1,
     "palette": 2
    }
+  },
+  {
+   "file": "v/20261220-ep-evening.mp4",
+   "date": "2026-12-20",
+   "slot": "ep",
+   "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 21 dekabr – 27 dekabr"
+  },
+  {
+   "file": "v/20261220-ep-morning.mp4",
+   "date": "2026-12-20",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 20 dekabr · 127 tədbir"
   }
  ]
 }

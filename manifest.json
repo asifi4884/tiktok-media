@@ -4,12 +4,6 @@
    "file": null,
    "date": "2026-12-08",
    "slot": "ep",
-   "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 8 dekabr – 7 yanvar"
-  },
-  {
-   "file": null,
-   "date": "2026-12-08",
-   "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 8 dekabr · 28 tədbir"
   },
   {
@@ -495,6 +489,16 @@
    "date": "2026-12-20",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 20 dekabr · 127 tədbir"
+  },
+  {
+   "file": "v/20261220-am-iphone-duo-phone-of-year.mp4",
+   "date": "2026-12-20",
+   "slot": "am",
+   "topic": "iPhone Duo Marques Brownlee-nin 2026 'İlin telefonu' mükafatını qazandı (Apple ardıcıl 2-ci il, 2025: iPhone 17); 500K+ tətbiq Duo üçün; kompromislər: Touch ID, telefoto yoxdur; Brownlee: ən yaxşı telefon deyil, ən yaxşı qatlanan Galaxy Z Fold 8 — Mənbə: Cult of Mac, Appleosophy",
+   "cover": {
+    "variant": 4,
+    "palette": 3
+   }
   }
  ]
 }

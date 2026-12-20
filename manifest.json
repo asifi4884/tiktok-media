@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-08",
-   "slot": "tip",
-   "topic": "Bilirdinmi: tətbiqsiz yağış səsi — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain, taymer iOS 26+ (Apple Support, MacRumors)",
-   "cover": {
-    "variant": 4,
-    "palette": 5
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-08",
    "slot": "pm",
    "topic": "Apple Watch Live Rewind (son 15 saniyə mətnə) və Siri Recap: Nyu-Hempşir ştatı məxfiliyi araşdırır, Series 12/Ultra 4, beta, yalnız ingiliscə (iClarified/404 Media 7 dekabr, MacRumors 3 noyabr)",
    "cover": {
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 0,
     "palette": 0
+   }
+  },
+  {
+   "file": "v/20261220-pm-watch-siri-recap-delay.mp4",
+   "date": "2026-12-20",
+   "slot": "pm",
+   "topic": "Apple Watch: Siri Recap (gündəlik söhbətlərin AI xülasəsi) və Live Rewind (son 15 saniyəlik səs) watchOS 27.3-də çıxmadı — məxfilik tənqidi, səs yazma razılığı qanunları yoxlanılır, Apple təxirə saldı (Mənbə: MacRumors 19 dek)",
+   "cover": {
+    "variant": 3,
+    "palette": 2
    }
   }
  ]

@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-08",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 8 dekabr · 28 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-08",
    "slot": "tip",
    "topic": "Bilirdinmi: tətbiqsiz yağış səsi — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain, taymer iOS 26+ (Apple Support, MacRumors)",
    "cover": {
@@ -498,6 +492,16 @@
    "cover": {
     "variant": 4,
     "palette": 3
+   }
+  },
+  {
+   "file": "v/20261220-tip-vehicle-motion-cues.mp4",
+   "date": "2026-12-20",
+   "slot": "tip",
+   "topic": "Bilirdinmi: maşında ürəkbulanmanı azaldan ekran nöqtələri — Settings → Accessibility → Motion → Vehicle Motion Cues → Automatic (Apple Support, MacRumors)",
+   "cover": {
+    "variant": 0,
+    "palette": 0
    }
   }
  ]

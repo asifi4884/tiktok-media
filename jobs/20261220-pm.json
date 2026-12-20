@@ -1,0 +1,118 @@
+{
+ "file": "v/20261220-pm-watch-siri-recap-delay.mp4",
+ "date": "2026-12-20",
+ "slot": "pm",
+ "topic": "Apple Watch: Siri Recap (gündəlik söhbətlərin AI xülasəsi) və Live Rewind (son 15 saniyəlik səs) watchOS 27.3-də çıxmadı — məxfilik tənqidi, səs yazma razılığı qanunları yoxlanılır, Apple təxirə saldı (Mənbə: MacRumors 19 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "20 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Apple Watch",
+   "Siri Recap",
+   "Live Rewind",
+   "watchOS",
+   "qanun"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Saatın səni",
+    "title2": "dinləyəcəkdi?",
+    "device": "watch",
+    "color": "black",
+    "screen": {
+     "kind": "big",
+     "top": "watchOS",
+     "big": "27.3",
+     "sub": "Siri Recap"
+    },
+    "say": "Apple Watch söhbətlərini yadda saxlayacaqdı, amma Apple bunu dayandırdı. Ən maraqlısı sonda."
+   },
+   {
+    "type": "device",
+    "device": "watch",
+    "color": "blue",
+    "title": "SIRI RECAP",
+    "title2": "AI xülasə",
+    "screen": {
+     "kind": "chat",
+     "msgs": [
+      {
+       "t": "Günümü xülasə et",
+       "me": true
+      },
+      {
+       "t": "3 söhbətin xülasəsi"
+      }
+     ]
+    },
+    "say": "Siri Recap gün ərzindəki söhbətlərinin süni intellekt xülasəsini çıxarırdı."
+   },
+   {
+    "type": "bignum",
+    "value": "15 san",
+    "label": "LIVE REWIND",
+    "sub": "Son səsi geri qaytarır",
+    "blocks": 3,
+    "say": "Live Rewind isə son on beş saniyəlik səsi yaddaşda saxlayırdı."
+   },
+   {
+    "type": "checks",
+    "title": "watchOS 27.3",
+    "items": [
+     {
+      "t": "Yeniləmə çıxdı",
+      "ok": true
+     },
+     {
+      "t": "Siri Recap",
+      "ok": false
+     },
+     {
+      "t": "Live Rewind",
+      "ok": false
+     }
+    ],
+    "say": "Amma watchOS iyirmi yeddi nöqtə üç bu iki funksiya olmadan çıxdı."
+   },
+   {
+    "type": "device",
+    "device": "watch",
+    "color": "red",
+    "title": "MƏXFİLİK",
+    "title2": "Tənqid yağdı",
+    "screen": {
+     "kind": "big",
+     "top": "Mikrofon",
+     "big": "?",
+     "sub": "Kim eşidir?"
+    },
+    "say": "Beta testində bu funksiyalar məxfilik tənqidinə səbəb oldu."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ƏN MARAQLISI",
+    "big": "QANUN?",
+    "sub": "Səs yazma razılığı yoxlanılır",
+    "say": "Ən maraqlısı isə: bəzi rəsmilər səs yazmaya razılıq qanunlarını yoxlayır. Apple funksiyaları təkmilləşdirmək üçün təxirə saldı."
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "BƏLİ",
+    "b": "YOX",
+    "say": "Sən bu funksiyanı istəyirsən? Bəli, yoxsa yox?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

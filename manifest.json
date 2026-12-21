@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-09",
-   "slot": "tip",
-   "topic": "Bilirdinmi: şarjı 80%-də dayandırmaq — Settings → Battery → Charging → 80% (Apple Support)",
-   "cover": {
-    "variant": 2,
-    "palette": 5
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-09",
    "slot": "pm",
    "topic": "CNET iPhone Duo qatlama testi 1 milyona yaxın: 8 dekabrda 961 377, 23 oktyabrdan bəri, ~4 saniyədə bir; şarnir 390 mindən boşalıb, ekran işləyir, çat yoxdur; Apple rəqəm deməyib, Galaxy Z Fold7 500 min (iPhoneInCanada 8 dek, iThinkDiff, MacRumors 13 noy)",
    "cover": {
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 2,
     "palette": 5
+   }
+  },
+  {
+   "file": "v/20261221-sample-xs-max-v2.mp4",
+   "date": "2026-12-21",
+   "slot": "sample",
+   "topic": "NÜMUNƏ v2 (paylaşılmır): 3D giriş, 4 növ keçid, dəqiq altyazı — iPhone XS Max köhnəlmiş (Mənbə: 9to5Mac, MacRumors)",
+   "cover": {
+    "variant": 0,
+    "palette": 3
    }
   }
  ]

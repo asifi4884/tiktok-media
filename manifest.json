@@ -2,16 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-08",
-   "slot": "pm",
-   "topic": "Apple Watch Live Rewind (son 15 saniyə mətnə) və Siri Recap: Nyu-Hempşir ştatı məxfiliyi araşdırır, Series 12/Ultra 4, beta, yalnız ingiliscə (iClarified/404 Media 7 dekabr, MacRumors 3 noyabr)",
-   "cover": {
-    "variant": 0,
-    "palette": 0
-   }
-  },
-  {
-   "file": null,
    "date": "2026-12-09",
    "slot": "am",
    "topic": "Firefox iPhone tətbiqinə pulsuz daxili VPN: ayda 5 GB, hesabsız, yalnız Firefox-da, iPad-də də, 8 dekabrdan tədricən dəstəklənən ölkələrə (MacRumors, 9to5Mac 8 dekabr)",
@@ -169,19 +159,19 @@
    }
   },
   {
-   "file": "v/20261213-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-13",
    "slot": "ep",
    "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 14 dekabr – 20 dekabr"
   },
   {
-   "file": "v/20261213-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-13",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 13 dekabr · 113 tədbir"
   },
   {
-   "file": "v/20261213-am-iphone21-privacy-island.mp4",
+   "file": null,
    "date": "2026-12-13",
    "slot": "am",
    "topic": "Şayiə: iPhone 21 'Privacy Island' — Dynamic Island-dakı Live Activities (bəlkə bildirişlər) yandan baxanda qara qutu kimi görünür; Ice Universe/Weibo 11 dek, Apple təsdiqləməyib; Samsung Galaxy S26 Ultra Privacy Display-də var (AppleInsider, iDrop News 11 dekabr)",
@@ -191,7 +181,7 @@
    }
   },
   {
-   "file": "v/20261213-tip-flash-for-alerts.mp4",
+   "file": null,
    "date": "2026-12-13",
    "slot": "tip",
    "topic": "Bilirdinmi: zəng və bildirişdə işıq yanır — Settings → Accessibility → Audio & Visual → Flash for Alerts (Apple Support)",
@@ -201,7 +191,7 @@
    }
   },
   {
-   "file": "v/20261213-pm-iphone-restricted-mode.mp4",
+   "file": null,
    "date": "2026-12-13",
    "slot": "pm",
    "topic": "Apple Managed Financing: kreditlə alınan iPhone ödəniş gecikəndə Məhdud Rejimə düşə bilər — cəmi 11 tətbiq (Phone, Messages, Wallet, Health…) işləyir; iPhone 15+, iOS 27.2+, ilk Cənubi Afrika; zavod sıfırlaması silmir (Apple Support, MacRumors, Engadget 10 dek, Cult of Mac 7 dek)",
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 3,
     "palette": 2
+   }
+  },
+  {
+   "file": "v/20261221-am-siri-settlement.mp4",
+   "date": "2026-12-21",
+   "slot": "am",
+   "topic": "Apple Siri AI vədinə görə $250 mln ödəyir: iPhone 15 Pro/Pro Max və bütün iPhone 16 (ABŞ-da 10.06.2024–29.03.2025 alınmış), cihaz başına $25–95, son müraciət 21 dekabr, məhkəmə 24 fevral 2027 (Mənbə: PhoneArena, Tom's Guide, Rolling Out 20 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 4
    }
   }
  ]

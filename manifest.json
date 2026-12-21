@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-09",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 9 dekabr · 32 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-09",
    "slot": "tip",
    "topic": "Bilirdinmi: şarjı 80%-də dayandırmaq — Settings → Battery → Charging → 80% (Apple Support)",
    "cover": {
@@ -499,6 +493,16 @@
    "date": "2026-12-21",
    "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 21 dekabr – 27 dekabr · 279 tədbir"
+  },
+  {
+   "file": "v/20261221-sample-xs-max-new-format.mp4",
+   "date": "2026-12-21",
+   "slot": "sample",
+   "topic": "NÜMUNƏ (yeni format, paylaşılmır): iPhone XS Max və 6s Plus köhnəlmiş siyahısında (Mənbə: 9to5Mac, MacRumors)",
+   "cover": {
+    "variant": 2,
+    "palette": 5
+   }
   }
  ]
 }

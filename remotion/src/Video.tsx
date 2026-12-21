@@ -5,7 +5,7 @@ import { Body, Hook, hookIsLight, SceneSpec } from "./scenes";
 
 export type Timing = { frames: number; lead: number; ad: number };
 export type Props = {
-  spec: { date?: string; kicker?: string; keywords?: string[]; cover_time?: number; scenes: SceneSpec[] };
+  spec: { header?: boolean; date?: string; kicker?: string; keywords?: string[]; cover_time?: number; scenes: SceneSpec[] };
   tim: Timing[];
   cover: { variant: number; palette: number };
 };
@@ -73,11 +73,11 @@ const Header: React.FC<{ p: Props; total: number; hookLen: number }> = ({ p, tot
   return (
     <>
       <div style={{ position: "absolute", top: 0, left: 0, height: 10, width: `${(f / total) * 100}%`, background: `linear-gradient(90deg,${PALETTES[p.cover.palette][0]},${YELLOW})` }} />
-      <div style={{ position: "absolute", top: 120, left: 80, padding: "14px 30px", borderRadius: 40, border: `2px solid ${dark ? "rgba(0,0,0,.2)" : "rgba(255,255,255,.25)"}`,
+      {p.spec.header !== false && <div style={{ position: "absolute", top: 120, left: 80, padding: "14px 30px", borderRadius: 40, border: `2px solid ${dark ? "rgba(0,0,0,.2)" : "rgba(255,255,255,.25)"}`,
         background: dark ? "rgba(255,255,255,.7)" : "rgba(255,255,255,.08)", fontFamily: FONT, fontWeight: 800, fontSize: 34, color: fg, letterSpacing: 1 }}>
         <span style={{ color: PALETTES[p.cover.palette][0] }}>●</span> {p.spec.kicker ?? "APPLE XƏBƏRLƏRİ"}
-      </div>
-      {p.spec.date && <div style={{ position: "absolute", top: 134, right: 80, fontFamily: FONT, fontSize: 34, color: dark ? "#334" : f < hookLen ? "white" : "#aab", fontWeight: 600, textShadow: dark ? "none" : "0 2px 10px rgba(0,0,0,.6)" }}>{p.spec.date}</div>}
+      </div>}
+      {p.spec.header !== false && p.spec.date && <div style={{ position: "absolute", top: 134, right: 80, fontFamily: FONT, fontSize: 34, color: dark ? "#334" : f < hookLen ? "white" : "#aab", fontWeight: 600, textShadow: dark ? "none" : "0 2px 10px rgba(0,0,0,.6)" }}>{p.spec.date}</div>}
     </>
   );
 };

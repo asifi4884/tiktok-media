@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-10",
-   "slot": "am",
-   "topic": "Apple 2026 ən çox yüklənən iPhone tətbiqləri (ABŞ): 1 ChatGPT (2 il ardıcıl), 2 Gemini (2025-də 10-cu), 3 TikTok, 4 WhatsApp; iPad: YouTube, ChatGPT, Netflix; oyunlar: Block Blast, pullu Minecraft (MacRumors, Cult of Mac 9 dekabr)",
-   "cover": {
-    "variant": 4,
-    "palette": 3
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-10",
    "slot": "ep",
    "topic": "EventPulse evening: Həftəsonu nə var? — 12 dekabr – 13 dekabr · 83 tədbir"
   },
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 3,
     "palette": 4
+   }
+  },
+  {
+   "file": "v/20261221-pm-next-30-years.mp4",
+   "date": "2026-12-21",
+   "slot": "pm",
+   "topic": "30 il əvvəl (20 dek 1996) Apple NeXT-i $400 mln-a aldı, Stiv Cobs geri qayıtdı: Apple iflasa yaxın idi (səhm $60→$17), NeXTSTEP Mac OS X/macOS-un təməli oldu, Cobs 9 ay sonra müvəqqəti CEO; Amelio: 'Stivi alıram' (Mənbə: MacRumors, Fortune, Cult of Mac)",
+   "cover": {
+    "variant": 1,
+    "palette": 1
    }
   }
  ]

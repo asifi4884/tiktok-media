@@ -2,16 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-09",
-   "slot": "pm",
-   "topic": "CNET iPhone Duo qatlama testi 1 milyona yaxın: 8 dekabrda 961 377, 23 oktyabrdan bəri, ~4 saniyədə bir; şarnir 390 mindən boşalıb, ekran işləyir, çat yoxdur; Apple rəqəm deməyib, Galaxy Z Fold7 500 min (iPhoneInCanada 8 dek, iThinkDiff, MacRumors 13 noy)",
-   "cover": {
-    "variant": 1,
-    "palette": 4
-   }
-  },
-  {
-   "file": null,
    "date": "2026-12-10",
    "slot": "am",
    "topic": "Apple 2026 ən çox yüklənən iPhone tətbiqləri (ABŞ): 1 ChatGPT (2 il ardıcıl), 2 Gemini (2025-də 10-cu), 3 TikTok, 4 WhatsApp; iPad: YouTube, ChatGPT, Netflix; oyunlar: Block Blast, pullu Minecraft (MacRumors, Cult of Mac 9 dekabr)",
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 0,
     "palette": 3
+   }
+  },
+  {
+   "file": "v/20261221-tip-guided-access.mp4",
+   "date": "2026-12-21",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone-u bir tətbiqə kilidləmək (uşaq üçün) — Settings → Accessibility → Guided Access → On + Passcode Settings; yan düymə 3 dəfə → Start (Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 4
    }
   }
  ]

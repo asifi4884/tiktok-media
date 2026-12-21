@@ -3,22 +3,6 @@
   {
    "file": null,
    "date": "2026-12-09",
-   "slot": "am",
-   "topic": "Firefox iPhone tətbiqinə pulsuz daxili VPN: ayda 5 GB, hesabsız, yalnız Firefox-da, iPad-də də, 8 dekabrdan tədricən dəstəklənən ölkələrə (MacRumors, 9to5Mac 8 dekabr)",
-   "cover": {
-    "variant": 3,
-    "palette": 1
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-09",
-   "slot": "ep",
-   "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 10 dekabr · 37 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-09",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 9 dekabr · 32 tədbir"
   },
@@ -503,6 +487,18 @@
     "variant": 1,
     "palette": 4
    }
+  },
+  {
+   "file": "v/20261221-ep-evening.mp4",
+   "date": "2026-12-21",
+   "slot": "ep",
+   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 15 şəhər və rayonda 36 tədbir"
+  },
+  {
+   "file": "v/20261221-ep-morning.mp4",
+   "date": "2026-12-21",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu həftə Azərbaycanda — 21 dekabr – 27 dekabr · 279 tədbir"
   }
  ]
 }

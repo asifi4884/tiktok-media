@@ -6,7 +6,7 @@ usage:
   render.py spec.json outdir --still out.png [frame]      one still (default: the cover frame), no key needed
 The cover (hook layout 0-4 + palette 0-5) is picked so it differs from the last videos in manifest.json.
 """
-import sys, os, json, math, hashlib, random, subprocess, shutil, urllib.request
+import sys, os, json, math, hashlib, random, subprocess, shutil, urllib.request, base64
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -19,6 +19,32 @@ MIN = {'hook': 3.4, 'device': 3.6, 'timeline': 4.0, 'bignum': 3.4, 'checks': 4.0
 N_VARIANTS, N_PALETTES = 5, 6
 
 
+def tts_ts(text_, path, cfg):
+    """ElevenLabs with word timing: writes path (mp3) and path + '.json' (start second of every word)."""
+    if os.path.exists(path) and os.path.exists(path + '.json'): return
+    body = json.dumps({'text': text_, 'model_id': cfg.get('model', 'eleven_v4'), 'language_code': 'az'}).encode()
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{cfg['voice_id']}/with-timestamps?output_format=mp3_44100_128",
+                                 data=body, headers={'xi-api-key': R2.voice_key(cfg), 'Content-Type': 'application/json'})
+    d = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    open(path + '.part', 'wb').write(base64.b64decode(d['audio_base64'])); os.replace(path + '.part', path)
+    al = d.get('alignment') or {}
+    chars, starts = al.get('characters') or [], al.get('character_start_times_seconds') or []
+    words, prev = [], ' '
+    for ch, st in zip(chars, starts):
+        if not ch.isspace() and prev.isspace(): words.append(round(st, 3))
+        prev = ch
+    json.dump(words, open(path + '.json', 'w'))
+
+
+def word_starts(say, ap):
+    """Word start seconds from the timing file, or None (captions then fall back to the estimate)."""
+    try:
+        w = json.load(open(ap + '.json'))
+        return w if len(w) == len(say.split()) else None
+    except Exception:
+        return None
+
+
 def plan(spec, outdir, need_audio):
     cfg = spec['voice']; tim = []
     for s in spec['scenes']:
@@ -26,12 +52,15 @@ def plan(spec, outdir, need_audio):
         s['say'] = say
         ap = os.path.join(outdir, 'tts_' + hashlib.sha1((cfg['voice_id'] + say).encode()).hexdigest()[:12] + '.mp3')
         if R2.voice_key(cfg) or os.path.exists(ap):
-            R2.tts(say, ap, cfg); ad = R2.adur(ap)
+            if R2.voice_key(cfg):
+                try: tts_ts(say, ap, cfg)
+                except Exception as e: print('timestamps failed, plain voice:', e); R2.tts(say, ap, cfg)
+            ad = R2.adur(ap)
         else:
             if need_audio: sys.exit('No ElevenLabs key (set ELEVENLABS_KEY): only stills/props work without it')
             ad = len(say) / 15.0; ap = None
         dur = max(MIN.get(s['type'], 3.8), LEAD + ad + 0.35)
-        tim.append({'frames': int(math.ceil(dur * FPS)), 'lead': LEAD, 'ad': ad, 'audio': ap, 'dur': dur})
+        tim.append({'frames': int(math.ceil(dur * FPS)), 'lead': LEAD, 'ad': ad, 'audio': ap, 'dur': dur, 'words': word_starts(say, ap) if ap else None})
     return tim
 
 
@@ -65,7 +94,7 @@ def main():
     full = not mode.startswith('--')
     manifest = sys.argv[4] if full and len(sys.argv) > 4 else os.path.join(ROOT, 'manifest.json')
     tim = plan(spec, outdir, need_audio=full)
-    T = [{k: t[k] for k in ('frames', 'lead', 'ad')} for t in tim]
+    T = [{k: t[k] for k in ('frames', 'lead', 'ad', 'words')} for t in tim]
     if spec.get('engine') == 'slides':  # EventPulse: animate ready-made 9:16 slides (see eventpulse/video_job.py)
         comp, cover = 'Slides', None
         tag = 'job-' + hashlib.sha1(outdir.encode()).hexdigest()[:8]

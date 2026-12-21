@@ -3,7 +3,7 @@ import { AbsoluteFill, Easing, Sequence, useCurrentFrame } from "remotion";
 import { Background, FONT, FPS, ip, PALETTES, YELLOW } from "./kit";
 import { Body, Hook, hookIsLight, SceneSpec } from "./scenes";
 
-export type Timing = { frames: number; lead: number; ad: number };
+export type Timing = { frames: number; lead: number; ad: number; words?: number[] | null };
 export type Props = {
   spec: { header?: boolean; date?: string; kicker?: string; keywords?: string[]; cover_time?: number; scenes: SceneSpec[] };
   tim: Timing[];
@@ -17,7 +17,8 @@ export const Caption: React.FC<{ text: string; t: Timing; keywords: string[]; da
   const words = text.split(/\s+/).filter(Boolean);
   const total = words.reduce((a, w) => a + w.length + 1, 0);
   let acc = 0;
-  const starts = words.map((w) => { const s = (t.lead + (t.ad * acc) / total) * FPS; acc += w.length + 1; return s; });
+  const exact = t.words && t.words.length === words.length ? t.words : null; // real word timing from ElevenLabs
+  const starts = words.map((w, i) => { const s = exact ? (t.lead + exact[i]) * FPS : (t.lead + (t.ad * acc) / total) * FPS; acc += w.length + 1; return s; });
   const chunks: number[][] = [];
   let cur: number[] = [], len = 0;
   words.forEach((w, i) => {
@@ -49,15 +50,23 @@ const SceneWrap: React.FC<{ s: SceneSpec; idx: number; t: Timing; p: Props }> = 
   const isHook = s.type === "hook";
   const light = isHook && hookIsLight(variant);
   const hue = PALETTES[(palette + idx) % 6][2] + idx * 23;
-  const enter = isHook ? 0 : ip(f, [0, 8], [1, 0]);
+  const enter = isHook ? 0 : ip(f, [0, 9], [1, 0]);
   const exit = ip(f, [len - 6, len], [0, 1], Easing.in(Easing.cubic));
-  const slide = idx % 3 === 2; // every third scene slides in instead of zooming, so cuts do not all feel the same
   const c = { f, idx, pal: palette, variant, len };
+  // 4 different cuts, so scene changes never feel the same: zoom-through, whip pan, circle reveal, rise
+  const kind = isHook ? -1 : (idx + palette) % 4;
+  const push = 1 + ip(f, [0, len], [0, 0.06], (x) => x); // slow camera push-in during every scene
+  const hit = s.type === "bignum" || s.type === "surprise" ? Math.max(0, 1 - f / 10) : 0; // impact shake on big numbers
+  const shake = `${Math.sin(f * 2.7) * 18 * hit}px ${Math.cos(f * 3.1) * 14 * hit}px`;
+  let tr: React.CSSProperties = isHook ? { scale: push } : {};
+  if (kind === 0) tr = { scale: push + enter * 0.35 - exit * 0.12, filter: `blur(${enter * 24 + exit * 18}px)` };
+  else if (kind === 1) tr = { scale: `${push + enter * 0.4} ${push}`, translate: `${enter * 1100 - exit * 300}px 0`, filter: `blur(${enter * 30 + exit * 20}px)` };
+  else if (kind === 2) tr = { scale: push - exit * 0.1, clipPath: `circle(${ip(f, [0, 11], [0, 140])}% at 50% 45%)`, filter: `blur(${exit * 18}px)` };
+  else if (kind === 3) tr = { scale: push - exit * 0.1, translate: `0 ${enter * 900}px`, rotate: `${enter * 6}deg`, filter: `blur(${enter * 16 + exit * 18}px)` };
   return (
     <AbsoluteFill>
       <Background hue={hue} light={light} />
-      <AbsoluteFill style={{ scale: slide ? 1 : 1 + enter * 0.18 - exit * 0.1, translate: slide ? `${enter * 700}px 0` : undefined,
-        filter: `blur(${enter * 22 + exit * 18}px)`, opacity: 1 - exit * 0.6, rotate: `${(idx % 2 ? 1 : -1) * enter * 4}deg` }}>
+      <AbsoluteFill style={{ ...tr, translate: tr.translate ?? shake, opacity: 1 - exit * 0.6 }}>
         {isHook ? <Hook s={s} c={c} /> : <Body s={s} c={c} />}
       </AbsoluteFill>
       <Caption text={s.say} t={t} keywords={p.spec.keywords ?? []} dark={light} hideUntil={isHook ? Math.round(((p.spec.cover_time ?? 1.5) + 0.4) * FPS) : 0} />

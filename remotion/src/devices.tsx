@@ -1,6 +1,7 @@
 import React from "react";
-import { AbsoluteFill, interpolate } from "remotion";
+import { AbsoluteFill } from "remotion";
 import { FONT, ip, pop, YELLOW, Icon } from "./kit";
+
 
 export type ScreenSpec =
   | { kind: "big"; top?: string; big: string; sub?: string; bg?: string }
@@ -116,13 +117,14 @@ export const Device: React.FC<{ f: number; device?: DeviceName; color?: string; 
   const S = SIZES[device] ?? SIZES.phone;
   const c = col(color);
   const p = pop(f);
-  const rotY = interpolate(f, [0, 90], [-40 * side * tilt, 14 * side * tilt], { extrapolateRight: "clamp" }) + Math.sin(f / 18) * 3;
+  // swing-in: the device turns from almost side-on to the front, overshoots a little, then floats
+  const rotY = ip(f, [0, 24], [-72 * side * tilt, 10 * side * tilt]) + ip(f, [24, 90], [0, 6 * side * tilt], (x) => x) + Math.sin(f / 18) * 3;
   const rotX = (device === "laptop" ? 4 : 8) + Math.cos(f / 22) * 2;
   const glare = ip(f, [5, 45], [-120, 220]);
   const body = (
     <div style={{ width: S.w, height: S.h, borderRadius: S.r, padding: S.pad, boxSizing: "border-box",
       background: device === "laptop" ? "#1b1c20" : `linear-gradient(135deg,#f4f4f6,${c} 30%,#2a2c31 55%,${c} 80%,#f4f4f6)`,
-      boxShadow: `0 80px 160px rgba(0,0,0,.7), inset 0 0 0 2px rgba(255,255,255,.35), ${-rotY}px 0 0 0 #1a1b1f` }}>
+      boxShadow: `0 80px 160px rgba(0,0,0,.7), inset 0 0 0 2px rgba(255,255,255,.35), ${-rotY * 0.6}px 0 0 0 #1a1b1f, ${rotY * 0.25}px 0 40px ${accent}55` }}>
       <div style={{ position: "relative", width: "100%", height: "100%", borderRadius: Math.max(S.r - S.pad, 8), overflow: "hidden", background: "#000" }}>
         <Screen s={screen} f={f} k={S.k} accent={accent} />
         {device === "phone" && <div style={{ position: "absolute", top: 22, left: "50%", translate: "-50% 0", width: 150, height: 44, borderRadius: 30, background: "#000", zIndex: 5 }} />}
@@ -136,6 +138,7 @@ export const Device: React.FC<{ f: number; device?: DeviceName; color?: string; 
         {device === "watch" && <div style={{ width: 250, height: 220, background: `linear-gradient(90deg,#222,${c},#222)`, borderRadius: "30px 30px 0 0", marginBottom: -20 }} />}
         {body}
         {device === "watch" && <div style={{ width: 250, height: 220, background: `linear-gradient(90deg,#222,${c},#222)`, borderRadius: "0 0 30px 30px", marginTop: -20 }} />}
+        {device !== "laptop" && <div style={{ width: S.w * 0.9, height: 60, marginTop: 40, borderRadius: "50%", background: "radial-gradient(ellipse, rgba(0,0,0,.55), transparent 70%)", opacity: ip(f, [10, 30], [0, 1]), transform: "rotateX(70deg)" }} />}
         {device === "laptop" && <div style={{ width: 1060, height: 40, borderRadius: "0 0 30px 30px", background: `linear-gradient(180deg,#d8d9de,${c})`, boxShadow: "0 40px 80px rgba(0,0,0,.6)" }} />}
       </div>
     </div>

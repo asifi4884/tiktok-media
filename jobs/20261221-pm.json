@@ -1,0 +1,143 @@
+{
+ "file": "v/20261221-pm-next-30-years.mp4",
+ "date": "2026-12-21",
+ "slot": "pm",
+ "topic": "30 il əvvəl (20 dek 1996) Apple NeXT-i $400 mln-a aldı, Stiv Cobs geri qayıtdı: Apple iflasa yaxın idi (səhm $60→$17), NeXTSTEP Mac OS X/macOS-un təməli oldu, Cobs 9 ay sonra müvəqqəti CEO; Amelio: 'Stivi alıram' (Mənbə: MacRumors, Fortune, Cult of Mac)",
+ "spec": {
+  "engine": "remotion",
+  "date": "21 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "NeXT",
+   "Stiv Cobs",
+   "Mac OS X",
+   "iPhone",
+   "Apple"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "30 İL ƏVVƏL",
+    "title2": "APPLE DİRİLDİ",
+    "device": "laptop",
+    "color": "black",
+    "screen": {
+     "kind": "big",
+     "top": "1996",
+     "big": "NeXT",
+     "sub": "20 dekabr"
+    },
+    "big": "30 İL",
+    "say": "Otuz il əvvəl Apple bir şirkət aldı və hər şey dəyişdi. Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "NECƏ OLDU?",
+    "points": [
+     {
+      "label": "1985",
+      "sub": "Cobs NeXT-i qurur"
+     },
+     {
+      "label": "1996",
+      "sub": "Apple NeXT-i alır"
+     },
+     {
+      "label": "1997",
+      "sub": "Cobs yenidən CEO"
+     }
+    ],
+    "say": "Cobs NeXT-i min doqquz yüz səksən beşdə qurdu. Apple onu doxsan altıda aldı."
+   },
+   {
+    "type": "bignum",
+    "value": "$400M",
+    "label": "NeXT-İN QİYMƏTİ",
+    "sub": "20 dekabr 1996",
+    "blocks": 4,
+    "say": "Qiymət: dörd yüz milyon dollar."
+   },
+   {
+    "type": "checks",
+    "title": "APPLE, 1996",
+    "items": [
+     {
+      "t": "Pul itirir",
+      "ok": false
+     },
+     {
+      "t": "İflasa yaxın",
+      "ok": false
+     },
+     {
+      "t": "Səhm $60 → $17",
+      "ok": false
+     }
+    ],
+    "say": "Apple o vaxt iflasa yaxın idi."
+   },
+   {
+    "type": "device",
+    "device": "laptop",
+    "color": "silver",
+    "title": "MAC OS X",
+    "title2": "NeXTSTEP-dən doğdu",
+    "screen": {
+     "kind": "big",
+     "top": "NeXTSTEP",
+     "big": "Mac OS X",
+     "sub": "bugünkü macOS-un təməli"
+    },
+    "say": "NeXT-in sistemi bugünkü macOS-un təməli oldu."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "COBS ERASI",
+    "title2": "9 ay sonra CEO",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "iPod",
+       "ok": true
+      },
+      {
+       "t": "iPhone",
+       "ok": true
+      },
+      {
+       "t": "iPad",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Doqquz ay sonra Cobs baş direktor oldu. Sonra iPod, iPhone, iPad gəldi."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "STİVİ ALIRAM",
+    "sub": "Gil Amelio, o vaxtkı CEO",
+    "say": "Ən maraqlısı isə, baş direktor demişdi: mən proqram yox, Stivi alıram!"
+   },
+   {
+    "type": "versus",
+    "title": "ƏN BÖYÜK İŞİ?",
+    "a": "MAC",
+    "b": "iPHONE",
+    "say": "Cobsun ən böyük işi: Mac, yoxsa iPhone?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "file": "v/20261222-tip-background-sounds.mp4",
+ "date": "2026-12-22",
+ "slot": "tip",
+ "topic": "Bilirdinmi: iPhone tətbiqsiz yağış səsi çıxarır — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain (Apple Support)",
+ "spec": {
+  "engine": "remotion",
+  "date": "22 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Settings",
+   "Accessibility",
+   "Audio & Visual",
+   "Background Sounds",
+   "Sound",
+   "Rain",
+   "Stop Sounds When Locked"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone yağış",
+    "title2": "səsi çıxarır!",
+    "device": "phone",
+    "color": "teal",
+    "screen": {
+     "kind": "big",
+     "top": "Background Sounds",
+     "big": "Rain",
+     "sub": "yağış səsi"
+    },
+    "say": "Bilirdinmi, iPhone heç bir tətbiq yükləmədən yağış səsi çıxara bilir? İndi göstərirəm."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "General",
+      "Accessibility",
+      "Camera"
+     ],
+     "hi": 1
+    },
+    "say": "Settings-i aç, Accessibility bölməsinə gir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "blue",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Accessibility",
+     "rows": [
+      "Hearing Devices",
+      "Sound Recognition",
+      "Audio & Visual",
+      "Subtitles & Captioning"
+     ],
+     "hi": 2
+    },
+    "say": "Aşağı sürüşdür və Audio and Visual-a toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "3-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Audio & Visual",
+     "rows": [
+      "Background Sounds",
+      "Mono Audio",
+      "Flash for Alerts"
+     ],
+     "hi": 0
+    },
+    "say": "Background Sounds-a toxun."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "4-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Background Sounds",
+     "rows": [
+      "Background Sounds",
+      "Sound",
+      "Stop Sounds When Locked"
+     ],
+     "hi": 0
+    },
+    "say": "Yuxarıdakı Background Sounds düyməsini yandır."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "green",
+    "title": "5-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Background Sounds",
+     "rows": [
+      "Background Sounds",
+      "Sound",
+      "Stop Sounds When Locked"
+     ],
+     "hi": 1
+    },
+    "say": "Sound-a toxun və Rain seç. Yağış səsi başlayacaq."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "gold",
+    "title": "Hazırdır!",
+    "screen": {
+     "kind": "list",
+     "title": "Background Sounds",
+     "rows": [
+      "Background Sounds",
+      "Sound",
+      "Stop Sounds When Locked"
+     ],
+     "hi": 2
+    },
+    "say": "Ekran kilidlənəndə də davam etsin? Stop Sounds When Locked-i söndür.",
+    "title2": "Kilidli ekranda da"
+   },
+   {
+    "type": "checks",
+    "title": "BAŞQA SƏSLƏR",
+    "items": [
+     {
+      "t": "Ocean",
+      "ok": true
+     },
+     {
+      "t": "Stream",
+      "ok": true
+     },
+     {
+      "t": "Fire",
+      "ok": true
+     }
+    ],
+    "say": "Okean, çay və ocaq səsi də var."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "BİLİRDİM",
+    "b": "YOX",
+    "say": "Bunu bilirdin? Şərhdə yaz!"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "file": "v/20261222-pm-ios-27-3-1-zero-day.mp4",
+ "date": "2026-12-22",
+ "slot": "pm",
+ "topic": "iOS 27.3.1 (21 dek) 3 boşluğu bağladı: MobileBackup CVE-2026-145459 konkret şəxslərə qarşı hücumda istifadə olunmuş ola bilər (iOS 27.3-dən əvvəl), macOS 27.3.1 də çıxdı, OpenAI + Citizen Lab bildirib (Mənbə: SecurityWeek, AppleInsider, MacRumors 21-22 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "22 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Apple",
+   "iPhone",
+   "Mac",
+   "OpenAI",
+   "üç",
+   "hücumda"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone-unu",
+    "title2": "indi yenilə!",
+    "device": "phone",
+    "color": "red",
+    "big": "27.3.1",
+    "screen": {
+     "kind": "big",
+     "top": "iOS",
+     "big": "27.3.1"
+    },
+    "say": "iPhone-unu niyə bu gün yeniləməlisən? Ən maraqlısı sonda."
+   },
+   {
+    "type": "bignum",
+    "value": "3",
+    "label": "BOŞLUQ BAĞLANDI",
+    "sub": "iOS 27.3.1 · 21 dekabr",
+    "blocks": 3,
+    "say": "Apple yeni iOS-da üç təhlükəsizlik boşluğunu bağladı."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "orange",
+    "title": "EHTİYAT NÜSXƏ",
+    "title2": "MobileBackup boşluğu",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Zərərli fayl",
+       "ok": false
+      },
+      {
+       "t": "Yad kod",
+       "ok": false
+      },
+      {
+       "t": "iOS 27.3.1",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Biri ehtiyat nüsxə sistemində idi: zərərli fayl telefonda yad kod işlədə bilərdi."
+   },
+   {
+    "type": "checks",
+    "title": "HƏDƏF KİM İDİ?",
+    "items": [
+     {
+      "t": "Konkret şəxslər",
+      "ok": true
+     },
+     {
+      "t": "Kütləvi hücum",
+      "ok": false
+     }
+    ],
+    "say": "Apple deyir ki, ondan konkret şəxslərə qarşı hücumda istifadə olunmuş ola bilər."
+   },
+   {
+    "type": "device",
+    "device": "laptop",
+    "color": "silver",
+    "title": "MAC DA VAR",
+    "screen": {
+     "kind": "big",
+     "top": "macOS",
+     "big": "27.3.1"
+    },
+    "say": "Mac üçün də yeniləmə çıxıb."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "blue",
+    "title": "BURA BAS",
+    "title2": "iPhone 11 və yenilər",
+    "screen": {
+     "kind": "list",
+     "title": "General",
+     "rows": [
+      "About",
+      "Software Update",
+      "AirDrop",
+      "iPhone Storage"
+     ],
+     "hi": 1
+    },
+    "say": "Settings, General, Software Update bölməsinə keç və yenilə."
+   },
+   {
+    "type": "surprise",
+    "kicker": "SÜRPRİZ",
+    "big": "OpenAI",
+    "sub": "+ Citizen Lab tədqiqatçısı",
+    "say": "Ən maraqlısı isə: boşluğu bildirənlərdən biri OpenAI tədqiqatçısıdır!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "İNDİ",
+    "b": "SONRA",
+    "say": "Sən indi yeniləyirsən, yoxsa sonraya saxlayırsan?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

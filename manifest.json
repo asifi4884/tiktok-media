@@ -2,16 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-10",
-   "slot": "pm",
-   "topic": "Şayiə: robot qollu HomeView 2027-nin sonunadək — ~9 düym ekran (indi 7), qol yuxarı-aşağı/sağa-sola, 360° altlıq, səssiz, Aİ yoldaş, FaceTime; WWDC-də göstərilə bilər; qiymət bir neçə yüz – $1000 (indiki $299) (Bloomberg/Gurman, 9to5Mac, MacRumors 8 dekabr)",
-   "cover": {
-    "variant": 2,
-    "palette": 2
-   }
-  },
-  {
-   "file": null,
    "date": "2026-12-11",
    "slot": "am",
    "topic": "Şayiə: 2027-nin 2-ci yarısında 4 Pro iPhone — 2 dörd tərəfdən əyri OLED (Samsung/LG, 20 illik yubiley), 2 düz; Pro 6.27, Pro Max 6.86 düym; səbəb yaddaş bahalığı; adi iPhone 19 2028-də (ETNews, MacRumors 10 dek, 9to5Mac 18 noy)",
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 4,
     "palette": 5
+   }
+  },
+  {
+   "file": "v/20261222-pm-ios-27-3-1-zero-day.mp4",
+   "date": "2026-12-22",
+   "slot": "pm",
+   "topic": "iOS 27.3.1 (21 dek) 3 boşluğu bağladı: MobileBackup CVE-2026-145459 konkret şəxslərə qarşı hücumda istifadə olunmuş ola bilər (iOS 27.3-dən əvvəl), macOS 27.3.1 də çıxdı, OpenAI + Citizen Lab bildirib (Mənbə: SecurityWeek, AppleInsider, MacRumors 21-22 dek)",
+   "cover": {
+    "variant": 0,
+    "palette": 3
    }
   }
  ]

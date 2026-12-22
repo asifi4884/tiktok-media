@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-10",
-   "slot": "tip",
-   "topic": "Bilirdinmi: oğurlanmış cihaz qoruması — Settings → Face ID & Passcode → Stolen Device Protection → On / Always (Apple Support)",
-   "cover": {
-    "variant": 3,
-    "palette": 5
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-10",
    "slot": "pm",
    "topic": "Şayiə: robot qollu HomeView 2027-nin sonunadək — ~9 düym ekran (indi 7), qol yuxarı-aşağı/sağa-sola, 360° altlıq, səssiz, Aİ yoldaş, FaceTime; WWDC-də göstərilə bilər; qiymət bir neçə yüz – $1000 (indiki $299) (Bloomberg/Gurman, 9to5Mac, MacRumors 8 dekabr)",
    "cover": {
@@ -503,6 +493,16 @@
    "date": "2026-12-22",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 22 dekabr · 75 tədbir"
+  },
+  {
+   "file": "v/20261222-tip-background-sounds.mp4",
+   "date": "2026-12-22",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone tətbiqsiz yağış səsi çıxarır — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain (Apple Support)",
+   "cover": {
+    "variant": 4,
+    "palette": 5
+   }
   }
  ]
 }

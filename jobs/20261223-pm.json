@@ -1,0 +1,128 @@
+{
+ "file": "v/20261223-pm-touch-macbook-slow.mp4",
+ "date": "2026-12-23",
+ "slot": "pm",
+ "topic": "İlk toxunmalı (OLED) MacBook Pro-nun satışı zəif başlayıb (ZDNet Korea): $2899, mini-LED modeldən $400 baha, eyni M5 Pro çip; şayiə: 2027 payız M7 Pro/Max-da toxunma standart ola bilər (Mənbə: MacRumors 23 dek, 9to5Mac)",
+ "spec": {
+  "engine": "remotion",
+  "date": "23 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "MacBook",
+   "Mac",
+   "OLED",
+   "dollar",
+   "Koreya",
+   "şayiəyə",
+   "standart"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Toxunmalı Mac",
+    "title2": "zəif satılır?",
+    "device": "laptop",
+    "color": "black",
+    "big": "$2899",
+    "screen": {
+     "kind": "big",
+     "top": "MacBook Pro",
+     "big": "$2899",
+     "sub": "OLED + toxunma"
+    },
+    "say": "Apple-ın ilk toxunmalı Mac-i niyə zəif satılır? Ən maraqlısı sonda."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ BAŞ VERİB?",
+    "points": [
+     {
+      "label": "Oktyabr",
+      "sub": "Təqdimat"
+     },
+     {
+      "label": "Noyabr",
+      "sub": "Satışa çıxdı"
+     },
+     {
+      "label": "Dekabr",
+      "sub": "Zəif satış"
+     }
+    ],
+    "say": "Koreya mediası yazır: yeni MacBook Pro-nun satışı zəif başlayıb."
+   },
+   {
+    "type": "device",
+    "device": "laptop",
+    "color": "silver",
+    "title": "NƏ YENİDİR?",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Toxunma ekranı",
+       "ok": true
+      },
+      {
+       "t": "OLED ekran",
+       "ok": true
+      },
+      {
+       "t": "Dynamic Island",
+       "ok": true
+      },
+      {
+       "t": "Daha nazik",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Halbuki toxunma ekranı, OLED və Dynamic Island var."
+   },
+   {
+    "type": "bignum",
+    "value": "+$400",
+    "label": "QİYMƏT FƏRQİ",
+    "sub": "$2499 → $2899 (14 düym, ABŞ)",
+    "say": "Amma adi modeldən dörd yüz dollar bahadır."
+   },
+   {
+    "type": "device",
+    "device": "laptop",
+    "color": "blue",
+    "title": "EYNİ ÇİP",
+    "title2": "400 dollar ucuz",
+    "screen": {
+     "kind": "big",
+     "top": "Adi MacBook Pro",
+     "big": "M5 Pro",
+     "sub": "mini-LED · $2499"
+    },
+    "say": "Üstəlik, ucuz modeldə də eyni M5 Pro çipi işləyir."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ŞAYİƏ",
+    "big": "M7 PRO",
+    "sub": "Toxunma 2027-də standart ola bilər",
+    "say": "Ən maraqlısı isə: şayiəyə görə, gələn payız bahalı MacBook Pro-larda toxunma ekranı standart ola bilər!"
+   },
+   {
+    "type": "versus",
+    "title": "+$400 VERƏRDİN?",
+    "a": "HƏ",
+    "b": "YOX",
+    "say": "Sən toxunma ekranına dörd yüz dollar artıq verərdin: hə, yoxsa yox?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

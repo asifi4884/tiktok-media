@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-11",
-   "slot": "tip",
-   "topic": "Bilirdinmi: qapı zəngi və körpə ağlamasını tanıyan iPhone — Settings → Accessibility → Sound Recognition → Sounds (Apple Support)",
-   "cover": {
-    "variant": 1,
-    "palette": 1
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-11",
    "slot": "pm",
    "topic": "Apple Aİ-nin €1.84 mlrd (~$2 mlrd) Spotify cəriməsinə qarşı Lüksemburqda Ümumi Məhkəmədə (9 dek): əsas €40 mln + €1.8 mlrd əlavə, 2019 şikayət, 2024 cərimə; Apple: Spotify 2025-də 'bir avro belə' ödəməyib (Reuters, 9to5Mac 9 dekabr)",
    "cover": {
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 2,
     "palette": 0
+   }
+  },
+  {
+   "file": "v/20261223-pm-touch-macbook-slow.mp4",
+   "date": "2026-12-23",
+   "slot": "pm",
+   "topic": "İlk toxunmalı (OLED) MacBook Pro-nun satışı zəif başlayıb (ZDNet Korea): $2899, mini-LED modeldən $400 baha, eyni M5 Pro çip; şayiə: 2027 payız M7 Pro/Max-da toxunma standart ola bilər (Mənbə: MacRumors 23 dek, 9to5Mac)",
+   "cover": {
+    "variant": 3,
+    "palette": 5
    }
   }
  ]

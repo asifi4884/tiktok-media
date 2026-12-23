@@ -3,22 +3,6 @@
   {
    "file": null,
    "date": "2026-12-11",
-   "slot": "am",
-   "topic": "Şayiə: 2027-nin 2-ci yarısında 4 Pro iPhone — 2 dörd tərəfdən əyri OLED (Samsung/LG, 20 illik yubiley), 2 düz; Pro 6.27, Pro Max 6.86 düym; səbəb yaddaş bahalığı; adi iPhone 19 2028-də (ETNews, MacRumors 10 dek, 9to5Mac 18 noy)",
-   "cover": {
-    "variant": 0,
-    "palette": 3
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-11",
-   "slot": "ep",
-   "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 12 dekabr – 13 dekabr · ailə tədbirləri"
-  },
-  {
-   "file": null,
-   "date": "2026-12-11",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 11 dekabr · 52 tədbir"
   },
@@ -159,19 +143,19 @@
    }
   },
   {
-   "file": "v/20261215-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-15",
    "slot": "ep",
    "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 15 dekabr – 14 yanvar"
   },
   {
-   "file": "v/20261215-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-15",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 15 dekabr · 86 tədbir"
   },
   {
-   "file": "v/20261215-am-ios-27-3-released.mp4",
+   "file": null,
    "date": "2026-12-15",
    "slot": "am",
    "topic": "iOS 27.3 hamı üçün çıxdı (14 dek): iPhone 11+, yeni Sağlamlıq (Health Age, 15 Pro+), Siri AI 1000-ə qədər fayl tapır, Siri AI gündəlik limit — gündə 20 sorğu, iCloud+ 200GB +20, 2TB +80 (MacRumors, iDrop News 14 dekabr)",
@@ -181,7 +165,7 @@
    }
   },
   {
-   "file": "v/20261215-tip-speak-screen.mp4",
+   "file": null,
    "date": "2026-12-15",
    "slot": "tip",
    "topic": "Bilirdinmi: iPhone ekranı səslə oxuyur — Settings → Accessibility → Read & Speak → Speak Screen, iki barmaqla aşağı sürüşdür (Apple Support, AbilityNet)",
@@ -191,7 +175,7 @@
    }
   },
   {
-   "file": "v/20261215-pm-apple-ai-glasses-airpods-camera.mp4",
+   "file": null,
    "date": "2026-12-15",
    "slot": "pm",
    "topic": "Şayiə: Apple 2027-də AI gözlük (WWDC iyun, rəqib Meta Ray-Ban) və ilin sonunda sapında kamera olan AirPods (kamera foto üçün deyil, Siri üçün) — Bloomberg/Gurman, Business Standard 14 dekabr",
@@ -503,6 +487,18 @@
     "variant": 0,
     "palette": 3
    }
+  },
+  {
+   "file": "v/20261223-ep-evening.mp4",
+   "date": "2026-12-23",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 24 dekabr · 86 tədbir"
+  },
+  {
+   "file": "v/20261223-ep-morning.mp4",
+   "date": "2026-12-23",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 23 dekabr · 78 tədbir"
   }
  ]
 }

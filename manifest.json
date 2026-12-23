@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-11",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 11 dekabr · 52 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-11",
    "slot": "tip",
    "topic": "Bilirdinmi: qapı zəngi və körpə ağlamasını tanıyan iPhone — Settings → Accessibility → Sound Recognition → Sounds (Apple Support)",
    "cover": {
@@ -499,6 +493,16 @@
    "date": "2026-12-23",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 23 dekabr · 78 tədbir"
+  },
+  {
+   "file": "v/20261223-tip-face-id-app-lock.mp4",
+   "date": "2026-12-23",
+   "slot": "tip",
+   "topic": "Bilirdinmi: tək bir tətbiqi Face ID ilə kilidləmək — touch and hold app → Require Face ID (Apple Support)",
+   "cover": {
+    "variant": 2,
+    "palette": 0
+   }
   }
  ]
 }

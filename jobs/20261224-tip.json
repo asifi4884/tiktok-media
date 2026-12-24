@@ -1,0 +1,150 @@
+{
+ "file": "v/20261224-tip-sound-recognition.mp4",
+ "date": "2026-12-24",
+ "slot": "tip",
+ "topic": "Bilirdinmi: iPhone qapı zəngi, körpə ağlaması və siren səsini tanıyıb xəbər verir — Settings → Accessibility → Sound & Name Recognition → Sound Recognition → Sounds (Apple Support)",
+ "spec": {
+  "engine": "remotion",
+  "date": "24 dekabr 2026",
+  "kicker": "BİLİRDİNMİ?",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Accessibility",
+   "Sound",
+   "Name",
+   "Recognition",
+   "Sounds"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone qapını",
+    "title2": "eşidir!",
+    "device": "phone",
+    "color": "orange",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone",
+     "big": "ZƏNG",
+     "sub": "səs tanıma"
+    },
+    "say": "Bilirdinmi, iPhone qapı zəngini eşidib sənə xəbər verə bilir? Göstərirəm."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "silver",
+    "title": "1-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Settings",
+     "rows": [
+      "General",
+      "Accessibility",
+      "Camera",
+      "Control Center",
+      "Display & Brightness"
+     ],
+     "hi": 1
+    },
+    "say": "Settings aç və Accessibility bölməsinə gir."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "blue",
+    "title": "2-ci addım",
+    "screen": {
+     "kind": "list",
+     "title": "Accessibility",
+     "rows": [
+      "Hearing Devices",
+      "Sound & Name Recognition",
+      "Audio & Visual",
+      "Subtitles & Captioning"
+     ],
+     "hi": 1
+    },
+    "say": "Aşağıda Sound & Name Recognition seç."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "black",
+    "title": "3-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Sound & Name Recognition",
+     "rows": [
+      "Sound Recognition",
+      "Name Recognition"
+     ],
+     "hi": 0
+    },
+    "say": "Sonra Sound Recognition bölməsinə keç."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "purple",
+    "title": "4-cü addım",
+    "screen": {
+     "kind": "list",
+     "title": "Sound Recognition",
+     "rows": [
+      "Sound Recognition",
+      "Sounds"
+     ],
+     "hi": 1
+    },
+    "say": "Sound Recognition yandır, sonra Sounds düyməsinə bas."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "teal",
+    "title": "Hazırdır!",
+    "screen": {
+     "kind": "checks",
+     "items": [
+      {
+       "t": "Qapı zəngi",
+       "ok": true
+      },
+      {
+       "t": "Körpə ağlaması",
+       "ok": true
+      },
+      {
+       "t": "Siren",
+       "ok": true
+      }
+     ]
+    },
+    "say": "Lazım olan səsləri seç. Qapı zəngi, körpə ağlaması, siren."
+   },
+   {
+    "type": "surprise",
+    "kicker": "UNUTMA",
+    "big": "DİQQƏT",
+    "sub": "Təhlükədə tək ona güvənmə",
+    "say": "Amma bu yalnız köməkçidir, təhlükəli vəziyyətdə tək ona güvənmə."
+   },
+   {
+    "type": "versus",
+    "title": "BUNU BİLİRDİN?",
+    "a": "HƏ",
+    "b": "YOX",
+    "say": "Bunu bilirdin? Şərhdə yaz."
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

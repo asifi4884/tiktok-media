@@ -2,22 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-11",
-   "slot": "pm",
-   "topic": "Apple Aİ-nin €1.84 mlrd (~$2 mlrd) Spotify cəriməsinə qarşı Lüksemburqda Ümumi Məhkəmədə (9 dek): əsas €40 mln + €1.8 mlrd əlavə, 2019 şikayət, 2024 cərimə; Apple: Spotify 2025-də 'bir avro belə' ödəməyib (Reuters, 9to5Mac 9 dekabr)",
-   "cover": {
-    "variant": 4,
-    "palette": 0
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-12",
-   "slot": "ep",
-   "topic": "EventPulse evening: Sabah nə var? — Bazar, 13 dekabr · 104 tədbir"
-  },
-  {
-   "file": null,
    "date": "2026-12-12",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 12 dekabr · 71 tədbir"
@@ -169,19 +153,19 @@
    }
   },
   {
-   "file": "v/20261216-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-16",
    "slot": "ep",
    "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 17 dekabr · 100 tədbir"
   },
   {
-   "file": "v/20261216-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-16",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 16 dekabr · 97 tədbir"
   },
   {
-   "file": "v/20261216-am-iphone-revenue-17.mp4",
+   "file": null,
    "date": "2026-12-16",
    "slot": "am",
    "topic": "Counterpoint: 3-cü rüb 2026 — iPhone satışı −1%, gəliri +17%; orta topdan qiymət ilk dəfə $1000+ (+19%); iPhone 18 Pro $1199 (+$100), Pro Max $1299; Çində artım, ABŞ/Yaponiyada azalma; Apple dünya smartfon gəlirinin 50%-i (MacRumors 8 dek, MacDailyNews, Gizmochina)",
@@ -191,7 +175,7 @@
    }
   },
   {
-   "file": "v/20261216-tip-back-tap.mp4",
+   "file": null,
    "date": "2026-12-16",
    "slot": "tip",
    "topic": "Bilirdinmi: arxaya iki dəfə toxunub ekran şəkli — Settings → Accessibility → Touch → Back Tap → Double Tap → Screenshot (Apple Support)",
@@ -201,7 +185,7 @@
    }
   },
   {
-   "file": "v/20261216-pm-old-mac-security-fixes.mp4",
+   "file": null,
    "date": "2026-12-16",
    "slot": "pm",
    "topic": "Apple köhnə Mac-lərə 200+ təhlükəsizlik düzəlişi: macOS Sequoia 15.8.4 (211), Tahoe 26.7.4 (205), iOS 26.7.4 (97); Intel Mac-lər macOS 27 almır (Mənbə: MacRumors, Apple Support)",
@@ -503,6 +487,18 @@
     "variant": 3,
     "palette": 5
    }
+  },
+  {
+   "file": "v/20261224-ep-evening.mp4",
+   "date": "2026-12-24",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu nə var? — 26 dekabr – 27 dekabr · 163 tədbir"
+  },
+  {
+   "file": "v/20261224-ep-morning.mp4",
+   "date": "2026-12-24",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 24 dekabr · 88 tədbir"
   }
  ]
 }

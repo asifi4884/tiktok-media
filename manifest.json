@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-12",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 12 dekabr · 71 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-12",
    "slot": "am",
    "topic": "iOS 27.3 RC çıxdı (7 dek, build 24C65), hamı üçün gələn həftə gözlənilir: yeni Sağlamlıq (Health Age, iPhone 15 Pro+), Safari qaranlıq rejim + şaquli tablar, StandBy, 10 hava simvolu, Aİ limiti 12 TB iCloud+ ilə 20x-ə qədər; iPhone 11-dən Duo-ya (9to5Mac 7 dek, iThinkDifferent, Beebom 11 dek)",
    "cover": {
@@ -499,6 +493,16 @@
    "date": "2026-12-24",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 24 dekabr · 88 tədbir"
+  },
+  {
+   "file": "v/20261224-tip-sound-recognition.mp4",
+   "date": "2026-12-24",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone qapı zəngi, körpə ağlaması və siren səsini tanıyıb xəbər verir — Settings → Accessibility → Sound & Name Recognition → Sound Recognition → Sounds (Apple Support)",
+   "cover": {
+    "variant": 4,
+    "palette": 3
+   }
   }
  ]
 }

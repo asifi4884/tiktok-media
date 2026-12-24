@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-12",
-   "slot": "am",
-   "topic": "iOS 27.3 RC çıxdı (7 dek, build 24C65), hamı üçün gələn həftə gözlənilir: yeni Sağlamlıq (Health Age, iPhone 15 Pro+), Safari qaranlıq rejim + şaquli tablar, StandBy, 10 hava simvolu, Aİ limiti 12 TB iCloud+ ilə 20x-ə qədər; iPhone 11-dən Duo-ya (9to5Mac 7 dek, iThinkDifferent, Beebom 11 dek)",
-   "cover": {
-    "variant": 2,
-    "palette": 5
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-12",
    "slot": "pm",
    "topic": "Apple Fransadakı Qrenobl Texnologiya Mərkəzini göstərdi: iPhone kamera sensorları, linzalar, lazerlər; iPhone 18 Pro ekran altı Face ID (kiçik Dynamic Island), iPhone Duo ekran altı yaxınlıq sensoru, LiDAR; 300 mm prototip lövhələr, piksellər tükdən ~40 dəfə incə (Apple Newsroom, MacRumors 9 dek, The Apple Post 10 dek)",
    "cover": {
@@ -502,6 +492,16 @@
    "cover": {
     "variant": 4,
     "palette": 3
+   }
+  },
+  {
+   "file": "v/20261224-pm-apple-tiktok-hijack.mp4",
+   "date": "2026-12-24",
+   "slot": "pm",
+   "topic": "Apple-ın TikTok hesabı görünür ələ keçirilib (23 dek): @apple adı 0 izləyicili boş hesaba keçdi, sonra bərpa olundu; Apple səbəbi açıqlamayıb; ehtimal: adı satmaq; məsləhət: ikiaddımlı doğrulama (Mənbə: MacRumors, iThinkDifferent 23-24 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
    }
   }
  ]

@@ -1,0 +1,98 @@
+{
+ "file": "v/20261224-ep-evening.mp4",
+ "date": "2026-12-24",
+ "slot": "ep",
+ "topic": "EventPulse evening: Həftəsonu nə var? — 26 dekabr – 27 dekabr · 163 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "HƏFTƏSONU",
+    "title": "Həftəsonu nə var?",
+    "sub": "26 dekabr – 27 dekabr · 163 tədbir",
+    "count": 163,
+    "icons": [
+     "🎉",
+     "🎭",
+     "🎬"
+    ],
+    "say": "Həftəsonu yüz altmış üç tədbir gözləyir. Hara gedəcəksiniz?"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Soyuq Əllər, İsti Ürək\" xeyriyyə yarmarkası",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "27",
+     "mon": "noy",
+     "wday": "Cümə",
+     "time": "11:00",
+     "venue": "Fəvvarələr meydanı",
+     "city": "Bakı",
+     "big": true,
+     "range": "27 noyabr – 5 yanvar"
+    },
+    "say": "Həftəsonu saat on birdə Fəvvarələr meydanında: Soyuq Əllər, İsti Ürək xeyriyyə yarmarkası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Yuxular teatrı\" – Ronald Kompanoka sərgisi",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "6",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": null,
+     "venue": "Heydər Əliyev Mərkəzi",
+     "city": "Bakı",
+     "big": true,
+     "range": "6 dekabr – 1 mart"
+    },
+    "say": "Ardınca Heydər Əliyev Mərkəzində: Yuxular teatrı, Ronald Kompanoka sərgisi."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Premyera: Dyuna: Üçüncü hissə",
+     "cat": "cinema",
+     "icon": "🎬",
+     "catLabel": "Kino",
+     "day": "17",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": null,
+     "venue": "CineMastercard (CinemaPlus), Park Cinema, City Cinema (City Park Mall), Sevinc Mall kinoteatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": "17 dekabr – 31 yanvar"
+    },
+    "say": "Bir də CinemaPlus kinoteatrında: Premyera: Dyuna: Üçüncü hissə."
+   },
+   {
+    "type": "feature",
+    "icon": "🌐",
+    "title": "3 dildə: AZ · RU · EN",
+    "text": "Sayt Azərbaycan, rus və ingilis dillərindədir — qonaqlarınıza və xarici dostlarınıza da göndərin.",
+    "say": "Bilirdinizmi? Üç dildə: AZ, RU, EN. Sayt Azərbaycan, rus və ingilis dillərindədir, qonaqlarınıza və xarici dostlarınıza da göndərin."
+   },
+   {
+    "type": "cta",
+    "line": "Bütün tədbirlər bir yerdə",
+    "say": "Daha çox tədbir üçün Event Pulse nöqtə a zet saytına keçin. Hər gün yenilənir, izləməyi unutmayın!"
+   }
+  ]
+ }
+}

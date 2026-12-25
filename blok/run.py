@@ -14,6 +14,7 @@ if J['mode']=='list':
 else:
     R['lines']={}
     for l in J['lines']:
+        if J['mode']=='check': break
         b={'text':l['text'],'model_id':J['model'],'language_code':'az'}
         if l.get('settings'): b['voice_settings']=l['settings']
         d=call(f"/v1/text-to-speech/{l['voice']}/with-timestamps?output_format=mp3_44100_128",b)

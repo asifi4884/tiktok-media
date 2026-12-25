@@ -1,6 +1,6 @@
 {
- "mode": "tts",
- "name": "take1",
+ "mode": "check",
+ "name": "check1",
  "model": "eleven_v4",
  "lines": [
   {

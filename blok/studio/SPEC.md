@@ -65,3 +65,8 @@ Every episode should fit the day it is posted. The plan already holds shortened 
 - No medical, financial or legal advice. Children only in safe everyday situations.
 - No comedy on memorial days: 20 Jan, 26 Feb, 31 Mar, 15 Jun, 27 Sep, 12 Dec (plan status "Video yoxdur"): post nothing. State holidays: a plain warm greeting or an ordinary household story, never a joke about the holiday.
 - `make.py check` must pass; it only catches words, so also read every line yourself as a strict moderator. In doubt, choose a more innocent joke.
+
+## Safe area and Stories (user feedback, 25 Dec 2026)
+- TikTok enlarges the video on tall phones and cuts ~45-75 px from the left and right. `SK` in stage.js draws everything 8% smaller for this. Keep SK. Full-screen backgrounds and overlays must be drawn from x=-80 y=-120, 1240x2160, or black corners appear.
+- After `stills`, look at the grid: no text, bubble, face or name tag may touch the left or right edge.
+- A Story may only start and end at a scene boundary, never inside a word. make.py does this and adds 0.4 s of still picture and silence first, because Instagram swallows the first moment. Never cut a Story by hand from a finished video.

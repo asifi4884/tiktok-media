@@ -245,7 +245,8 @@ def render():
     open(f'{W}/l.txt','w').write(''.join(f"file '{W}/f{i}.mp4'\n" for i in range(P))+f"file '{W}/cv.mp4'\n"); open(f'{W}/ls.txt','w').write(''.join(f"file '{W}/g{i}.mp4'\n" for i in range(len(R))))
     A='-map 0:v -map 1:a -c:v copy -ar 48000 -c:a aac -b:a 192k -movflags +faststart'
     sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/l.txt -i {W}/a.wav {A} -af 'apad=pad_dur=0.8,loudnorm=I=-14:TP=-1.5:LRA=11' -shortest {W}/full.mp4")
-    sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/ls.txt -i {W}/st.wav {A} -af 'loudnorm=I=-14:TP=-1.5:LRA=11' -shortest {W}/story.mp4")
+    # 0.4 s still picture + silence first: Instagram swallows the first moment of a Story
+    sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/ls.txt -i {W}/st.wav -map 0:v -map 1:a -vf 'tpad=start_duration=0.4:start_mode=clone' {ENC} -ar 48000 -c:a aac -b:a 192k -movflags +faststart -af 'loudnorm=I=-14:TP=-1.5:LRA=11,adelay=400:all=1' -shortest {W}/story.mp4")
     for f in('full','story'): d=float(subprocess.run(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {W}/{f}.mp4",shell=True,capture_output=True,text=True).stdout); print(f'{f}.mp4 {d:.2f}s',os.path.getsize(f'{W}/{f}.mp4')//1000,'kB',f'thumbnailOffset={int(n/30*1000+400)}' if f=='full' else '')
 def accent():
     """accent_*.json (made by hear.py): share of az+tr; a low value = the voice says the line like a foreigner"""

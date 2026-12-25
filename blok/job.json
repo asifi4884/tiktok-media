@@ -1,250 +1,130 @@
 {
  "mode": "tts",
- "name": "dec_1",
+ "name": "pron1",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "vb5b638fb2fee",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[whispering] Sakitcə qoyum, qaçım..."
-  },
-  {
-   "id": "vf15f49c4af48",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Rauf! Əlli manat!"
-  },
-  {
-   "id": "v9398a0d2f611",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[whispering] Dayı, yavaş... Hamı baxır!"
-  },
-  {
-   "id": "v803b0e64f594",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Eşitmədilər? Təkrar edim:"
-  },
-  {
-   "id": "v627a2af2fb2b",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Əlli!"
-  },
-  {
-   "id": "vca339e3fbc34",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "İki min on dörd. Sənin toyun."
-  },
-  {
-   "id": "v98e696f74772",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[angry] Biz yüz yazmışıq!"
-  },
-  {
-   "id": "v9d7cf1db00f6",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[nervous] Dayı, mən cəmi üç boşqab yemişəm..."
-  },
-  {
-   "id": "vee31cbfece0b",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[excited] Üç boşqab? Onu da yaz!"
-  },
-  {
-   "id": "vc2cfd350656c",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Kalkulyator gətirin!"
-  },
-  {
-   "id": "vc84ddec92ab8",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Qaldı yüz altmış yeddi manat!"
-  },
-  {
-   "id": "vc19656b5cb36",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[sad] Onda... nisyə yazın."
-  },
-  {
-   "id": "v359a6bc6f8b5",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Rauf! Nisyə!"
-  },
-  {
-   "id": "v3539dc6f113c",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Sən olsan, neçə yazardın? Şərhə yaz, dəftərə salaq!"
-  },
-  {
-   "id": "ve0cf7e38ff40",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Di yaxşı, biz daha duraq."
-  },
-  {
-   "id": "v800216aedf47",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[excited] Hara? Çay təzə dəmlənib!"
-  },
-  {
-   "id": "v9d1aaf9bff92",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Yox, yox... Bir dənə içim, gedirəm."
-  },
-  {
-   "id": "v3c0248dda1da",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Qapıda söhbət olmaz, bir çay da iç!"
-  },
-  {
-   "id": "v88b1699aeeaf",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Yox, tələsirəm! Hə, nə deyirdim..."
-  },
-  {
-   "id": "v7c8a82fd4ef7",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Yaxşı, getdim. Hə, bir söz də deyim!"
-  },
-  {
-   "id": "v5cf604cbbc58",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[tired] Dayı, lifti buraxın... Mən işə gedirəm."
-  },
-  {
-   "id": "va61a47e28b3e",
-   "who": "A",
-   "voice": "BSUWh3WMOo1ZcNYKH87p",
-   "owner": "2244e886623698c0d93531092b60fd9053434c3eda06c25916081f73a9b8d272",
-   "vname": "Leyla - Casual",
-   "text": "[sleepy] Buyurun... yenə çay..."
-  },
-  {
-   "id": "va50b0e372305",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[happy] Elə qal, səhər yeməyi də ye!"
-  },
-  {
-   "id": "v1af596a4801d",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Yox! Yol uzaqdır, tələsirəm."
-  },
-  {
-   "id": "v4f884510d198",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[deadpan] Üç addım. Yeddi saat."
-  },
-  {
-   "id": "v628530b4d4b8",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Sizdə qapı ağzı rekordu neçə saatdır? Şərhə yaz!"
-  },
-  {
-   "id": "v5a072299d4b7",
+   "id": "p_e2_0",
    "who": "E",
    "voice": "ocQBuvVZ5pyrWVLjoczx",
    "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
    "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[confident] İyirmi yolka almışam. Sabah milyoneram!"
+   "text": "[whispering] Rauf, beş manat ver də..."
   },
   {
-   "id": "v89f748b1c2a1",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "Pulu kim verib?"
-  },
-  {
-   "id": "vaa46fa423fbc",
+   "id": "p_e2_1",
    "who": "E",
    "voice": "ocQBuvVZ5pyrWVLjoczx",
    "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
    "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Sən."
+   "text": "[whispering] Rauf, beş manat vér də..."
   },
   {
-   "id": "v665b8f496fac",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[shocked] Mən?!"
+   "id": "p_e2_2",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[whispering] Rauf, beş manat veer də..."
   },
   {
-   "id": "v2b6acb5d67b4",
+   "id": "p_e2_3",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[whispering] Rauf, beş manat vеr də..."
+  },
+  {
+   "id": "p_e2_4",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[whispering] Rauf, beş manat вер də..."
+  },
+  {
+   "id": "p_e2_5",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[whispering] Rauf, beş manat veyr də..."
+  },
+  {
+   "id": "p_e2_6",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[whispering] Rauf, beş manat verr də..."
+  },
+  {
+   "id": "p_e2_7",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[whispering] Rauf, béş manat vér də..."
+  },
+  {
+   "id": "p_q4_0",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "Rauf, borc ver!"
+  },
+  {
+   "id": "p_q4_1",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "Rauf, borc vér!"
+  },
+  {
+   "id": "p_q4_2",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "Rauf, borc veer!"
+  },
+  {
+   "id": "p_q4_3",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "Rauf, borc vеr!"
+  },
+  {
+   "id": "p_q4_4",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "Rauf, borc вер!"
+  },
+  {
+   "id": "p_q4_5",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "Rauf, borc veyr!"
+  },
+  {
+   "id": "p_q4_6",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "Rauf, borc verr!"
+  },
+  {
+   "id": "p_hv_0",
    "who": "H",
    "voice": "cRLl2R4P8bz5mqReHveQ",
    "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
@@ -252,175 +132,63 @@
    "text": "Birini ver, sonra verərəm."
   },
   {
-   "id": "v56975974ff6a",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[happy] Əlbəttə, dayı! Hörmət!"
-  },
-  {
-   "id": "ve48d5f0d5a19",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[excited] Hamısı satıldı!"
-  },
-  {
-   "id": "v0af56b484857",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "Bəs pul hanı?"
-  },
-  {
-   "id": "v78ec038e8675",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[nervous] Pul? Sonra verəcəklər..."
-  },
-  {
-   "id": "v38a41e68588e",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Bəs bizim yolka hanı?"
-  },
-  {
-   "id": "v554c8e2e5cea",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[ashamed] Nənə... onu da satmışam."
-  },
-  {
-   "id": "v5926ce094c03",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[confident] Eybi yox. Fikusu gətir!"
-  },
-  {
-   "id": "v943055748d04",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[excited] Canlıya baxın! Bəzəkli fikus!"
-  },
-  {
-   "id": "v09197de24405",
+   "id": "p_hv_1",
    "who": "H",
    "voice": "cRLl2R4P8bz5mqReHveQ",
    "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
    "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Rauf! Fikus neçəyədir?"
+   "text": "Birini vér, sonra verərəm."
   },
   {
-   "id": "vc24962464342",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Sizdə yolka qurulub, yoxsa fikus? Şərhə yaz!"
-  },
-  {
-   "id": "v749b0108b1fa",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[whispering] Heç kim bilməsin..."
-  },
-  {
-   "id": "v447a0b875ea6",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[excited] Bu il Şaxta baba mənəm!"
-  },
-  {
-   "id": "ve990bea59564",
+   "id": "p_hv_2",
    "who": "H",
    "voice": "cRLl2R4P8bz5mqReHveQ",
    "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
    "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[awkward] Hm... Hava soyuqdur."
+   "text": "Birini veer, sonra verərəm."
   },
   {
-   "id": "v4769b31de1bb",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[awkward] Hə... soyuqdur."
-  },
-  {
-   "id": "vb5dedb0b8deb",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "Bəs... hədiyyə kimdədir?"
-  },
-  {
-   "id": "v362cf2fc391c",
+   "id": "p_hv_3",
    "who": "H",
    "voice": "cRLl2R4P8bz5mqReHveQ",
    "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
    "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Məndə deyil!"
+   "text": "Birini vеr, sonra verərəm."
   },
   {
-   "id": "v8d8afc41ff7d",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[surprised] Mən elə bildim, sizdədir!"
+   "id": "p_hv_4",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "Birini вер, sonra verərəm."
   },
   {
-   "id": "v7fb93d7cea50",
-   "who": "A",
-   "voice": "BSUWh3WMOo1ZcNYKH87p",
-   "owner": "2244e886623698c0d93531092b60fd9053434c3eda06c25916081f73a9b8d272",
-   "vname": "Leyla - Casual",
-   "text": "[amused] Dörd Şaxta baba, sıfır hədiyyə?"
+   "id": "p_hv_5",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "Birini veyr, sonra verərəm."
   },
   {
-   "id": "v84d0d0b51516",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[warm] Eybi yox, keçin içəri! Plov var!"
+   "id": "p_hv_6",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "Birini verr, sonra verərəm."
   },
   {
-   "id": "v0dc2d37d3dc0",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Sizin evdə Şaxta baba kim olur? Şərhə yaz!"
+   "id": "p_hv_7",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "Birini vér, sonra vérərəm."
   },
   {
-   "id": "v3c92e6149068",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[cheerful] Rauf, cəmi üç şey al, gəl!"
-  },
-  {
-   "id": "v55040c1afffd",
+   "id": "p_nn_0",
    "who": "N",
    "voice": "ZgfahluxUmUzBjjL81NN",
    "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
@@ -428,71 +196,55 @@
    "text": "Noxud, kartof, yumurta."
   },
   {
-   "id": "v1b2749321b39",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[confident] Oldu, nənə! Beş dəqiqəyə!"
-  },
-  {
-   "id": "v8e623000fa57",
+   "id": "p_nn_1",
    "who": "N",
    "voice": "ZgfahluxUmUzBjjL81NN",
    "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
    "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Bir də soğan!"
+   "text": "Noхud, kartof, yumurta."
   },
   {
-   "id": "va4144b416d8f",
+   "id": "p_nn_2",
    "who": "N",
    "voice": "ZgfahluxUmUzBjjL81NN",
    "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
    "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Bir də mayonez!"
+   "text": "Nohud, kartof, yumurta."
   },
   {
-   "id": "v540e4cc1d28d",
+   "id": "p_nn_3",
    "who": "N",
    "voice": "ZgfahluxUmUzBjjL81NN",
    "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
    "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Bir də... yaz, uzundur."
+   "text": "Noğud, kartof, yumurta."
   },
   {
-   "id": "v6e6a8664e8e1",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[exhausted] Qırx altı... qırx yeddi! Bitdi!"
-  },
-  {
-   "id": "v5900f758d962",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Rauf! Mənim çörəyimi də götür!"
-  },
-  {
-   "id": "v6257f5a3e1d9",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[exhausted] Nənə... hamısı var."
-  },
-  {
-   "id": "vbddef3b97d82",
+   "id": "p_nn_4",
    "who": "N",
    "voice": "ZgfahluxUmUzBjjL81NN",
    "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
    "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Afərin! Bəs noxud hanı?"
+   "text": "Noxxud, kartof, yumurta."
   },
   {
-   "id": "v3494f036b044",
+   "id": "p_nn_5",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "Нохуд, kartof, yumurta."
+  },
+  {
+   "id": "p_nn_6",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "Nokhud, kartof, yumurta."
+  },
+  {
+   "id": "p_nr_0",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
@@ -500,100 +252,52 @@
    "text": "[whispering] Noxud..."
   },
   {
-   "id": "v1acb8018d044",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[sweet] Eybi yox, oğlum. Bir də get!"
-  },
-  {
-   "id": "v1d778e160e2f",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[cheerful] Cəmi üç şey!"
-  },
-  {
-   "id": "vbfdc3f814e17",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Sən marketdə həmişə nəyi unudursan? Şərhə yaz!"
-  },
-  {
-   "id": "v162434c7caca",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[worried] On dördüncü salat! Az oldu!"
-  },
-  {
-   "id": "v6edbce810f82",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[proud] Mən əhval-ruhiyyə gətirmişəm!"
-  },
-  {
-   "id": "v9e32efa55234",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[deadpan] Elvin: əhval-ruhiyyə. Sıfır manat."
-  },
-  {
-   "id": "vcc16e4cdc058",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[excited] Dayanın! Canlıya çıxıram!"
-  },
-  {
-   "id": "v87e8f8cddd0e",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[counting] Üç... iki... bir..."
-  },
-  {
-   "id": "v5ea1011651fa",
+   "id": "p_nr_1",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "[flat] Baba... tavanı çəkirsən."
+   "text": "[whispering] Noхud..."
   },
   {
-   "id": "vc8f9bd64f006",
+   "id": "p_nr_2",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "[sad] Yeni il keçdi..."
+   "text": "[whispering] Nohud..."
   },
   {
-   "id": "vac6a8c83a880",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[cheerful] Keçdisə, yeyin! Martadək bəs edər!"
+   "id": "p_nr_3",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[whispering] Noğud..."
   },
   {
-   "id": "v39885efa3f57",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Bizim Blokdan hamınıza yeni iliniz mübarək! Sizdə olivye neçə gün yeyilir?"
+   "id": "p_nr_4",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[whispering] Noxxud..."
+  },
+  {
+   "id": "p_nr_5",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[whispering] Нохуд..."
+  },
+  {
+   "id": "p_nr_6",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[whispering] Nokhud..."
   }
  ]
 }

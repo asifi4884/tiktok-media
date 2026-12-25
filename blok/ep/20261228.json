@@ -1,0 +1,390 @@
+{
+ "id": "20261228",
+ "title": "Yolka biznesi",
+ "hook": "Elvin yolka biznesi açır…",
+ "caption": "İyirmi yolka satıldı, gəlir: sıfır manat 🎄 Sizdə yolka quruldumu? 👇 #bizimblok #azerbaycan #komediya #yeniil #kesfet",
+ "scenes": [
+  {
+   "bg": "snow",
+   "story": true,
+   "cast": {
+    "E": {
+     "x": 300,
+     "y": 1540,
+     "arm": 0.7
+    },
+    "R": {
+     "x": 860,
+     "y": 1550
+    }
+   },
+   "props": {
+    "y1": {
+     "t": "yolka",
+     "x": 560,
+     "y": 1440,
+     "s": 0.8
+    },
+    "y2": {
+     "t": "yolka",
+     "x": 120,
+     "y": 1430,
+     "s": 0.7
+    },
+    "y3": {
+     "t": "yolka",
+     "x": 960,
+     "y": 1430,
+     "s": 0.72
+    },
+    "sg": {
+     "t": "sign",
+     "x": 545,
+     "y": 1000,
+     "text": "YOLKA|20 ƏDƏD",
+     "fs": 46,
+     "c": "#ffd166"
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "İyirmi yolka almışam. Sabah milyoneram!",
+     "tone": "[confident]"
+    },
+    {
+     "who": "R",
+     "say": "Pulu kim verib?"
+    },
+    {
+     "who": "E",
+     "say": "Sən.",
+     "wait": 0.3,
+     "quiet": true,
+     "fx": [
+      "zoom"
+     ]
+    },
+    {
+     "who": "R",
+     "say": "Mən?!",
+     "tone": "[shocked]",
+     "set": {
+      "R": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "fx": [
+      "shake",
+      "burst"
+     ],
+     "stamp": "MƏN?!",
+     "nocap": true,
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "snow",
+   "cast": {
+    "E": {
+     "x": 300,
+     "y": 1540,
+     "arm": 0.6
+    },
+    "H": {
+     "x": 800,
+     "y": 1540
+    }
+   },
+   "props": {
+    "y1": {
+     "t": "yolka",
+     "x": 560,
+     "y": 1440,
+     "s": 0.8
+    },
+    "y2": {
+     "t": "yolka",
+     "x": 110,
+     "y": 1430,
+     "s": 0.7
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Birini ver, sonra verərəm."
+    },
+    {
+     "who": "E",
+     "say": "Əlbəttə, dayı! Hörmət!",
+     "tone": "[happy]"
+    },
+    {
+     "set": {
+      "H": {
+       "x": 1330
+      }
+     },
+     "props": {
+      "y1": {
+       "x": 1330
+      }
+     },
+     "move": 0.5,
+     "wait": 0.5
+    },
+    {
+     "card": {
+      "type": "list",
+      "title": "SATIŞ",
+      "rows": [
+       [
+        "Həsən dayı",
+        "sonra"
+       ],
+       [
+        "Qonşu Əli",
+        "sonra"
+       ],
+       [
+        "3-cü mərtəbə",
+        "sonra"
+       ],
+       [
+        "Tanımadığım adam",
+        "sonra"
+       ],
+       [
+        "Pişik",
+        "bəxşiş"
+       ]
+      ],
+      "step": 0.22,
+      "count": [
+       20,
+       0
+      ]
+     },
+     "wait": 2.3
+    },
+    {
+     "who": "E",
+     "say": "Hamısı satıldı!",
+     "tone": "[excited]",
+     "set": {
+      "E": {
+       "x": 430,
+       "jump": 1,
+       "arm": 1
+      },
+      "R": {
+       "fromX": 1300,
+       "x": 820,
+       "y": 1550
+      }
+     },
+     "props": {
+      "y2": null
+     },
+     "fx": [
+      "confetti"
+     ],
+     "stamp": "SATILDI!",
+     "nocap": true
+    },
+    {
+     "who": "R",
+     "say": "Bəs pul hanı?"
+    },
+    {
+     "who": "E",
+     "say": "Pul? Sonra verəcəklər...",
+     "tone": "[nervous]",
+     "set": {
+      "E": {
+       "cool": false,
+       "arm": 0.2
+      },
+      "R": {
+       "mood": "tired"
+      }
+     },
+     "sfx": "sad",
+     "sfxAt": 0.9,
+     "wait": 0.5,
+     "fxAll": [],
+     "quiet": true
+    }
+   ]
+  },
+  {
+   "bg": "living",
+   "music": "sneak",
+   "story": true,
+   "cast": {
+    "N": {
+     "x": 260,
+     "y": 1560
+    },
+    "E": {
+     "x": 800,
+     "y": 1560,
+     "cool": false
+    }
+   },
+   "beats": [
+    {
+     "who": "N",
+     "say": "Bəs bizim yolka hanı?"
+    },
+    {
+     "who": "E",
+     "say": "Nənə... onu da satmışam.",
+     "tone": "[ashamed]",
+     "set": {
+      "E": {
+       "mood": "shock"
+      }
+     },
+     "quiet": true,
+     "wait": 0.3
+    },
+    {
+     "who": "N",
+     "say": "Eybi yox. Fikusu gətir!",
+     "tone": "[confident]",
+     "set": {
+      "N": {
+       "jump": 1
+      }
+     },
+     "props": {
+      "f": {
+       "t": "fikus",
+       "x": 530,
+       "y": 1540,
+       "s": 1.1,
+       "fall": 1
+      }
+     }
+    },
+    {
+     "props": {
+      "f": {
+       "lights": 1
+      }
+     },
+     "fx": [
+      "confetti",
+      "burst"
+     ],
+     "sfx": "ding",
+     "wait": 1.1,
+     "emote": {
+      "E": "😍"
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.15
+     }
+    },
+    {
+     "who": "B",
+     "say": "Canlıya baxın! Bəzəkli fikus!",
+     "tone": "[excited]",
+     "card": {
+      "type": "live",
+      "e": "🪴",
+      "views": [
+       3,
+       120000
+      ],
+      "bg": "#ffe5b4"
+     },
+     "wait": 0.3
+    },
+    {
+     "who": "H",
+     "say": "Rauf! Fikus neçəyədir?",
+     "tone": "[shouting]",
+     "set": {
+      "H": {
+       "fromX": 1300,
+       "x": 850,
+       "y": 1580,
+       "book": true,
+       "arm": 0.7
+      },
+      "E": {
+       "x": 1400
+      }
+     },
+     "delay": 0.25
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Sizdə yolka",
+   "quruldumu?"
+  ],
+  "say": "Sizdə yolka qurulub, yoxsa fikus? Şərhə yaz!",
+  "cast": [
+   "E",
+   "N",
+   "R"
+  ],
+  "pose": {
+   "E": {
+    "cool": true
+   },
+   "R": {
+    "mood": "shock"
+   }
+  },
+  "colors": [
+   "#14532d",
+   "#1b6b3a"
+  ]
+ },
+ "cover": {
+  "title": [
+   "YOLKA",
+   "BİZNESİ"
+  ],
+  "colors": [
+   "#14532d",
+   "#1b6b3a"
+  ],
+  "back": [
+   {
+    "t": "yolka",
+    "x": 540,
+    "y": 1560,
+    "s": 1.15,
+    "lights": 1
+   }
+  ],
+  "cast": [
+   {
+    "id": "E",
+    "x": 260,
+    "y": 1740,
+    "s": 1.08,
+    "arm": 0.9
+   },
+   {
+    "id": "R",
+    "x": 830,
+    "y": 1750,
+    "s": 1.08,
+    "mood": "shock",
+    "f": -1
+   }
+  ]
+ }
+}

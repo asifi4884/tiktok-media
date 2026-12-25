@@ -1,0 +1,414 @@
+{
+ "id": "20261226",
+ "title": "Toy dəftəri",
+ "hook": "Toyda 50 manat yazanda…",
+ "caption": "Zərfi sakitcə qoymaq olmur 💸 Sən neçə yazırsan? 👇 #bizimblok #azerbaycan #komediya #toy #kesfet",
+ "scenes": [
+  {
+   "bg": "hall",
+   "music": "toy",
+   "story": true,
+   "cast": {
+    "H": {
+     "x": 800,
+     "y": 1540,
+     "mic": true,
+     "arm": 0.3
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 790,
+     "y": 1600,
+     "w": 560,
+     "cloth": "#fff",
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Sakitcə qoyum, qaçım...",
+     "tone": "[whispering]",
+     "set": {
+      "R": {
+       "fromX": -220,
+       "x": 270,
+       "y": 1560,
+       "env": 1,
+       "arm": 0.8
+      }
+     },
+     "move": 0.9,
+     "delay": 0.75
+    },
+    {
+     "wait": 0.45,
+     "set": {
+      "R": {
+       "x": 170,
+       "env": 0,
+       "arm": 0.1,
+       "look": "L"
+      }
+     },
+     "props": {
+      "en": {
+       "t": "envelope",
+       "x": 600,
+       "y": 1345,
+       "front": true
+      }
+     },
+     "move": 0.4
+    },
+    {
+     "who": "H",
+     "say": "Rauf! Əlli manat!",
+     "tone": "[shouting]",
+     "set": {
+      "R": {
+       "mood": "shock",
+       "jump": 1
+      },
+      "H": {
+       "mood": "sly"
+      }
+     },
+     "fx": [
+      "shake",
+      "zoom",
+      "burst"
+     ],
+     "stamp": [
+      "RAUF!",
+      "50 MANAT!"
+     ],
+     "stampAt": 0.05,
+     "nocap": true,
+     "guests": "stare",
+     "cam": {
+      "on": "H",
+      "z": 1.5
+     },
+     "wait": 0.25
+    },
+    {
+     "who": "R",
+     "say": "Dayı, yavaş... Hamı baxır!",
+     "tone": "[whispering]",
+     "set": {
+      "R": {
+       "x": 290,
+       "look": "R",
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Eşitmədilər? Təkrar edim:",
+     "set": {
+      "H": {
+       "mood": "sly"
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Əlli!",
+     "tone": "[shouting]",
+     "fx": [
+      "shake",
+      "burst"
+     ],
+     "stamp": "ƏLLİ!",
+     "nocap": true,
+     "guests": "gasp",
+     "set": {
+      "R": {
+       "jump": 1
+      }
+     },
+     "wait": 0.35
+    }
+   ]
+  },
+  {
+   "bg": "hall",
+   "music": "sneak",
+   "cast": {
+    "H": {
+     "x": 790,
+     "y": 1540,
+     "book": true,
+     "arm": 0.85,
+     "mood": "angry"
+    },
+    "R": {
+     "x": 270,
+     "y": 1560,
+     "mood": "shock"
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 790,
+     "y": 1600,
+     "w": 560,
+     "cloth": "#fff",
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "İki min on dörd. Sənin toyun.",
+     "guests": "stare"
+    },
+    {
+     "who": "H",
+     "say": "Biz yüz yazmışıq!",
+     "tone": "[angry]",
+     "card": {
+      "type": "list",
+      "title": "RAUFUN TOYU, 2014",
+      "rows": [
+       [
+        "Əli müəllim",
+        "50 ₼"
+       ],
+       [
+        "Sevil xala",
+        "60 ₼"
+       ],
+       [
+        "HƏSƏN DAYI",
+        "100 ₼"
+       ],
+       [
+        "Vüqar (gəlmədi)",
+        "0 ₼"
+       ],
+       [
+        "Nailə bibi",
+        "40 ₼"
+       ]
+      ],
+      "mark": 2,
+      "step": 0.12
+     },
+     "wait": 0.5
+    },
+    {
+     "who": "R",
+     "say": "Dayı, mən cəmi üç boşqab yemişəm...",
+     "tone": "[nervous]",
+     "set": {
+      "R": {
+       "arm": 0.4
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Üç boşqab? Onu da yaz!",
+     "tone": "[excited]",
+     "fx": [
+      "zoom"
+     ],
+     "set": {
+      "H": {
+       "mood": "sly"
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Kalkulyator gətirin!",
+     "tone": "[shouting]",
+     "fx": [
+      "shake"
+     ],
+     "stamp": "KALKULYATOR!",
+     "nocap": true
+    },
+    {
+     "card": {
+      "type": "calc",
+      "steps": [
+       [
+        "Toy, 2014",
+        "100"
+       ],
+       [
+        "+ 3 boşqab plov",
+        "172"
+       ],
+       [
+        "+ mahnı sifarişi",
+        "217"
+       ],
+       [
+        "− bu günkü 50",
+        "167"
+       ],
+       [
+        "QALDI",
+        "167 ₼"
+       ]
+      ]
+     },
+     "wait": 3.2
+    },
+    {
+     "who": "H",
+     "say": "Qaldı yüz altmış yeddi manat!",
+     "guests": "gasp",
+     "set": {
+      "R": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "emote": {
+      "R": "💸"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "hall",
+   "music": "none",
+   "story": true,
+   "cast": {
+    "H": {
+     "x": 790,
+     "y": 1540,
+     "mic": true,
+     "mood": "ok"
+    },
+    "R": {
+     "x": 300,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 790,
+     "y": 1600,
+     "w": 560,
+     "cloth": "#fff",
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Onda... nisyə yazın.",
+     "tone": "[sad]",
+     "guests": "stare",
+     "wait": 0.45
+    },
+    {
+     "who": "H",
+     "say": "Rauf! Nisyə!",
+     "tone": "[shouting]",
+     "fx": [
+      "shake",
+      "burst",
+      "zoom"
+     ],
+     "cam": {
+      "on": "H",
+      "z": 1.5
+     },
+     "stamp": [
+      "RAUF!",
+      "NİSYƏ!"
+     ],
+     "nocap": true,
+     "guests": "gasp",
+     "set": {
+      "R": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "sfx": "drum",
+     "sfxAt": 0.9,
+     "wait": 0.3
+    },
+    {
+     "set": {
+      "R": {
+       "x": -260,
+       "look": "L"
+      }
+     },
+     "move": 0.5,
+     "wait": 0.55,
+     "emote": {
+      "H": "😎"
+     }
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Sən olsan,",
+   "neçə yazardın?"
+  ],
+  "say": "Sən olsan, neçə yazardın? Şərhə yaz, dəftərə salaq!",
+  "cast": [
+   "R",
+   "H"
+  ],
+  "pose": {
+   "H": {
+    "mood": "sly",
+    "book": true
+   },
+   "R": {
+    "mood": "shock"
+   }
+  },
+  "colors": [
+   "#5b1f3a",
+   "#6d2747"
+  ]
+ },
+ "cover": {
+  "title": [
+   "TOY",
+   "DƏFTƏRİ"
+  ],
+  "colors": [
+   "#7a2e4d",
+   "#8c3a5b"
+  ],
+  "cast": [
+   {
+    "id": "R",
+    "x": 280,
+    "y": 1740,
+    "s": 1.1,
+    "mood": "shock"
+   },
+   {
+    "id": "H",
+    "x": 770,
+    "y": 1750,
+    "s": 1.1,
+    "mood": "angry",
+    "arm": 0.85,
+    "book": true
+   }
+  ]
+ }
+}

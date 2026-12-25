@@ -25,12 +25,5 @@ else:
             open(f"blok/out/{l['id']}.mp3",'wb').write(base64.b64decode(d['audio_base64'])); R['lines'][l['id']]=d.get('alignment')
         else: R['lines'][l['id']]=d; print(l['id'],d)
     R['after']=credits()
-    try:
-        import whisper
-        w=whisper.load_model('medium'); R['heard']={}
-        for l in J['lines']:
-            p=f"blok/out/{l['id']}.mp3"
-            if os.path.exists(p): R['heard'][l['id']]=w.transcribe(p,language='az',fp16=False)['text']
-    except Exception as e: R['heard']=str(e)
 R['after']=credits()
 json.dump(R,open(f"blok/out/{J['name']}.json",'w'),ensure_ascii=False,indent=1); print(R['before'],R['after'])

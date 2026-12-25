@@ -1,0 +1,367 @@
+{
+ "id": "20261227",
+ "title": "Biz daha duraq",
+ "hook": "“Biz daha duraq” deyən qonaq…",
+ "caption": "“Biz daha duraq” = daha 7 saat 🚪 Sizdə rekord neçədir? 👇 #bizimblok #azerbaycan #komediya #qonaq #kesfet",
+ "scenes": [
+  {
+   "bg": "living",
+   "badge": "23:00",
+   "story": true,
+   "cast": {
+    "H": {
+     "x": 790,
+     "y": 1560
+    },
+    "N": {
+     "x": 270,
+     "y": 1560,
+     "plate": true,
+     "arm": 0.7
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 540,
+     "y": 1690,
+     "w": 560,
+     "cloth": "#fff",
+     "front": true
+    },
+    "s": {
+     "t": "samovar",
+     "x": 540,
+     "y": 1430,
+     "front": true,
+     "s": 0.8
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Di yaxşı, biz daha duraq.",
+     "set": {
+      "H": {
+       "arm": 0.5
+      }
+     }
+    },
+    {
+     "who": "N",
+     "say": "Hara? Çay təzə dəmlənib!",
+     "tone": "[excited]",
+     "set": {
+      "N": {
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Yox, yox... Bir dənə içim, gedirəm."
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "badge": "00:30",
+   "cast": {
+    "H": {
+     "x": 800
+    },
+    "N": {
+     "x": 300
+    }
+   },
+   "beats": [
+    {
+     "card": {
+      "type": "clock",
+      "text": "00:30"
+     },
+     "wait": 1.0
+    },
+    {
+     "who": "N",
+     "say": "Qapıda söhbət olmaz, bir çay da iç!"
+    },
+    {
+     "who": "H",
+     "say": "Yox, tələsirəm! Hə, nə deyirdim...",
+     "set": {
+      "H": {
+       "arm": 0.6
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bg": "lift",
+   "badge": "02:00",
+   "music": "sneak",
+   "cast": {
+    "H": {
+     "x": 800,
+     "look": "R"
+    },
+    "R": {
+     "x": 360,
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "card": {
+      "type": "clock",
+      "text": "02:00",
+      "a": "#3a2f63",
+      "b": "#463a75"
+     },
+     "wait": 1.0
+    },
+    {
+     "who": "H",
+     "say": "Yaxşı, getdim. Hə, bir söz də deyim!",
+     "set": {
+      "H": {
+       "look": "L"
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Dayı, lifti buraxın... Mən işə gedirəm.",
+     "tone": "[tired]",
+     "set": {
+      "R": {
+       "arm": 0.4
+      }
+     },
+     "emote": {
+      "R": "🥱"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "night": 0.4,
+   "music": "calm",
+   "cast": {
+    "A": {
+     "x": 320,
+     "tray": true,
+     "arm": 0.8,
+     "mood": "sleep"
+    },
+    "H": {
+     "x": 800,
+     "arm": 0.7
+    }
+   },
+   "beats": [
+    {
+     "card": {
+      "type": "clock",
+      "text": "04:00",
+      "a": "#1b2350",
+      "b": "#222b60"
+     },
+     "wait": 1.0
+    },
+    {
+     "wait": 1.1,
+     "set": {
+      "A": {
+       "mood": "sleep",
+       "rot": -4
+      }
+     },
+     "sfx": "snore",
+     "cam": {
+      "on": "A",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "A",
+     "say": "Buyurun... yenə çay...",
+     "tone": "[sleepy]",
+     "set": {
+      "A": {
+       "mood": "ok",
+       "rot": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "story": true,
+   "music": "play",
+   "cast": {
+    "N": {
+     "x": 250
+    },
+    "H": {
+     "x": 600
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 930,
+     "y": 1500,
+     "n": "13",
+     "c": "#3a6ea5"
+    }
+   },
+   "beats": [
+    {
+     "card": {
+      "type": "clock",
+      "text": "06:00",
+      "a": "#f3722c",
+      "b": "#f8854a"
+     },
+     "wait": 1.2,
+     "sfx": "rooster",
+     "sfxAt": 0.45
+    },
+    {
+     "who": "N",
+     "say": "Elə qal, səhər yeməyi də ye!",
+     "tone": "[happy]"
+    },
+    {
+     "who": "H",
+     "say": "Yox! Yol uzaqdır, tələsirəm.",
+     "set": {
+      "H": {
+       "arm": 0.5
+      }
+     }
+    },
+    {
+     "wait": 0.75,
+     "quiet": true,
+     "set": {
+      "H": {
+       "x": 860,
+       "look": "R"
+      }
+     },
+     "props": {
+      "d": {
+       "open": 1
+      }
+     },
+     "sfx": "door",
+     "move": 0.6
+    },
+    {
+     "wait": 0.7,
+     "quiet": true,
+     "set": {
+      "H": null
+     },
+     "props": {
+      "d": {
+       "open": 0
+      }
+     },
+     "sfx": "slam",
+     "move": 0.25,
+     "stamp": "QONŞUDUR!"
+    },
+    {
+     "who": "R",
+     "say": "Üç addım. Yeddi saat.",
+     "tone": "[deadpan]",
+     "set": {
+      "R": {
+       "fromX": -200,
+       "x": 600,
+       "mood": "tired"
+      }
+     },
+     "delay": 0.35,
+     "quiet": true,
+     "wait": 0.3
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Sizdə rekord",
+   "neçə saatdır?"
+  ],
+  "say": "Sizdə qapı ağzı rekordu neçə saatdır? Şərhə yaz!",
+  "cast": [
+   "N",
+   "H",
+   "R"
+  ],
+  "pose": {
+   "N": {
+    "plate": true
+   },
+   "R": {
+    "mood": "tired"
+   }
+  },
+  "colors": [
+   "#0f4c5c",
+   "#165a6b"
+  ]
+ },
+ "cover": {
+  "title": [
+   "BİZ DAHA",
+   "DURAQ"
+  ],
+  "colors": [
+   "#0f4c5c",
+   "#165a6b"
+  ],
+  "back": [
+   {
+    "t": "door",
+    "x": 860,
+    "y": 1660,
+    "s": 0.95,
+    "n": "13",
+    "c": "#3a6ea5"
+   }
+  ],
+  "cast": [
+   {
+    "id": "N",
+    "x": 230,
+    "y": 1700,
+    "s": 1.05,
+    "arm": 1,
+    "plate": true
+   },
+   {
+    "id": "A",
+    "x": 540,
+    "y": 1640,
+    "s": 0.95,
+    "arm": 0.9,
+    "tray": true
+   },
+   {
+    "id": "H",
+    "x": 830,
+    "y": 1740,
+    "s": 1.02,
+    "arm": 0.6
+   }
+  ]
+ }
+}

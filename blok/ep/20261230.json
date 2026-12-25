@@ -1,0 +1,400 @@
+{
+ "id": "20261230",
+ "title": "Üç şey al, gəl",
+ "hook": "“Cəmi üç şey” deyəndə…",
+ "caption": "Cəmi üç şey idi, siyahı 47 oldu 🛒 Sən marketdə nəyi unudursan? 👇 #bizimblok #azerbaycan #komediya #bazarliq #kesfet",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "story": true,
+   "cast": {
+    "N": {
+     "x": 280,
+     "y": 1550
+    },
+    "R": {
+     "x": 800,
+     "y": 1550
+    }
+   },
+   "beats": [
+    {
+     "who": "N",
+     "say": "Rauf, cəmi üç şey al, gəl!",
+     "tone": "[cheerful]"
+    },
+    {
+     "who": "N",
+     "say": "Noxud, kartof, yumurta.",
+     "props": {
+      "a": {
+       "e": "🫛",
+       "x": 440,
+       "y": 1130
+      },
+      "b": {
+       "e": "🥔",
+       "x": 570,
+       "y": 1130
+      },
+      "c": {
+       "e": "🥚",
+       "x": 700,
+       "y": 1130
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Oldu, nənə! Beş dəqiqəyə!",
+     "tone": "[confident]",
+     "set": {
+      "R": {
+       "arm": 0.6
+      }
+     }
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "music": "play",
+   "cast": {
+    "R": {
+     "x": 330,
+     "y": 1540
+    }
+   },
+   "beats": [
+    {
+     "set": {
+      "R": {
+       "x": 480,
+       "arm": 0.75,
+       "hold": "📱"
+      }
+     },
+     "wait": 0.55,
+     "sfx": "ring"
+    },
+    {
+     "who": "N",
+     "say": "Bir də soğan!",
+     "off": true,
+     "emote": {
+      "R": "🧅"
+     },
+     "sfx": "ring",
+     "delay": 0.35
+    },
+    {
+     "who": "N",
+     "say": "Bir də mayonez!",
+     "off": true,
+     "emote": {
+      "R": "😐"
+     }
+    },
+    {
+     "who": "N",
+     "say": "Bir də... yaz, uzundur.",
+     "off": true,
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "emote": {
+      "R": "😨"
+     }
+    },
+    {
+     "card": {
+      "type": "list",
+      "title": "NƏNƏNİN SİYAHISI",
+      "scroll": 1,
+      "count": [
+       3,
+       47
+      ],
+      "rows": [
+       [
+        "Noxud",
+        "1"
+       ],
+       [
+        "Kartof",
+        "5 kq"
+       ],
+       [
+        "Yumurta",
+        "60"
+       ],
+       [
+        "Soğan",
+        "10 kq"
+       ],
+       [
+        "Mayonez",
+        "8"
+       ],
+       [
+        "Xiyar",
+        "4 kq"
+       ],
+       [
+        "Kök",
+        "3 kq"
+       ],
+       [
+        "Toyuq",
+        "4"
+       ],
+       [
+        "Naringi",
+        "6 kq"
+       ],
+       [
+        "Qoz",
+        "2 kq"
+       ],
+       [
+        "Peçenye",
+        "1 qutu"
+       ],
+       [
+        "Boş qutu",
+        "5"
+       ],
+       [
+        "Paket",
+        "çoxlu"
+       ],
+       [
+        "Bir az da soğan",
+        "5 kq"
+       ]
+      ]
+     },
+     "wait": 2.6
+    }
+   ]
+  },
+  {
+   "bg": "market",
+   "music": "toy",
+   "story": true,
+   "cast": {
+    "R": {
+     "x": 250,
+     "y": 1560,
+     "arm": 0.5
+    }
+   },
+   "props": {
+    "ct": {
+     "t": "cart",
+     "x": 590,
+     "y": 1600,
+     "n": 2,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "props": {
+      "ct": {
+       "n": 20
+      }
+     },
+     "move": 1.5,
+     "wait": 1.5,
+     "sfx": [
+      "pop",
+      "cash"
+     ],
+     "cam": {
+      "wide": 1
+     }
+    },
+    {
+     "who": "R",
+     "say": "Qırx altı... qırx yeddi! Bitdi!",
+     "tone": "[exhausted]",
+     "set": {
+      "R": {
+       "jump": 1,
+       "mood": "tired"
+      }
+     },
+     "stamp": "47!",
+     "stampAt": 1.2,
+     "stampY": 1080
+    },
+    {
+     "who": "H",
+     "say": "Rauf! Mənim çörəyimi də götür!",
+     "tone": "[shouting]",
+     "set": {
+      "H": {
+       "fromX": 1300,
+       "x": 900,
+       "y": 1540
+      },
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "delay": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "music": "sneak",
+   "story": true,
+   "cast": {
+    "N": {
+     "x": 290,
+     "y": 1550
+    },
+    "R": {
+     "x": 800,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "b1": {
+     "t": "box",
+     "x": 520,
+     "y": 1620,
+     "s": 1.1,
+     "front": true
+    },
+    "b2": {
+     "t": "box",
+     "x": 700,
+     "y": 1650,
+     "s": 1.1,
+     "front": true
+    },
+    "b3": {
+     "t": "box",
+     "x": 610,
+     "y": 1470,
+     "s": 1.0,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Nənə... hamısı var.",
+     "tone": "[exhausted]"
+    },
+    {
+     "who": "N",
+     "say": "Afərin! Bəs noxud hanı?",
+     "wait": 0.45
+    },
+    {
+     "who": "R",
+     "say": "Noxud...",
+     "tone": "[whispering]",
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "fx": [
+      "zoom",
+      "burst"
+     ],
+     "quiet": true,
+     "sfx": "gasp",
+     "wait": 0.5
+    },
+    {
+     "who": "N",
+     "say": "Eybi yox, oğlum. Bir də get!",
+     "tone": "[sweet]"
+    },
+    {
+     "who": "N",
+     "say": "Cəmi üç şey!",
+     "tone": "[cheerful]",
+     "set": {
+      "R": {
+       "rot": 88,
+       "y": 1640,
+       "mood": "shock"
+      }
+     },
+     "sfx": "crash",
+     "sfxAt": 0.8,
+     "fx": [
+      "shake"
+     ],
+     "wait": 0.35
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Marketdə nəyi",
+   "unudursan?"
+  ],
+  "say": "Sən marketdə həmişə nəyi unudursan? Şərhə yaz!",
+  "cast": [
+   "N",
+   "R"
+  ],
+  "pose": {
+   "R": {
+    "mood": "shock"
+   }
+  },
+  "colors": [
+   "#3d5a80",
+   "#4a6a93"
+  ]
+ },
+ "cover": {
+  "title": [
+   "ÜÇ ŞEY",
+   "AL, GƏL"
+  ],
+  "colors": [
+   "#e07a5f",
+   "#e88d74"
+  ],
+  "cast": [
+   {
+    "id": "N",
+    "x": 260,
+    "y": 1700,
+    "s": 1.12,
+    "arm": 0.9
+   },
+   {
+    "id": "R",
+    "x": 850,
+    "y": 1700,
+    "s": 1.05,
+    "mood": "shock",
+    "f": -1
+   }
+  ],
+  "front": [
+   {
+    "t": "cart",
+    "x": 560,
+    "y": 1790,
+    "n": 20,
+    "s": 1.05
+   }
+  ]
+ }
+}

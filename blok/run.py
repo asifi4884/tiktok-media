@@ -17,8 +17,19 @@ else:
         b={'text':l['text'],'model_id':J['model'],'language_code':'az'}
         if l.get('settings'): b['voice_settings']=l['settings']
         d=call(f"/v1/text-to-speech/{l['voice']}/with-timestamps?output_format=mp3_44100_128",b)
+        if 'audio_base64' not in d and l['voice'] not in R.setdefault('added',{}):
+            print('direct use failed',d); R['added'][l['voice']]=call(f"/v1/voices/add/{l['owner']}/{l['voice']}",{'new_name':'Bizim Blok - '+l['vname'][:40]}); print(R['added'])
+            d=call(f"/v1/text-to-speech/{l['voice']}/with-timestamps?output_format=mp3_44100_128",b)
         if 'audio_base64' in d:
             open(f"blok/out/{l['id']}.mp3",'wb').write(base64.b64decode(d['audio_base64'])); R['lines'][l['id']]=d.get('alignment')
         else: R['lines'][l['id']]=d; print(l['id'],d)
+    R['after']=credits()
+    try:
+        from faster_whisper import WhisperModel
+        w=WhisperModel('medium',device='cpu',compute_type='int8'); R['heard']={}
+        for l in J['lines']:
+            p=f"blok/out/{l['id']}.mp3"
+            if os.path.exists(p): R['heard'][l['id']]=' '.join(x.text for x in w.transcribe(p,language='az')[0])
+    except Exception as e: R['heard']=str(e)
 R['after']=credits()
 json.dump(R,open(f"blok/out/{J['name']}.json",'w'),ensure_ascii=False,indent=1); print(R['before'],R['after'])

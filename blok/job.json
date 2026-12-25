@@ -1,18 +1,71 @@
 {
- "mode": "list",
- "name": "kids_list",
- "queries": [
-  "age=young&use_cases=characters_animation&search=child",
-  "search=child+girl",
-  "search=little+girl",
-  "search=little+boy",
-  "search=kid+boy",
-  "search=cute+kid",
-  "search=mischievous+kid",
-  "search=%C3%A7ocuk",
-  "search=%D1%80%D0%B5%D0%B1%D0%B5%D0%BD%D0%BE%D0%BA",
-  "search=u%C5%9Faq",
-  "search=toddler",
-  "search=child+cartoon"
+ "mode": "tts",
+ "name": "kids1",
+ "model": "eleven_v4",
+ "lines": [
+  {
+   "id": "kid_qiz1",
+   "who": "D",
+   "voice": "XJ2fW4ybq7HouelYYGcL",
+   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+   "vname": "Cherry Twinkle - Bubbly and Sweet",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  },
+  {
+   "id": "kid_qiz2",
+   "who": "D",
+   "voice": "aHC3XZOMg3HZuXVYK6hy",
+   "owner": "21e0c821f647fb7c8be1f31e8936e9f46f34c730bd9b1ef160b34ca173948a70",
+   "vname": "Yuna - Playful, Bright & Curious",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  },
+  {
+   "id": "kid_qiz3",
+   "who": "D",
+   "voice": "nUX4UWK0Tf1qh5zvFZWR",
+   "owner": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+   "vname": "Mini - Lively Cute Little female",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  },
+  {
+   "id": "kid_qiz4",
+   "who": "D",
+   "voice": "zndmYEEoWWxRYyEL2ZZY",
+   "owner": "ace5b63e457d2cdd2f9847c867fd5aefba4c68997be7b899534444d9a70331a1",
+   "vname": "Lumi - Funny and Playful",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  },
+  {
+   "id": "kid_oglan1",
+   "who": "D",
+   "voice": "XjGYkUkzth8BPs29fmcV",
+   "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
+   "vname": "Teddy Twinkle - Cute Cartoon",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  },
+  {
+   "id": "kid_oglan2",
+   "who": "D",
+   "voice": "loY1uopAz31XyhAEhNSa",
+   "owner": "edb29bf3ecacd3634096c4bc62c0537e04cbfb94cf27cd2babced5c1709800d6",
+   "vname": "Valf - Young, Playful & Sarcastic",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  },
+  {
+   "id": "kid_oglan3",
+   "who": "D",
+   "voice": "psk8YLODv4ETdKheNwwz",
+   "owner": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+   "vname": "Gappu – Kids Cartoon Character Voice",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  },
+  {
+   "id": "kid_oglan4",
+   "who": "D",
+   "voice": "5krdMTA5HonvWAlY2vSx",
+   "owner": "7398804d9eaf2f463899a907587c33a390591775784f87857b6d0e1e4e3e66f6",
+   "vname": "Bholu - Cute, Innocent Kids Character",
+   "text": "[sweet] Nənə, mən səni çox istəyirəm! Bir konfet də olar? [mischievous] Vazanı mən sındırmamışam! Pişik sındırıb! [giggles]"
+  }
  ]
 }

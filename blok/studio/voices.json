@@ -76,5 +76,17 @@
   "owner": "ae1edf84c95a2b8f2a8a7a116935b9570ebb58efb2d7aac69c47ebaf1404d72d",
   "name": "Vagif - Warm Azerbaijani Narrator",
   "speed": 1.08
+ },
+ "M": {
+  "voice": "ZC26Jx0Yyu7uwWHMnS6j",
+  "owner": "849cbd83ea9299a542f9246e64c6b9d1857465006eba2e78b51108d5b7b4c616",
+  "name": "Saleh Valehoğlu - Narration",
+  "speed": 1.06
+ },
+ "V": {
+  "voice": "TF7KyCMQ6527xmM5jUw4",
+  "owner": "02aa258e1ef886bb85341cca60e1607b1c46c91bd66be77ae8af189a1cbfedcf",
+  "name": "Azerin - Calm and Corporate",
+  "speed": 1.08
  }
 }

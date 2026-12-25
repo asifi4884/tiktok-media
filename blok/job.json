@@ -1,38 +1,55 @@
 {
  "mode": "tts",
- "name": "tags2",
+ "name": "gv1",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "vff530b9ebfc0",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[whispering] Oğlum, on ildir hər gecə belə olur!"
+   "id": "g_G0",
+   "who": "G",
+   "voice": "V6jwrhELTameIoMZ1qOx",
+   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
+   "vname": "Dede Hasan - Deep, Wise & Warm",
+   "text": "[calm] Gəldin, oğlum? Mən səni gözləyirdim."
+  },
+  {
+   "id": "g_G1",
+   "who": "G",
+   "voice": "V6jwrhELTameIoMZ1qOx",
+   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
+   "vname": "Dede Hasan - Deep, Wise & Warm",
+   "text": "[mysterious] Mən səni on ildir gözləyirəm, Rauf."
+  },
+  {
+   "id": "g_U0",
+   "who": "G",
+   "voice": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "owner": "6f7559f1882edb7bde3c8cf2c87ed5ee05c9fcd7dd3520d2cc0b56aa8916a31f",
+   "vname": "Arif - Azerbaijani Narrator",
+   "text": "[calm] Gəldin, oğlum? Mən səni gözləyirdim."
+  },
+  {
+   "id": "g_U1",
+   "who": "G",
+   "voice": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "owner": "6f7559f1882edb7bde3c8cf2c87ed5ee05c9fcd7dd3520d2cc0b56aa8916a31f",
+   "vname": "Arif - Azerbaijani Narrator",
+   "text": "[mysterious] Mən səni on ildir gözləyirəm, Rauf."
+  },
+  {
+   "id": "g_O0",
+   "who": "G",
+   "voice": "IVMbfLv3KqUc4qDj6Yif",
+   "owner": "6392e6029dbbab24098df3905fb122f070ad302957267b57628e652b02a0931c",
+   "vname": "Abbas - Engaging Delivery",
+   "text": "[calm] Gəldin, oğlum? Mən səni gözləyirdim."
+  },
+  {
+   "id": "g_O1",
+   "who": "G",
+   "voice": "IVMbfLv3KqUc4qDj6Yif",
+   "owner": "6392e6029dbbab24098df3905fb122f070ad302957267b57628e652b02a0931c",
+   "vname": "Abbas - Engaging Delivery",
+   "text": "[mysterious] Mən səni on ildir gözləyirəm, Rauf."
   }
- ],
- "also": [
-  "v0cd106a7ed93",
-  "vc19656b5cb36",
-  "v8fff764f4793",
-  "v7000bc81b3b2",
-  "v4e921534cc2e",
-  "v4f884510d198",
-  "v4136c797d268",
-  "v4699d16223bb",
-  "vff530b9ebfc0",
-  "v84d0d0b51516",
-  "v6b4dfcd45adb",
-  "v563159662118",
-  "v1acb8018d044",
-  "v1d778e160e2f",
-  "v27b5b40b5f9a",
-  "v2c4ce37612bb",
-  "vc8f9bd64f006",
-  "vac6a8c83a880",
-  "vfd08d03c43b6",
-  "vd7abe2a9db6a",
-  "v6d779deca54d"
  ]
 }

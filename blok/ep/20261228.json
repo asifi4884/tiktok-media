@@ -481,14 +481,97 @@
      "delay": 0.25
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {
+    "E": {
+     "x": 290,
+     "y": 1550
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 800,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "İyirmi yolka... on doqquz alıcı?",
+     "tone": "[confused]",
+     "emote": {
+      "E": "🧮"
+     },
+     "wait": 0.15
+    },
+    {
+     "wait": 0.9,
+     "quiet": true,
+     "sfx": "door",
+     "props": {
+      "d": {
+       "open": 1
+      },
+      "y": {
+       "t": "yolka",
+       "x": 800,
+       "y": 1495,
+       "s": 0.62,
+       "lights": 1
+      }
+     },
+     "set": {
+      "E": {
+       "mood": "shock",
+       "look": "R"
+      }
+     }
+    },
+    {
+     "who": "E",
+     "say": "O mənim yolkamdır!",
+     "tone": "[shouting]",
+     "set": {
+      "E": {
+       "x": 400,
+       "arm": 0.9,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "wait": 0.9,
+     "quiet": true,
+     "sfx": "slam",
+     "fx": [
+      "shake"
+     ],
+     "props": {
+      "d": {
+       "open": 0
+      },
+      "y": {
+       "y": 3200
+      }
+     }
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "Sizdə yolka",
-   "quruldumu?"
+   "Yolkanı kim",
+   "götürüb?"
   ],
-  "say": "Sizdə yolka qurulub, yoxsa fikus? Şərhə yaz!",
+  "say": "İyirminci yolkanı kim götürüb? Fikrini yaz, davamı sabah!",
   "cast": [
    "E",
    "N",
@@ -505,7 +588,8 @@
   "colors": [
    "#14532d",
    "#1b6b3a"
-  ]
+  ],
+  "cta": "Davamı sabah 21:00"
  },
  "cover": {
   "title": [

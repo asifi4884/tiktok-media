@@ -408,14 +408,105 @@
      "wait": 0.25
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {
+    "R": {
+     "x": 210,
+     "y": 1560,
+     "santa": 1
+    },
+    "H": {
+     "x": 480,
+     "y": 1560,
+     "santa": 1
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 800,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Biz dörd Şaxta baba idik, düzdür?",
+     "tone": "[whispering]"
+    },
+    {
+     "who": "H",
+     "say": "Dörd. Dəftərə yazmışam.",
+     "tone": "[confident]",
+     "wait": 0.15
+    },
+    {
+     "wait": 1.6,
+     "quiet": true,
+     "sfx": "steps",
+     "set": {
+      "G": {
+       "fromX": 1300,
+       "x": 830,
+       "y": 1510,
+       "santa": 1,
+       "z": 1400
+      },
+      "R": {
+       "mood": "shock"
+      },
+      "H": {
+       "mood": "shock",
+       "look": "R"
+      }
+     },
+     "move": 1.1,
+     "props": {
+      "d": {
+       "open": 1
+      }
+     },
+     "stamp": "BEŞİNCİ?!",
+     "stampAt": 0.8,
+     "stampY": 330
+    },
+    {
+     "who": "R",
+     "say": "Bəs bu kimdir?!",
+     "tone": "[shouting]",
+     "set": {
+      "G": null,
+      "R": {
+       "jump": 1
+      }
+     },
+     "props": {
+      "d": {
+       "open": 0
+      }
+     },
+     "sfx": "slam",
+     "fx": [
+      "shake"
+     ],
+     "wait": 0.2
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "Sizdə Şaxta baba",
-   "kim olur?"
+   "5-ci Şaxta baba",
+   "kimdir?"
   ],
-  "say": "Sizin evdə Şaxta baba kim olur? Şərhə yaz!",
+  "say": "Beşinci Şaxta baba kimdir? Fikrini yaz, davamı sabah!",
   "cast": [
    "E",
    "R",
@@ -435,7 +526,8 @@
   "colors": [
    "#8c1c2b",
    "#a12435"
-  ]
+  ],
+  "cta": "Davamı sabah 12:00"
  },
  "cover": {
   "title": [

@@ -596,15 +596,98 @@
      }
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {
+    "R": {
+     "x": 290,
+     "y": 1560,
+     "hold": "🗝️",
+     "arm": 0.7,
+     "hat": "party"
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 800,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Yeni ildə köhnə sirr qalmasın!",
+     "tone": "[whispering]",
+     "wait": 0.2
+    },
+    {
+     "wait": 1.3,
+     "quiet": true,
+     "sfx": "door",
+     "props": {
+      "d": {
+       "open": 1
+      }
+     },
+     "set": {
+      "R": {
+       "mood": "shock"
+      },
+      "G": {
+       "x": 815,
+       "y": 1500,
+       "s": 0.9,
+       "z": 1400
+      }
+     },
+     "cam": {
+      "on": "G",
+      "z": 1.25
+     }
+    },
+    {
+     "who": "G",
+     "say": "Nəhayət, gəldin, Rauf...",
+     "tone": "[calm]",
+     "cam": {
+      "on": "G",
+      "z": 1.4
+     },
+     "quiet": true,
+     "wait": 0.3
+    },
+    {
+     "who": "R",
+     "say": "Siz?!",
+     "tone": "[shouting]",
+     "fx": [
+      "zoom"
+     ],
+     "set": {
+      "R": {
+       "jump": 1
+      }
+     },
+     "sfx": "boom",
+     "wait": 0.25
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "Yeni iliniz",
-   "mübarək!"
+   "Yeni iliniz mübarək!",
+   "Bəs o kimdir?"
   ],
-  "say": "Bizim Blokdan hamınıza yeni iliniz mübarək! Sizdə olivye neçə gün yeyilir?",
-  "cta": "Olivye neçə gün? 👇",
+  "say": "Yeni iliniz mübarək! Bəs o kimdir? Davamı sabah!",
+  "cta": "Davamı 1 yanvar 21:00",
   "cast": [
    "B",
    "H",

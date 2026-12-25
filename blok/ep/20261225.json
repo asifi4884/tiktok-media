@@ -239,15 +239,85 @@
      "wait": 0.35
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {},
+   "props": {},
+   "beats": [
+    {
+     "who": "D",
+     "say": "Bu blokda cəmi on altı mənzil var.",
+     "tone": "[mysterious]",
+     "wait": 0.2
+    },
+    {
+     "who": "D",
+     "say": "Bəs on yeddinci qapı haradandır?",
+     "tone": "[mysterious]",
+     "props": {
+      "d": {
+       "t": "door",
+       "x": 800,
+       "y": 1500,
+       "n": "17",
+       "c": "#3f6d4e"
+      }
+     },
+     "sfx": "boom",
+     "fx": [
+      "shake"
+     ],
+     "nocap": false,
+     "wait": 0.2
+    },
+    {
+     "who": "R",
+     "say": "Mən bu qapını ilk dəfə görürəm...",
+     "tone": "[whispering]",
+     "set": {
+      "R": {
+       "fromX": -250,
+       "x": 300,
+       "y": 1560,
+       "bread": 1,
+       "mood": "shock"
+      }
+     },
+     "delay": 0.5
+    },
+    {
+     "wait": 1.1,
+     "quiet": true,
+     "sfx": "knock",
+     "fx": [
+      "shake"
+     ],
+     "props": {
+      "d": {
+       "wob": 1
+      }
+     },
+     "set": {
+      "R": {
+       "jump": 1
+      }
+     },
+     "stamp": "İÇƏRİDƏN DÖYÜRLƏR!"
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "1-ci seriya kimin",
-   "başına gəlsin?"
+   "17-ci qapıda",
+   "kim yaşayır?"
   ],
-  "cta": "Adını şərhə yaz 👇",
-  "say": "Birinci seriya kimin başına gəlsin? Adını şərhə yaz!",
+  "cta": "Davamı sabah 21:00",
+  "say": "On yeddinci qapıda kim yaşayır? Fikrini yaz, davamı sabah!",
   "cast": [
    "B",
    "H",

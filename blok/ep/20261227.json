@@ -463,14 +463,108 @@
      "wait": 0.3
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {
+    "R": {
+     "x": 300,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 800,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    },
+    "p": {
+     "t": "plov",
+     "x": 640,
+     "y": 1590,
+     "front": true,
+     "s": 0.8
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Bu yemək burada nə gəzir?",
+     "tone": "[confused]",
+     "wait": 0.2
+    },
+    {
+     "wait": 0.8,
+     "quiet": true,
+     "sfx": "door",
+     "card": {
+      "type": "text",
+      "text": "...",
+      "a": "#0b1238",
+      "b": "#0b1238"
+     }
+    },
+    {
+     "who": "R",
+     "say": "Boşqab bomboşdur!",
+     "tone": "[shocked]",
+     "props": {
+      "p": {
+       "t": "bowl",
+       "x": 640,
+       "y": 1590,
+       "s": 0.01
+      },
+      "q": {
+       "e": "🍽️",
+       "x": 640,
+       "y": 1580,
+       "front": true
+      }
+     },
+     "set": {
+      "R": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "fx": [
+      "zoom"
+     ],
+     "sfx": "gasp"
+    },
+    {
+     "who": "N",
+     "say": "Oğlum, on ildir hər gecə yeyilir...",
+     "tone": "[whispering]",
+     "set": {
+      "N": {
+       "fromX": -250,
+       "x": 170,
+       "y": 1580
+      },
+      "R": {
+       "x": 460
+      }
+     },
+     "quiet": true,
+     "wait": 0.35
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "Sizdə rekord",
-   "neçə saatdır?"
+   "Yeməyi kim",
+   "yeyir?"
   ],
-  "say": "Sizdə qapı ağzı rekordu neçə saatdır? Şərhə yaz!",
+  "say": "Hər gecə yeməyi kim yeyir? Fikrini yaz, davamı sabah!",
   "cast": [
    "N",
    "H",
@@ -487,7 +581,8 @@
   "colors": [
    "#0f4c5c",
    "#165a6b"
-  ]
+  ],
+  "cta": "Davamı sabah 21:00"
  },
  "cover": {
   "title": [

@@ -511,14 +511,101 @@
      }
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {
+    "R": {
+     "x": 300,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 800,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Yüz altmış yeddi manat borc...",
+     "tone": "[exhausted]",
+     "wait": 0.2
+    },
+    {
+     "wait": 0.9,
+     "quiet": true,
+     "sfx": "whoosh",
+     "props": {
+      "z": {
+       "t": "envelope",
+       "x": 640,
+       "y": 1570,
+       "front": true,
+       "fall": 1
+      }
+     },
+     "set": {
+      "R": {
+       "mood": "shock",
+       "look": "R"
+      }
+     },
+     "emote": {
+      "R": "✉️"
+     }
+    },
+    {
+     "who": "R",
+     "say": "“Rauf, sənin borcun yoxdur.”",
+     "tone": "[whispering]",
+     "set": {
+      "R": {
+       "hold": "✉️",
+       "arm": 0.6
+      }
+     },
+     "props": {
+      "z": {
+       "y": 2400
+      }
+     },
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     },
+     "quiet": true,
+     "wait": 0.4
+    },
+    {
+     "who": "R",
+     "say": "Bunu mənə kim yazıb?!",
+     "tone": "[shocked]",
+     "props": {
+      "d": {
+       "wob": 1
+      }
+     },
+     "sfx": "knock",
+     "wait": 0.2
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "Sən olsan,",
-   "neçə yazardın?"
+   "Məktubu kim",
+   "yazıb?"
   ],
-  "say": "Sən olsan, neçə yazardın? Şərhə yaz, dəftərə salaq!",
+  "say": "On yeddinci qapıdan məktubu kim yazıb? Fikrini yaz, davamı sabah!",
   "cast": [
    "R",
    "H"
@@ -535,7 +622,8 @@
   "colors": [
    "#5b1f3a",
    "#6d2747"
-  ]
+  ],
+  "cta": "Davamı sabah 21:00"
  },
  "cover": {
   "title": [

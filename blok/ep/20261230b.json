@@ -429,14 +429,80 @@
      "wait": 0.5
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "office",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {
+    "V": {
+     "x": 790,
+     "y": 1560,
+     "hold": "✉️",
+     "arm": 0.6
+    },
+    "R": {
+     "x": 290,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {},
+   "beats": [
+    {
+     "who": "V",
+     "say": "Rauf, sənə zərf gəlib!",
+     "tone": "[whispering]",
+     "emote": {
+      "V": "🤫"
+     }
+    },
+    {
+     "who": "R",
+     "say": "“Bu gün açarı tapacaqsan.”",
+     "tone": "[whispering]",
+     "set": {
+      "R": {
+       "hold": "✉️",
+       "arm": 0.6,
+       "mood": "shock"
+      },
+      "V": {
+       "hold": null
+      }
+     },
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     },
+     "quiet": true,
+     "wait": 0.3
+    },
+    {
+     "who": "V",
+     "say": "İmza yoxdur... “on yeddi” yazılıb!",
+     "tone": "[shocked]",
+     "set": {
+      "V": {
+       "mood": "shock"
+      }
+     },
+     "fx": [
+      "zoom"
+     ],
+     "sfx": "boom",
+     "wait": 0.2
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "Bu gün neçədə",
-   "çıxırsan?"
+   "Zərfi kim",
+   "göndərib?"
   ],
-  "say": "Bu gün sən işdən neçədə çıxırsan? Şərhə yaz!",
+  "say": "Zərfi kim göndərib? Davamı bu axşam!",
   "cast": [
    "V",
    "R"
@@ -449,7 +515,8 @@
   "colors": [
    "#2f6690",
    "#3a7ca5"
-  ]
+  ],
+  "cta": "Davamı bu axşam 21:00"
  },
  "cover": {
   "title": [

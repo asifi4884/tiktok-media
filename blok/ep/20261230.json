@@ -498,14 +498,100 @@
      "wait": 0.4
     }
    ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.38,
+   "cast": {
+    "R": {
+     "x": 300,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 800,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    },
+    "b": {
+     "t": "box",
+     "x": 560,
+     "y": 1600,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Bu qutunu mən almamışam...",
+     "tone": "[confused]"
+    },
+    {
+     "wait": 1.0,
+     "quiet": true,
+     "sfx": "ding",
+     "fx": [
+      "burst"
+     ],
+     "props": {
+      "b": {
+       "y": 2400
+      }
+     },
+     "set": {
+      "R": {
+       "hold": "🗝️",
+       "arm": 0.8,
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Açar! On yeddinci qapının açarı!",
+     "tone": "[shouting]",
+     "fx": [
+      "zoom"
+     ],
+     "set": {
+      "R": {
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Rauf, o qapıya yaxınlaşma!",
+     "tone": "[whispering]",
+     "set": {
+      "H": {
+       "fromX": -280,
+       "x": 170,
+       "y": 1580,
+       "mood": "shock"
+      },
+      "R": {
+       "x": 520
+      }
+     },
+     "quiet": true,
+     "wait": 0.4
+    }
+   ]
   }
  ],
  "end": {
   "ask": [
-   "Marketdə nəyi",
-   "unudursan?"
+   "Həsən dayı",
+   "nəyi gizlədir?"
   ],
-  "say": "Sən marketdə həmişə nəyi unudursan? Şərhə yaz!",
+  "say": "Həsən dayı bizdən nəyi gizlədir? Fikrini yaz, davamı sabah!",
   "cast": [
    "N",
    "R"
@@ -518,7 +604,8 @@
   "colors": [
    "#3d5a80",
    "#4a6a93"
-  ]
+  ],
+  "cta": "Davamı sabah 14:00"
  },
  "cover": {
   "title": [

@@ -11,6 +11,9 @@ python3 blok/studio/make.py render blok/ep/X.json     # full.mp4, story.mp4, cov
 ```
 Needs: ffmpeg, numpy, scipy, playwright+chromium, fonts Montserrat and Noto Color Emoji. Voices are cached by voice+text, so changing pictures costs nothing. `blok/out/heard_*.json` = what a speech recogniser heard (it misreads Azerbaijani often: only a totally different sentence is a problem).
 
+## Pronunciation
+`pronounce.json` holds spellings that make the voice say a word correctly (`ver` -> `vér`, `noxud` -> with a Cyrillic х); the screen keeps the normal spelling. After the voices arrive run `make.py pron <ep>` (pip: praat-parselmouth): it measures whether an x contains "s" ("ks") and whether "ver" became "vər". For a suspicious word also read `heard_*.json`; add or adjust a rule (x -> Cyrillic х usually cures "ks", e -> é cures an open "ə"), then `job` again: only changed lines are remade. Prefer words with a simple sound; avoid rare words with x, ğ, q next to each other.
+
 ## Characters
 H Həsən dayı (writes everyone's debts in his ledger, stingy, secretly kind) · N Gülsüm nənə (feeds everyone, plov, never accepts "doydum") · B Qurban baba (her husband, always live-streaming, glasses on his forehead) · A Aysel (Elvin's wife, student + young bride) · E Elvin (N+B's grandson, "businessman", always borrowing, brings "əhval-ruhiyyə" instead of gifts) · R Rauf (kind neighbour, everything happens to him) · K Nihad (Rauf's nephew, school leaver, moves in on 28 Jan) · extras U usta, S satıcı, C kuryer, T müəllim, O qonşu · D narrator (end question only).
 Running gags: 1 stəkan duz (2019) never returned; Rauf always pays; the orange cat; "Canlıya çıxıram!"; "Sonra verərəm".

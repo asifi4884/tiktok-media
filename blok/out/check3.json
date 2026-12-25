@@ -1,0 +1,47 @@
+{
+ "before": {
+  "tier": "starter",
+  "character_count": 34801,
+  "character_limit": 40000,
+  "voice_slots_used": 0,
+  "voice_limit": 10,
+  "ERR": null,
+  "msg": null
+ },
+ "lines": {},
+ "after": {
+  "tier": "starter",
+  "character_count": 34801,
+  "character_limit": 40000,
+  "voice_slots_used": 0,
+  "voice_limit": 10,
+  "ERR": null,
+  "msg": null
+ },
+ "heard": {
+  "h1": " hamınız bu deftərdəsiniz.",
+  "n1": " Yeah, bala! Arıqlamışsın!",
+  "r1": " Nənə, doydum.",
+  "b1": " Bizim vaxtımızda telefon yox idi.",
+  "b2": " Canlıya qoşulun!",
+  "n2": " Gəlin, çay!",
+  "a1": " İmtihandayım, çay da gəlir.",
+  "e1": " Milyonluq layhem var!",
+  "e2": "ok",
+  "q1": " Röv, teftəş!",
+  "q2": " Röv, ye!",
+  "q3": " Röv, canlıya gir!",
+  "q4": " Rəluf, borç ver!",
+  "r2": " Mən çörək almaya çıxmışdım.",
+  "h2": " Rauf, bura gəl!",
+  "r3": " Yenəman!",
+  "d0": " Bizim blok burada sakit günü olmur.",
+  "d1": " Həsəm dayı, hər şey yazan qonşu.",
+  "d2": " Gülsüm nənə, elvinin nənəsi hamını yedizdirir.",
+  "d3": " Qurbam Baba, Elvinin babası gizli TikToker",
+  "d4": " Aysel, elvinin həyat yoldaşı. Həm tələbə, həm gəlin.",
+  "d5": " Elvin, Ayselin Əri, Biznesmen Hələlik",
+  "d6": " Rauf, hər şey onun başına gənir.",
+  "d7": " Birinci seriə kimin başına gəlsin? Adını şərhə yaz."
+ }
+}

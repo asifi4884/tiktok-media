@@ -525,7 +525,8 @@
        "x": 800,
        "y": 1495,
        "s": 0.62,
-       "lights": 1
+       "lights": 1,
+       "front": true
       }
      },
      "set": {

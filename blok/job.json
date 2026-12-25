@@ -1,199 +1,55 @@
 {
- "mode": "check",
- "name": "check3",
+ "mode": "tts",
+ "name": "old1",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "h1",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Hamınız bu dəftərdəsiniz!"
+   "id": "nA",
+   "who": "nA",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[warmly] Ye, bala, arıqlamısan! Doydum nədir?"
   },
   {
-   "id": "n1",
-   "who": "N",
-   "voice": "5Sv4oz4UmgctrUXTqWne",
-   "owner": "b845888c8594d8eeb433c9c06c44fac9a190baef6b0642ac494a35eadc6044fc",
-   "vname": "Ayla - Warm & Reassuring Storyteller",
-   "text": "[warmly] Ye, bala, arıqlamısan!"
+   "id": "nB",
+   "who": "nB",
+   "voice": "DCOSBwCoQcrLth8OVv5v",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "vname": "Jahanara - Crafty and Wry",
+   "text": "[warmly] Ye, bala, arıqlamısan! Doydum nədir?"
   },
   {
-   "id": "r1",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[exhausted] Nənə, doydum..."
+   "id": "nC",
+   "who": "nC",
+   "voice": "xIzR6egd3S3LJZbVW0c1",
+   "owner": "a94a9f377c73aede55c18062ec4a353157e2898a7f0dcb96bbb492b6084a0e87",
+   "vname": "Nana Margaret - Little Old Lady",
+   "text": "[warmly] Ye, bala, arıqlamısan! Doydum nədir?"
   },
   {
-   "id": "b1",
-   "who": "B",
-   "voice": "V6jwrhELTameIoMZ1qOx",
-   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
-   "vname": "Dede Hasan - Deep, Wise & Warm",
-   "text": "[grumpy] Bizim vaxtımızda telefon yox idi!"
+   "id": "bA",
+   "who": "bA",
+   "voice": "MKlLqCItoCkvdhrxgtLv",
+   "owner": "675db5c1a341e2f820aefb00825680aa042d958a4a3aef3200735c799210dcb4",
+   "vname": "Grampa Werthers - Old & Cranky",
+   "text": "[grumpy] Bizim vaxtımızda telefon yox idi! [excited] Canlıya qoşulun!"
   },
   {
-   "id": "b2",
-   "who": "B",
-   "voice": "V6jwrhELTameIoMZ1qOx",
-   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
-   "vname": "Dede Hasan - Deep, Wise & Warm",
-   "text": "[excited] Canlıya qoşulun!"
+   "id": "bB",
+   "who": "bB",
+   "voice": "s2wvuS7SwITYg8dqsJdn",
+   "owner": "1d5b0cb61fcc82713d3dbb154ae7cd4c735b48bc808b4a56af088f499d2261b3",
+   "vname": "Antonio - Grumpy Grandpa",
+   "text": "[grumpy] Bizim vaxtımızda telefon yox idi! [excited] Canlıya qoşulun!"
   },
   {
-   "id": "n2",
-   "who": "N",
-   "voice": "5Sv4oz4UmgctrUXTqWne",
-   "owner": "b845888c8594d8eeb433c9c06c44fac9a190baef6b0642ac494a35eadc6044fc",
-   "vname": "Ayla - Warm & Reassuring Storyteller",
-   "text": "[calling out] Gəlin, çay!"
-  },
-  {
-   "id": "a1",
-   "who": "A",
-   "voice": "BSUWh3WMOo1ZcNYKH87p",
-   "owner": "2244e886623698c0d93531092b60fd9053434c3eda06c25916081f73a9b8d272",
-   "vname": "Leyla - Casual",
-   "text": "[panicking] İmtahandayam... çay da gəlir!"
-  },
-  {
-   "id": "e1",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[confident] Milyonluq layihəm var!"
-  },
-  {
-   "id": "e2",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[whispering] Rauf, beş manat ver də..."
-  },
-  {
-   "id": "q1",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "Rauf, dəftər!"
-  },
-  {
-   "id": "q2",
-   "who": "N",
-   "voice": "5Sv4oz4UmgctrUXTqWne",
-   "owner": "b845888c8594d8eeb433c9c06c44fac9a190baef6b0642ac494a35eadc6044fc",
-   "vname": "Ayla - Warm & Reassuring Storyteller",
-   "text": "Rauf, ye!"
-  },
-  {
-   "id": "q3",
-   "who": "B",
-   "voice": "V6jwrhELTameIoMZ1qOx",
-   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
-   "vname": "Dede Hasan - Deep, Wise & Warm",
-   "text": "Rauf, canlıya gir!"
-  },
-  {
-   "id": "q4",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Rauf, borc ver!"
-  },
-  {
-   "id": "r2",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[sad] Mən çörək almağa çıxmışdım..."
-  },
-  {
-   "id": "h2",
-   "who": "H",
-   "voice": "cRLl2R4P8bz5mqReHveQ",
-   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
-   "vname": "Tural Tahirli - Azerbaijani Narrator",
-   "text": "[shouting] Rauf! Bura gəl!"
-  },
-  {
-   "id": "r3",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[shocked] Yenə mən?!"
-  },
-  {
-   "id": "d0",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Bizim Blok! Burada sakit gün olmur."
-  },
-  {
-   "id": "d1",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Həsən dayı. Hər şeyi yazan qonşu."
-  },
-  {
-   "id": "d2",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Gülsüm nənə. Elvinin nənəsi, hamını yedizdirir."
-  },
-  {
-   "id": "d3",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Qurban baba. Elvinin babası, gizli tiktoker."
-  },
-  {
-   "id": "d4",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Aysel. Elvinin həyat yoldaşı. Həm tələbə, həm gəlin."
-  },
-  {
-   "id": "d5",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Elvin. Ayselin əri. Biznesmen... hələlik."
-  },
-  {
-   "id": "d6",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Rauf. Hər şey onun başına gəlir."
-  },
-  {
-   "id": "d7",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Birinci seriya kimin başına gəlsin? Adını şərhə yaz!"
+   "id": "bC",
+   "who": "bC",
+   "voice": "w1rsvPqUG3rlqfR8qlTU",
+   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
+   "vname": "Lalo - Husky Grandpa Character",
+   "text": "[grumpy] Bizim vaxtımızda telefon yox idi! [excited] Canlıya qoşulun!"
   }
  ]
 }

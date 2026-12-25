@@ -1,0 +1,15 @@
+name: ElevenLabs credits
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read subscription
+        env: { KEY: '${{ secrets.ELEVENLABS_KEY }}' }
+        run: |
+          curl -s -H "xi-api-key: $KEY" https://api.elevenlabs.io/v1/user/subscription | python3 -c "
+          import json,sys,datetime
+          d=json.load(sys.stdin)
+          if 'character_count' not in d: print('ERROR', json.dumps(d)[:300]); sys.exit(1)
+          used,lim=d['character_count'],d['character_limit']; reset=d.get('next_character_count_reset_unix')
+          print(f'CREDITS used={used} limit={lim} left={lim-used} reset={datetime.datetime.utcfromtimestamp(reset).isoformat() if reset else None}')"

@@ -26,15 +26,16 @@
    },
    "beats": [
     {
-     "wait": 0.75,
      "title": {
       "t": "KAMİL MÜƏLLİM",
       "sub": "Raufun müdiri",
       "c": "#4a5568",
-      "y": 330,
-      "d": 0.95
+      "y": 330
      },
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "nocap": true,
+     "who": "D",
+     "say": "Kamil müəllim. Raufun müdiri, iclası çox sevir."
     },
     {
      "who": "M",
@@ -80,13 +81,11 @@
      }
     },
     {
-     "wait": 0.75,
      "title": {
       "t": "SEVDA",
       "sub": "Hər şeyi bilən həmkar",
       "c": "#b5477a",
-      "y": 330,
-      "d": 0.95
+      "y": 330
      },
      "set": {
       "M": null,
@@ -99,7 +98,10 @@
       }
      },
      "move": 0.4,
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "nocap": true,
+     "who": "D",
+     "say": "Sevda. Hər şeyi bilən həmkar."
     },
     {
      "who": "V",
@@ -140,13 +142,11 @@
    },
    "beats": [
     {
-     "wait": 0.95,
      "title": {
       "t": "FİDAN VƏ TUNAR",
       "sub": "Həsən dayının nəvələri",
       "c": "#2a9d8f",
-      "y": 330,
-      "d": 1.0
+      "y": 330
      },
      "sfx": "cheer",
      "set": {
@@ -157,7 +157,10 @@
        "arm": 0.9,
        "jump": 1
       }
-     }
+     },
+     "nocap": true,
+     "who": "D",
+     "say": "Fidan və Tunar. Həsən dayının nəvələri."
     },
     {
      "who": "F",

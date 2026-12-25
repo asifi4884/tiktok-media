@@ -189,6 +189,90 @@
   },
   {
    "bg": "office",
+   "music": "play",
+   "cast": {
+    "R": {
+     "x": 190,
+     "y": 1560
+    },
+    "V": {
+     "x": 520,
+     "y": 1560,
+     "mood": "sly"
+    },
+    "M": {
+     "x": 870,
+     "y": 1560
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Sevda, söhbət elə, vaxt keçsin.",
+     "tone": "[tired]"
+    },
+    {
+     "who": "V",
+     "say": "Eşitmisən? Müdir də paltosunu geyinib!",
+     "tone": "[whispering]",
+     "emote": {
+      "V": "🤫"
+     },
+     "cam": {
+      "on": "V",
+      "z": 1.25
+     }
+    },
+    {
+     "who": "M",
+     "say": "Mən? Mən sadəcə... üşüyürəm!",
+     "tone": "[nervous]",
+     "set": {
+      "M": {
+       "mood": "shock",
+       "hold": "🧳",
+       "arm": 0.4
+      }
+     },
+     "fx": [
+      "zoom"
+     ],
+     "sfx": "boing",
+     "wait": 0.2
+    },
+    {
+     "who": "M",
+     "say": "Boş durmayaq! Masaları sayaq!",
+     "tone": "[cheerful]",
+     "set": {
+      "M": {
+       "hold": null,
+       "mood": "ok",
+       "arm": 0.9
+      }
+     }
+    },
+    {
+     "who": "V",
+     "say": "Dörddür.",
+     "tone": "[deadpan]"
+    },
+    {
+     "who": "M",
+     "say": "Tez oldu. Bir də sayaq!",
+     "tone": "[cheerful]",
+     "set": {
+      "R": {
+       "mood": "tired",
+       "rot": -6
+      }
+     },
+     "wait": 0.25
+    }
+   ]
+  },
+  {
+   "bg": "office",
    "music": "none",
    "night": 0.42,
    "story": true,
@@ -295,6 +379,22 @@
     }
    },
    "beats": [
+    {
+     "who": "R",
+     "say": "Bəs niyə heç kim bayıra baxmadı?",
+     "tone": "[confused]"
+    },
+    {
+     "who": "M",
+     "say": "İş vaxtı pəncərəyə baxmaq olmaz!",
+     "tone": "[serious]",
+     "set": {
+      "M": {
+       "arm": 0.8
+      }
+     },
+     "wait": 0.2
+    },
     {
      "who": "M",
      "say": "Nə olsun? Sabah istirahətdir!",

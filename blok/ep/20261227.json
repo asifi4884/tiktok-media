@@ -64,6 +64,95 @@
    ]
   },
   {
+   "bg": "kitchen",
+   "badge": "23:40",
+   "music": "play",
+   "cast": {
+    "N": {
+     "x": 270,
+     "y": 1560
+    },
+    "H": {
+     "x": 800,
+     "y": 1560,
+     "arm": 0.3
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 540,
+     "y": 1690,
+     "w": 560,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "N",
+     "say": "Paxlava da var, bax!",
+     "tone": "[cheerful]",
+     "props": {
+      "p": {
+       "e": "🍰",
+       "x": 540,
+       "y": 1420,
+       "front": true,
+       "s": 1.3
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Bircə dənə... Üç dənə olsun.",
+     "tone": "[sly]",
+     "set": {
+      "H": {
+       "mood": "sly",
+       "arm": 0.7
+      }
+     }
+    },
+    {
+     "who": "N",
+     "say": "Evə də bağlama qoyuram!",
+     "tone": "[excited]",
+     "set": {
+      "N": {
+       "jump": 1
+      }
+     },
+     "props": {
+      "g": {
+       "t": "box",
+       "x": 330,
+       "y": 1420,
+       "front": true,
+       "fall": 1
+      },
+      "g2": {
+       "t": "box",
+       "x": 730,
+       "y": 1420,
+       "front": true,
+       "fall": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Ağırdır... Oturum, yüngülləşsin.",
+     "tone": "[sighing]",
+     "set": {
+      "H": {
+       "mood": "tired"
+      }
+     },
+     "wait": 0.3
+    }
+   ]
+  },
+  {
    "bg": "stair",
    "badge": "00:30",
    "cast": {
@@ -195,6 +284,86 @@
        "rot": 0
       }
      }
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "badge": "05:00",
+   "music": "play",
+   "night": 0.25,
+   "cast": {
+    "B": {
+     "x": 280,
+     "phone": true,
+     "arm": 0.9
+    },
+    "H": {
+     "x": 800,
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "who": "B",
+     "say": "Canlıya baxın! Qonaq hələ gedir!",
+     "tone": "[excited]",
+     "set": {
+      "B": {
+       "jump": 1
+      }
+     }
+    },
+    {
+     "card": {
+      "type": "chat",
+      "title": "CANLI ŞƏRHLƏR",
+      "rows": [
+       [
+        "Əli",
+        "Hələ gedir?",
+        0
+       ],
+       [
+        "Nailə",
+        "Yatıb durdum, hələ gedir!",
+        0
+       ],
+       [
+        "Vüqar",
+        "Ayaqqabısını geyinib?",
+        0
+       ],
+       [
+        "Sevil",
+        "Birini geyinib 😂",
+        0
+       ]
+      ]
+     },
+     "wait": 3.0,
+     "sfx": "pop"
+    },
+    {
+     "who": "H",
+     "say": "Bu dəqiqə gedirəm! O nə iyidir?",
+     "tone": "[excited]",
+     "set": {
+      "H": {
+       "mood": "sly",
+       "arm": 0.6
+      }
+     }
+    },
+    {
+     "who": "N",
+     "say": "Səhər yeməyi bişirirəm!",
+     "tone": "[cheerful]",
+     "off": true,
+     "emote": {
+      "H": "😋"
+     },
+     "wait": 0.2
     }
    ]
   },

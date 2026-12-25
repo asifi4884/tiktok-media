@@ -167,6 +167,184 @@
    ]
   },
   {
+   "bg": "kitchen",
+   "music": "play",
+   "cast": {
+    "A": {
+     "x": 290,
+     "y": 1550
+    },
+    "N": {
+     "x": 560,
+     "y": 1550
+    }
+   },
+   "props": {
+    "f": {
+     "t": "fridge",
+     "x": 880,
+     "y": 1500,
+     "full": 1
+    }
+   },
+   "beats": [
+    {
+     "who": "A",
+     "say": "Nənə, soyuducu bağlanmır!",
+     "tone": "[worried]",
+     "set": {
+      "A": {
+       "arm": 0.7
+      }
+     }
+    },
+    {
+     "who": "N",
+     "say": "Çiyninlə itələ, qızım!",
+     "tone": "[cheerful]",
+     "set": {
+      "N": {
+       "jump": 1
+      }
+     },
+     "sfx": "slam",
+     "sfxAt": 0.8,
+     "props": {
+      "f": {
+       "wob": 1
+      }
+     }
+    },
+    {
+     "who": "A",
+     "say": "Bəlkə balkona qoyaq?",
+     "props": {
+      "f": {
+       "wob": 0
+      }
+     }
+    },
+    {
+     "who": "N",
+     "say": "Balkonda on iki salat yatır!",
+     "tone": "[whispering]",
+     "quiet": true,
+     "set": {
+      "A": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.35
+    }
+   ]
+  },
+  {
+   "bg": "living",
+   "music": "calm",
+   "cast": {
+    "E": {
+     "x": 170,
+     "y": 1550,
+     "hat": "party"
+    },
+    "H": {
+     "x": 420,
+     "y": 1540,
+     "hat": "party"
+    },
+    "A": {
+     "x": 660,
+     "y": 1550,
+     "hat": "party"
+    },
+    "R": {
+     "x": 900,
+     "y": 1550,
+     "hat": "party"
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 540,
+     "y": 1700,
+     "w": 940,
+     "cloth": "#fff",
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "card": {
+      "type": "clock",
+      "text": "23:55",
+      "a": "#1b2350",
+      "b": "#222b60"
+     },
+     "wait": 1.0
+    },
+    {
+     "who": "E",
+     "say": "Arzu tutaq! Mən milyon istəyirəm!",
+     "tone": "[excited]",
+     "set": {
+      "E": {
+       "arm": 1,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Mən bir stəkan duzumu istəyirəm!",
+     "tone": "[serious]",
+     "set": {
+      "H": {
+       "book": true,
+       "arm": 0.7
+      }
+     },
+     "emote": {
+      "H": "🧂"
+     }
+    },
+    {
+     "who": "A",
+     "say": "Mən imtahansız bir gün!",
+     "tone": "[hopeful]",
+     "set": {
+      "A": {
+       "arm": 0.7
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Mən bircə gün sakitlik...",
+     "tone": "[sighing]",
+     "quiet": true,
+     "wait": 0.3
+    },
+    {
+     "who": "N",
+     "say": "Rauf! Gəl, stolu daşıyaq!",
+     "tone": "[shouting]",
+     "off": true,
+     "sfx": "crash",
+     "set": {
+      "R": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "fx": [
+      "shake"
+     ],
+     "wait": 0.2
+    }
+   ]
+  },
+  {
    "bg": "living",
    "story": true,
    "music": "sneak",

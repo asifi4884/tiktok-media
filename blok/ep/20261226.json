@@ -281,6 +281,160 @@
   },
   {
    "bg": "hall",
+   "music": "play",
+   "cast": {
+    "H": {
+     "x": 790,
+     "y": 1540,
+     "book": true,
+     "arm": 0.8
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 790,
+     "y": 1600,
+     "w": 560,
+     "cloth": "#fff",
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "Dayı, məndən də yaz!",
+     "tone": "[proud]",
+     "set": {
+      "E": {
+       "fromX": -250,
+       "x": 280,
+       "y": 1560,
+       "arm": 0.9
+      }
+     },
+     "move": 0.5,
+     "guests": "stare"
+    },
+    {
+     "who": "H",
+     "say": "Neçə?",
+     "set": {
+      "H": {
+       "mood": "sly"
+      }
+     }
+    },
+    {
+     "who": "E",
+     "say": "Ən səmimi arzularımı!",
+     "tone": "[confident]",
+     "set": {
+      "E": {
+       "arm": 1
+      }
+     },
+     "emote": {
+      "E": "💖"
+     }
+    },
+    {
+     "who": "H",
+     "say": "Elvin... sıfır. İmzala!",
+     "tone": "[deadpan]",
+     "set": {
+      "H": {
+       "mood": "angry"
+      }
+     },
+     "sfx": "write",
+     "stamp": "0 ₼",
+     "stampAt": 0.9,
+     "stampY": 1080,
+     "wait": 0.3
+    },
+    {
+     "who": "N",
+     "say": "Mən iki qazan dolma gətirmişəm!",
+     "tone": "[cheerful]",
+     "set": {
+      "E": null,
+      "N": {
+       "fromX": -250,
+       "x": 280,
+       "y": 1550,
+       "plate": true,
+       "arm": 0.8
+      }
+     },
+     "move": 0.5
+    },
+    {
+     "who": "H",
+     "say": "Dolmanın biri neçəyədir?",
+     "tone": "[excited]",
+     "set": {
+      "H": {
+       "mood": "sly",
+       "jump": 1
+      }
+     },
+     "emote": {
+      "H": "🧮"
+     }
+    },
+    {
+     "who": "N",
+     "say": "Sevgi ilə bükmüşəm, sevgi yaz!",
+     "tone": "[sweet]"
+    },
+    {
+     "who": "H",
+     "say": "Sevgi dəftərə sığmır...",
+     "tone": "[confused]",
+     "set": {
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "quiet": true,
+     "wait": 0.35
+    },
+    {
+     "who": "H",
+     "say": "Rauf! Hara qaçırsan?",
+     "tone": "[shouting]",
+     "set": {
+      "N": null,
+      "R": {
+       "fromX": 330,
+       "x": 150,
+       "y": 1560,
+       "mood": "shock",
+       "look": "L"
+      }
+     },
+     "guests": "gasp",
+     "fx": [
+      "shake"
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "who": "R",
+     "say": "Heç... hava almağa.",
+     "tone": "[nervous]",
+     "set": {
+      "R": {
+       "look": "R"
+      }
+     },
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "hall",
    "music": "none",
    "story": true,
    "cast": {

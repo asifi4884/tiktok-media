@@ -209,6 +209,108 @@
    ]
   },
   {
+   "bg": "lift",
+   "music": "sneak",
+   "floor": "1",
+   "night": 0.25,
+   "cast": {
+    "E": {
+     "x": 240,
+     "santa": 1
+    },
+    "B": {
+     "x": 620,
+     "y": 1500,
+     "z": 1490,
+     "santa": 1
+    },
+    "R": {
+     "x": 430,
+     "y": 1550,
+     "santa": 1
+    },
+    "H": {
+     "x": 820,
+     "santa": 1
+    }
+   },
+   "beats": [
+    {
+     "wait": 0.7,
+     "sfx": "crash",
+     "fx": [
+      "shake"
+     ],
+     "stamp": "LİFT İLİŞDİ!"
+    },
+    {
+     "who": "H",
+     "say": "Lift niyə dayandı?",
+     "tone": "[angry]"
+    },
+    {
+     "who": "R",
+     "say": "Hamımız qarnımıza yastıq qoymuşuq!",
+     "tone": "[nervous]",
+     "emote": {
+      "R": "😰"
+     }
+    },
+    {
+     "who": "B",
+     "say": "Canlıya çıxıram! Şaxta babalar ilişib!",
+     "tone": "[excited]",
+     "card": {
+      "type": "live",
+      "e": "🎅",
+      "views": [
+       3,
+       9000
+      ],
+      "bg": "#c9e4ff"
+     }
+    },
+    {
+     "who": "A",
+     "say": "Liftdə kim var?",
+     "tone": "[calling out]",
+     "off": true,
+     "emote": {
+      "E": "👂"
+     }
+    },
+    {
+     "who": "E",
+     "say": "Şaxta baba!",
+     "tone": "[shouting]",
+     "set": {
+      "E": {
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "A",
+     "say": "Hansı?",
+     "tone": "[confused]",
+     "off": true,
+     "quiet": true,
+     "wait": 0.25
+    },
+    {
+     "who": "R",
+     "say": "Hamısı...",
+     "tone": "[exhausted]",
+     "set": {
+      "R": {
+       "mood": "tired"
+      }
+     },
+     "wait": 0.3
+    }
+   ]
+  },
+  {
    "bg": "stair",
    "story": true,
    "cast": {
@@ -239,6 +341,29 @@
      "who": "A",
      "say": "Dörd Şaxta baba, sıfır hədiyyə?",
      "tone": "[amused]"
+    },
+    {
+     "who": "R",
+     "say": "Dayanın! Məndə bir şey var!",
+     "tone": "[excited]",
+     "set": {
+      "R": {
+       "bread": 2,
+       "arm": 0.9,
+       "jump": 1
+      }
+     },
+     "sfx": "ding"
+    },
+    {
+     "who": "A",
+     "say": "Çörək? Nəhayət, hədiyyə!",
+     "tone": "[laughing]",
+     "set": {
+      "A": {
+       "jump": 1
+      }
+     }
     },
     {
      "who": "N",

@@ -250,6 +250,159 @@
    ]
   },
   {
+   "bg": "market",
+   "music": "sneak",
+   "cast": {
+    "S": {
+     "x": 830,
+     "y": 1550
+    },
+    "R": {
+     "x": 240,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "ct": {
+     "t": "cart",
+     "x": 540,
+     "y": 1640,
+     "n": 20,
+     "front": true,
+     "s": 0.9
+    }
+   },
+   "beats": [
+    {
+     "who": "S",
+     "say": "Paket lazımdır?",
+     "tone": "[polite]"
+    },
+    {
+     "who": "R",
+     "say": "Qırx yeddi dənə!",
+     "tone": "[exhausted]"
+    },
+    {
+     "who": "S",
+     "say": "Endirim kartınız var?",
+     "tone": "[polite]",
+     "set": {
+      "S": {
+       "arm": 0.6
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Kart nənədədir...",
+     "tone": "[nervous]",
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "emote": {
+      "R": "💳"
+     },
+     "quiet": true,
+     "wait": 0.2
+    },
+    {
+     "who": "N",
+     "say": "Kart evdədir, gəl apar!",
+     "tone": "[cheerful]",
+     "off": true,
+     "sfx": "ring",
+     "delay": 0.4,
+     "set": {
+      "R": {
+       "hold": "📱",
+       "arm": 0.75
+      }
+     },
+     "wait": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "music": "play",
+   "cast": {
+    "R": {
+     "x": 300,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "b1": {
+     "t": "box",
+     "x": 250,
+     "y": 1300,
+     "front": true,
+     "s": 1.2
+    },
+    "b2": {
+     "t": "box",
+     "x": 300,
+     "y": 1130,
+     "front": true,
+     "s": 1.1
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Rauf! Lift xarabdır!",
+     "tone": "[cheerful]",
+     "set": {
+      "H": {
+       "fromX": 1300,
+       "x": 800,
+       "y": 1550
+      }
+     },
+     "move": 0.4
+    },
+    {
+     "who": "R",
+     "say": "Beşinci mərtəbəyə?!",
+     "tone": "[shocked]",
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "fx": [
+      "shake"
+     ]
+    },
+    {
+     "who": "H",
+     "say": "Hə. Bəs mənim çörəyim hanı?",
+     "tone": "[sly]",
+     "set": {
+      "H": {
+       "mood": "sly",
+       "arm": 0.5
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Ən altda...",
+     "tone": "[whispering]",
+     "quiet": true,
+     "emote": {
+      "R": "😩"
+     },
+     "wait": 0.45
+    }
+   ]
+  },
+  {
    "bg": "kitchen",
    "music": "sneak",
    "story": true,

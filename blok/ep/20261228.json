@@ -82,6 +82,27 @@
      "stamp": "MƏN?!",
      "nocap": true,
      "wait": 0.2
+    },
+    {
+     "who": "R",
+     "say": "Bəs iyirmisini kim alacaq?",
+     "tone": "[worried]",
+     "set": {
+      "R": {
+       "mood": "tired"
+      }
+     }
+    },
+    {
+     "who": "E",
+     "say": "On doqquzunu qonşular, birini biz!",
+     "tone": "[confident]",
+     "set": {
+      "E": {
+       "arm": 1
+      }
+     },
+     "wait": 0.2
     }
    ]
   },
@@ -216,6 +237,142 @@
      "sfxAt": 0.9,
      "wait": 0.5,
      "quiet": true
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "music": "sneak",
+   "cast": {
+    "E": {
+     "x": 280,
+     "y": 1540,
+     "arm": 0.5
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 820,
+     "y": 1500,
+     "n": "7"
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "Qonşu! Yolkanın pulu!",
+     "tone": "[shouting]",
+     "sfx": "knock"
+    },
+    {
+     "who": "O",
+     "say": "Sonra!",
+     "tone": "[shouting]",
+     "off": true,
+     "props": {
+      "d": {
+       "wob": 1
+      }
+     },
+     "set": {
+      "E": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.15
+    },
+    {
+     "who": "E",
+     "say": "Həsən dayı! Yolkanın pulu?",
+     "tone": "[hopeful]",
+     "set": {
+      "E": {
+       "mood": "ok"
+      },
+      "H": {
+       "fromX": 1300,
+       "x": 640,
+       "y": 1550
+      }
+     },
+     "props": {
+      "d": {
+       "wob": 0,
+       "open": 1
+      },
+      "y": {
+       "t": "yolka",
+       "x": 935,
+       "y": 1530,
+       "s": 0.62,
+       "lights": 1
+      }
+     },
+     "move": 0.4,
+     "sfx": "door"
+    },
+    {
+     "who": "H",
+     "say": "Hansı yolka? O, kaktusdur!",
+     "tone": "[innocent]",
+     "set": {
+      "H": {
+       "mood": "sly",
+       "arm": 0.6
+      }
+     },
+     "emote": {
+      "H": "🌵"
+     }
+    },
+    {
+     "who": "E",
+     "say": "Kaktus işıq saçmır, dayı!",
+     "tone": "[annoyed]",
+     "set": {
+      "E": {
+       "arm": 0.9
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Bu, bayram kaktusudur!",
+     "tone": "[proud]",
+     "set": {
+      "H": {
+       "jump": 1
+      }
+     },
+     "fx": [
+      "zoom"
+     ],
+     "wait": 0.25
+    },
+    {
+     "who": "E",
+     "say": "Pişik, heç olmasa sən ver...",
+     "tone": "[sad]",
+     "set": {
+      "H": null,
+      "E": {
+       "cool": false,
+       "arm": 0.2
+      }
+     },
+     "props": {
+      "c": {
+       "t": "cat",
+       "x": 600,
+       "y": 1600,
+       "front": true
+      }
+     },
+     "sfx": "meow",
+     "sfxAt": 1.4,
+     "quiet": true,
+     "wait": 0.6
     }
    ]
   },

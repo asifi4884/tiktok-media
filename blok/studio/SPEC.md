@@ -16,6 +16,7 @@ Needs: ffmpeg, numpy, scipy, playwright+chromium, fonts Montserrat and Noto Colo
 
 ## Characters
 H Həsən dayı (writes everyone's debts in his ledger, stingy, secretly kind) · N Gülsüm nənə (feeds everyone, plov, never accepts "doydum") · B Qurban baba (her husband, always live-streaming, glasses on his forehead) · A Aysel (Elvin's wife, student + young bride) · E Elvin (N+B's grandson, "businessman", always borrowing, brings "əhval-ruhiyyə" instead of gifts) · R Rauf (kind neighbour, everything happens to him) · K Nihad (Rauf's nephew, school leaver, moves in on 28 Jan) · M Kamil müəllim (Rauf's boss, loves meetings, never quite evil) · V Sevda (Rauf's colleague, knows everything about everyone) · extras U usta, S satıcı, C kuryer, T müəllim, O qonşu · D narrator (end question only).
+Children (drawn and voiced, but NOT to be used in episodes until this line says APPROVED): F Fidan (about 5, very sweet) · J Tunar (about 6, cheeky). They stand ~550 tall, so x 230/860, y ~1560, camera `z` 1.2-1.4 on them. Only safe everyday scenes; never alone in danger, never mocked, never scolded harshly. The word "vaza" is mispronounced ("vazza"): do not use it, say "güldan".
 Running gags: 1 stəkan duz (2019) never returned; Rauf always pays; the orange cat; "Canlıya çıxıram!"; "Sonra verərəm".
 
 ## Episode format
@@ -32,6 +33,7 @@ Stage: 1080 wide, floor y≈1500-1560; two people at x≈280 and 800, three at 1
 ## Topical days (owner's order)
 Every episode should fit the day it is posted. The plan already holds shortened working days, holidays, Halloween, Black Friday, 11.11, exams, school holidays, Formula weekend and football nights; keep those on their dates.
 - Before writing, one web search: what do people in Azerbaijan live through on the target date (officially moved working day, first snow or heat, big match, school break)? If the plan row is "Sərbəst", its category is not "Əsas süjet" and something bigger is on that day, write about that instead (update C, D, E of the row). Never use news about politics, accidents, deaths, crime, illness or prices.
+- Posting time must fit the topic (column I): work/office episodes, shortened days, 11.11 and Black Friday at 12:00 (Story 12:30) while people are still at work, because at 17:00-18:00 they leave; football 18:00 (Story 18:30), always before kick-off; everything else 21:00 (Story 21:30). If you change a row's topic to another kind, change column I too. Never use 09:00, 13:00, 19:00 or 20:30 (his other accounts).
 - Shortened days 2027 (one hour less): 19 Mar, 27 May, 14 Jun, 25 Jun, 30 Dec. Never joke about the reason of the holiday. 19 Jan is shortened too, but because of the memorial day: do not mention it.
 - Football (category "Futbol"): check with one search that the match is still on that date; if moved, use a neutral household topic and move the row. The video is made BEFORE the match: no score, no prediction, no winner. Say "millimiz", "bizim komanda", "böyük oyun", "final": no club, player, coach, broadcaster, opponent country or logo, no betting, no mocking of fans or a loss. The joke is the block watching it: remote control, tea, one ticket, light going out.
 

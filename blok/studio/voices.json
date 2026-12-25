@@ -88,5 +88,17 @@
   "owner": "02aa258e1ef886bb85341cca60e1607b1c46c91bd66be77ae8af189a1cbfedcf",
   "name": "Azerin - Calm and Corporate",
   "speed": 1.08
+ },
+ "F": {
+  "voice": "XJ2fW4ybq7HouelYYGcL",
+  "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+  "name": "Cherry Twinkle - Bubbly and Sweet",
+  "speed": 1.05
+ },
+ "J": {
+  "voice": "XjGYkUkzth8BPs29fmcV",
+  "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
+  "name": "Teddy Twinkle - Cute Cartoon",
+  "speed": 1.05
  }
 }

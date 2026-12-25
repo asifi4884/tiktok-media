@@ -1,0 +1,21 @@
+{
+ "before": {
+  "tier": "creator",
+  "character_count": 3853,
+  "character_limit": 125974,
+  "voice_slots_used": 0,
+  "voice_limit": 30,
+  "ERR": null,
+  "msg": null
+ },
+ "lines": {},
+ "after": {
+  "tier": "creator",
+  "character_count": 3853,
+  "character_limit": 125974,
+  "voice_slots_used": 0,
+  "voice_limit": 30,
+  "ERR": null,
+  "msg": null
+ }
+}

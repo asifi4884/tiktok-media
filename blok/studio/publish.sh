@@ -1,12 +1,12 @@
 #!/bin/bash
-# publish.sh <file.mp4>... : puts videos on branch bizim-blok-video (always ONE commit, force-pushed, newest 8 files kept)
+# publish.sh <file.mp4>... : puts videos on branch bizim-blok-video (always ONE commit, force-pushed, newest 16 files kept)
 # so the repository does not grow. Prints the public URLs for Buffer.
 set -e
 R=$(git -C "$(dirname "$0")" rev-parse --show-toplevel); D=$(mktemp -d); B=bizim-blok-video; U=$(git -C "$R" remote get-url origin)
 cd "$D"; git init -q; git remote add origin "$U"
 if git fetch -q --depth 1 origin $B 2>/dev/null; then git checkout -q FETCH_HEAD -- . ; sleep 1; fi
 for f in "$@"; do cp "$f" .; touch "$(basename "$f")"; done
-ls | sort -r | tail -n +9 | xargs -r rm -f
+ls | sort -r | tail -n +17 | xargs -r rm -f
 git checkout -q --orphan pub 2>/dev/null || true; git add -A
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Bizim Blok videos"
 git push -q -f origin HEAD:refs/heads/$B

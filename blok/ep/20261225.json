@@ -1,0 +1,356 @@
+{
+ "id": "20261225",
+ "title": "Kim kimdir?",
+ "caption": "Bu blokda sakit gün olmur 🏢 Sənin qonşun hansıdır? Adını şərhə yaz 👇 #bizimblok #azerbaycan #komediya #qonsu #kesfet",
+ "scenes": [
+  {
+   "bg": "office",
+   "music": "play",
+   "story": true,
+   "cast": {
+    "M": {
+     "x": 780,
+     "y": 1550,
+     "arm": 0.3
+    }
+   },
+   "props": {
+    "dk": {
+     "t": "desk",
+     "x": 250,
+     "y": 1640,
+     "papers": 9,
+     "front": true,
+     "s": 0.75
+    }
+   },
+   "beats": [
+    {
+     "wait": 0.75,
+     "title": {
+      "t": "KAMİL MÜƏLLİM",
+      "sub": "Raufun müdiri",
+      "c": "#4a5568",
+      "y": 330,
+      "d": 0.95
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "who": "M",
+     "say": "Beş dəqiqəlik iclas!",
+     "tone": "[cheerful]",
+     "set": {
+      "M": {
+       "arm": 0.9
+      }
+     },
+     "emote": {
+      "M": "⏱️"
+     }
+    },
+    {
+     "who": "R",
+     "say": "Üç saatdır danışırsınız...",
+     "tone": "[exhausted]",
+     "set": {
+      "R": {
+       "fromX": -250,
+       "x": 280,
+       "y": 1540,
+       "mood": "tired"
+      }
+     },
+     "move": 0.4
+    },
+    {
+     "who": "M",
+     "say": "Deməli, az qalıb!",
+     "tone": "[cheerful]",
+     "fx": [
+      "zoom"
+     ],
+     "set": {
+      "R": {
+       "mood": "shock",
+       "rot": -10
+      }
+     },
+     "sfx": "boing"
+    },
+    {
+     "wait": 0.75,
+     "title": {
+      "t": "SEVDA",
+      "sub": "Hər şeyi bilən həmkar",
+      "c": "#b5477a",
+      "y": 330,
+      "d": 0.95
+     },
+     "set": {
+      "M": null,
+      "R": null,
+      "V": {
+       "fromX": 1300,
+       "x": 560,
+       "y": 1550,
+       "mood": "sly"
+      }
+     },
+     "move": 0.4,
+     "sfx": "whoosh"
+    },
+    {
+     "who": "V",
+     "say": "Heç kimə demə, hamı bilir!",
+     "tone": "[whispering]",
+     "set": {
+      "V": {
+       "arm": 0.8
+      }
+     },
+     "emote": {
+      "V": "🤫"
+     },
+     "cam": {
+      "on": "V",
+      "z": 1.25
+     },
+     "wait": 0.1
+    }
+   ]
+  },
+  {
+   "bg": "living",
+   "music": "toy",
+   "story": true,
+   "cast": {
+    "F": {
+     "x": 250,
+     "y": 1580,
+     "s": 1.15
+    },
+    "J": {
+     "x": 840,
+     "y": 1580,
+     "s": 1.15,
+     "mood": "sly"
+    }
+   },
+   "beats": [
+    {
+     "wait": 0.95,
+     "title": {
+      "t": "FİDAN VƏ TUNAR",
+      "sub": "Həsən dayının nəvələri",
+      "c": "#2a9d8f",
+      "y": 330,
+      "d": 1.0
+     },
+     "sfx": "cheer",
+     "set": {
+      "F": {
+       "arm": 0.9
+      },
+      "J": {
+       "arm": 0.9,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "F",
+     "say": "Baba, səni çox istəyirəm!",
+     "tone": "[sweet]",
+     "set": {
+      "H": {
+       "fromX": 1300,
+       "x": 560,
+       "y": 1535,
+       "book": true
+      },
+      "F": {
+       "arm": 0.6
+      }
+     },
+     "move": 0.4,
+     "emote": {
+      "F": "💛"
+     }
+    },
+    {
+     "who": "J",
+     "say": "Dəftərinə şəkil çəkdim!",
+     "tone": "[mischievous]",
+     "set": {
+      "J": {
+       "hold": "🖍️",
+       "arm": 0.8
+      },
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "fx": [
+      "zoom"
+     ]
+    },
+    {
+     "who": "H",
+     "say": "Bəs borclar hanı?!",
+     "tone": "[shouting]",
+     "quiet": true,
+     "fx": [
+      "shake"
+     ],
+     "sfx": "boom",
+     "set": {
+      "H": {
+       "jump": 1,
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "F",
+     "say": "Pişik silib!",
+     "tone": "[giggling]",
+     "set": {
+      "F": {
+       "mood": "sly"
+      },
+      "J": {
+       "jump": 1
+      }
+     },
+     "props": {
+      "ct": {
+       "t": "cat",
+       "x": 130,
+       "y": 1720,
+       "front": true
+      }
+     },
+     "sfx": "meow",
+     "wait": 0.35
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "1-ci seriya kimin",
+   "başına gəlsin?"
+  ],
+  "cta": "Adını şərhə yaz 👇",
+  "say": "Birinci seriya kimin başına gəlsin? Adını şərhə yaz!",
+  "cast": [
+   "B",
+   "H",
+   "M",
+   "E",
+   "N",
+   "V",
+   "R",
+   "A",
+   "F",
+   "J"
+  ],
+  "colors": [
+   "#24305e",
+   "#2d3b70"
+  ]
+ },
+ "cover": {
+  "title": [
+   "KİM KİMDİR?",
+   "TANIŞ OL"
+  ],
+  "colors": [
+   "#24305e",
+   "#2d3b70"
+  ],
+  "cast": [
+   {
+    "id": "B",
+    "x": 162,
+    "y": 1240,
+    "s": 0.62,
+    "arm": 0.6,
+    "f": 1
+   },
+   {
+    "id": "H",
+    "x": 414,
+    "y": 1240,
+    "s": 0.62,
+    "arm": 0.6,
+    "f": 1
+   },
+   {
+    "id": "M",
+    "x": 666,
+    "y": 1240,
+    "s": 0.62,
+    "arm": 0.6,
+    "f": -1
+   },
+   {
+    "id": "E",
+    "x": 918,
+    "y": 1240,
+    "s": 0.62,
+    "arm": 0.6,
+    "f": -1
+   },
+   {
+    "id": "N",
+    "x": 162,
+    "y": 1540,
+    "s": 0.66,
+    "arm": 0.6,
+    "f": 1
+   },
+   {
+    "id": "V",
+    "x": 414,
+    "y": 1540,
+    "s": 0.66,
+    "arm": 0.6,
+    "f": 1
+   },
+   {
+    "id": "R",
+    "x": 666,
+    "y": 1540,
+    "s": 0.66,
+    "arm": 0.6,
+    "f": -1
+   },
+   {
+    "id": "A",
+    "x": 918,
+    "y": 1540,
+    "s": 0.66,
+    "arm": 0.6,
+    "f": -1
+   },
+   {
+    "id": "F",
+    "x": 330,
+    "y": 1760,
+    "s": 1.0,
+    "arm": 0.6,
+    "f": 1
+   },
+   {
+    "id": "J",
+    "x": 750,
+    "y": 1760,
+    "s": 1.0,
+    "arm": 0.6,
+    "f": -1
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "g_G0": [
+  "[calm] Gəldin, oğlum? Mən səni gözləyirdim.",
+  " Gəldin, oğlum. Mən səni gözləyirdim."
+ ],
+ "g_G1": [
+  "[mysterious] Mən səni on ildir gözləyirəm, Rauf.",
+  " Mən səni 10 ildi gözləyirəm, Rauf."
+ ],
+ "g_U0": [
+  "[calm] Gəldin, oğlum? Mən səni gözləyirdim.",
+  " Gəldin oğlan, mən səni gözləyirdim."
+ ],
+ "g_U1": [
+  "[mysterious] Mən səni on ildir gözləyirəm, Rauf.",
+  " Mən səni 10 ildi gözləyirəm, Rauf."
+ ],
+ "g_O0": [
+  "[calm] Gəldin, oğlum? Mən səni gözləyirdim.",
+  " Gəldim, oğlum. Mən səni gözləyirdim."
+ ],
+ "g_O1": [
+  "[mysterious] Mən səni on ildir gözləyirəm, Rauf.",
+  " Mən səni 10 ildi göstəyirəm, Rauf."
+ ]
+}

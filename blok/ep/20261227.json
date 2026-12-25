@@ -90,11 +90,11 @@
    "beats": [
     {
      "who": "N",
-     "say": "Tort da var, dad!",
+     "say": "Qutab da bişirmişəm, ye!",
      "tone": "[cheerful]",
      "props": {
       "p": {
-       "e": "🍰",
+       "e": "🫓",
        "x": 540,
        "y": 1420,
        "front": true,

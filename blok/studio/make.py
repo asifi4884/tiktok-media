@@ -247,6 +247,16 @@ def render():
     sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/l.txt -i {W}/a.wav {A} -af 'apad=pad_dur=0.8,loudnorm=I=-14:TP=-1.5:LRA=11' -shortest {W}/full.mp4")
     sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/ls.txt -i {W}/st.wav {A} -af 'loudnorm=I=-14:TP=-1.5:LRA=11' -shortest {W}/story.mp4")
     for f in('full','story'): d=float(subprocess.run(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {W}/{f}.mp4",shell=True,capture_output=True,text=True).stdout); print(f'{f}.mp4 {d:.2f}s',os.path.getsize(f'{W}/{f}.mp4')//1000,'kB',f'thumbnailOffset={int(n/30*1000+400)}' if f=='full' else '')
+def accent():
+    """accent_*.json (made by hear.py): share of az+tr; a low value = the voice says the line like a foreigner"""
+    A={};bad=0
+    for f in sorted(glob.glob(f'{BLOK}/out/accent_*.json'),key=os.path.getmtime): A.update(json.load(open(f)))
+    for _,b in lines():
+        q=A.get(vid(b))
+        if q is None: print('accent not measured yet:',b['who'],b['say']); continue
+        v=q.get('az',0)+q.get('tr',0)
+        if v<.15 and len(b['say'])>12: bad+=1; print('ACCENT foreign:',b['who'],round(v,2),'|',b['say'],q)
+    print('accent:',bad,'suspicious')
 def pron():
     """measure the known weak sounds: x must not contain s, e in ver must not be an open ə"""
     import parselmouth
@@ -278,7 +288,8 @@ W_=W
 if CMD=='pron': pron()
 elif CMD=='check': sys.exit(0 if check() else 1)
 elif CMD=='job': assert check(); job()
-elif CMD=='build': build()
+elif CMD=='accent': accent()
+    elif CMD=='build': build()
 elif CMD=='stills': stills([float(x) for x in sys.argv[3:]] or None)
 elif CMD=='part': part(sys.argv[3],int(sys.argv[4]),int(sys.argv[5]),int(sys.argv[6]))
 elif CMD=='render': render()

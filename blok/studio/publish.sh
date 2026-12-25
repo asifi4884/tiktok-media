@@ -6,7 +6,8 @@ R=$(git -C "$(dirname "$0")" rev-parse --show-toplevel); D=$(mktemp -d); B=bizim
 cd "$D"; git init -q; git remote add origin "$U"
 if git fetch -q --depth 1 origin $B 2>/dev/null; then git checkout -q FETCH_HEAD -- . ; sleep 1; fi
 for f in "$@"; do cp "$f" .; touch "$(basename "$f")"; done
-ls | sort -r | tail -n +19 | xargs -r rm -f
+N=" "; for f in "$@"; do N="$N$(basename "$f") "; done
+ls | sort -r | while read -r x; do case "$N" in *" $x "*) ;; *) echo "$x";; esac; done | tail -n +15 | xargs -r rm -f
 git checkout -q --orphan pub 2>/dev/null || true; git add -A
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -qm "Bizim Blok videos"
 git push -q -f origin HEAD:refs/heads/$B

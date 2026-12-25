@@ -1,0 +1,192 @@
+{
+ "engine": "3d",
+ "date": "4 dekabr 2026",
+ "kicker": "APPLE XƏBƏRLƏRİ",
+ "accent": "red",
+ "cover_time": 1.5,
+ "voice": {
+  "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+  "model": "eleven_v4"
+ },
+ "keywords": [
+  "qırmızı"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "device": "watch",
+   "color": "red",
+   "title1": "Qırmızı Apple",
+   "title2": "kolleksiyası!",
+   "say": [
+    "Apple qırmızı kolleksiya çıxardı? Ən maraqlısı sonda."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "device": "watch",
+   "color": "red",
+   "focus": "front",
+   "title": "Watch Series 12",
+   "title2": "(RED)",
+   "screen": {
+    "big": "$699",
+    "small": "QİYMƏT"
+   },
+   "say": [
+    "Saat yeddi yüz dollara yaxındır, qırmızı korpusla gəlir."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "device": "airpods",
+   "focus": "right",
+   "title": "AirPods",
+   "title2": "qırmızı qutu",
+   "callouts": [
+    {
+     "t": "Yeni rəng",
+     "s": "(RED)",
+     "anchor": "case",
+     "y": 740
+    }
+   ],
+   "screen": {
+    "big": "$549",
+    "small": "MAX 2"
+   },
+   "say": [
+    "Qulaqlıq da yeni rəngdə gəlir, qiymət beş yüz qırx doqquz dollar."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "device": "tag",
+   "focus": "front",
+   "title": "İzləyici",
+   "title2": "$59",
+   "say": [
+    "İzləyici isə əlli doqquz dollardır, qiymət dəyişmədi."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "device": "duo",
+   "focus": "front",
+   "color": [
+    "gray",
+    "orange"
+   ],
+   "title": "Köhnə vs yeni",
+   "screens": [
+    {
+     "big": "17",
+     "small": "PRO"
+    },
+    {
+     "big": "18",
+     "small": "PRO"
+    }
+   ],
+   "callouts": [],
+   "say": [
+    "Köhnə və yeni modeli müqayisə edək, fərq böyükdür."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "device": "laptop",
+   "focus": "front",
+   "title": "MacBook",
+   "title2": "yeni ekran",
+   "screen": {
+    "big": "M6",
+    "small": "ŞAYİƏ"
+   },
+   "say": [
+    "Noutbukda isə yeni çip gözlənilir, bu hələlik şayiədir."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "device": "tablet",
+   "focus": "right",
+   "fx": "edges",
+   "title": "iPad",
+   "callouts": [
+    {
+     "t": "Daha nazik",
+     "s": "5,1 mm",
+     "anchor": "edgeL",
+     "y": 760
+    }
+   ],
+   "say": [
+    "Planşet daha da nazikləşir, cəmi beş millimetr."
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "Nə vaxt?",
+   "items": [
+    {
+     "date": "2025",
+     "t": "Pro: alüminium"
+    },
+    {
+     "date": "2026",
+     "t": "yeni model"
+    },
+    {
+     "date": "2027",
+     "t": "titan qayıdır (şayiə)"
+    }
+   ],
+   "say": [
+    "İki min iyirmi beşdə alüminium, iyirmi altıda Fold, iyirmi yeddidə titan."
+   ]
+  },
+  {
+   "type": "checks",
+   "title": "Nə dəyişir?",
+   "items": [
+    {
+     "t": "Titan çərçivə",
+     "s": "şayiə",
+     "ok": true
+    },
+    {
+     "t": "Ekranaltı kamera",
+     "ok": false
+    },
+    {
+     "t": "Kiçik Dynamic Island",
+     "ok": true
+    }
+   ],
+   "say": [
+    "Titan gəlir, ekranaltı kamera gəlmir, ada kiçilir."
+   ]
+  },
+  {
+   "type": "cta",
+   "device": "airpods",
+   "q1": "Qırmızı rəng",
+   "q2": "xoşuna gəlir?",
+   "handle": "@asifi4884",
+   "say": [
+    "Qırmızı rəng xoşuna gəlir? Şərhdə yaz!"
+   ]
+  },
+  {
+   "type": "engage",
+   "title": "Faydalı idi?",
+   "title2": "Dəstək ol!",
+   "handle": "@asifi4884",
+   "say": [
+    "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   ]
+  }
+ ],
+ "_note": "Format demo only: shows every device and graphic scene. Numbers and texts are placeholders, not facts."
+}

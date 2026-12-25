@@ -1,0 +1,504 @@
+{
+ "videos": [
+  {
+   "file": null,
+   "date": "2026-12-13",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 13 dekabr · 113 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-13",
+   "slot": "am",
+   "topic": "Şayiə: iPhone 21 'Privacy Island' — Dynamic Island-dakı Live Activities (bəlkə bildirişlər) yandan baxanda qara qutu kimi görünür; Ice Universe/Weibo 11 dek, Apple təsdiqləməyib; Samsung Galaxy S26 Ultra Privacy Display-də var (AppleInsider, iDrop News 11 dekabr)",
+   "cover": {
+    "variant": 0,
+    "palette": 3
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-13",
+   "slot": "tip",
+   "topic": "Bilirdinmi: zəng və bildirişdə işıq yanır — Settings → Accessibility → Audio & Visual → Flash for Alerts (Apple Support)",
+   "cover": {
+    "variant": 4,
+    "palette": 4
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-13",
+   "slot": "pm",
+   "topic": "Apple Managed Financing: kreditlə alınan iPhone ödəniş gecikəndə Məhdud Rejimə düşə bilər — cəmi 11 tətbiq (Phone, Messages, Wallet, Health…) işləyir; iPhone 15+, iOS 27.2+, ilk Cənubi Afrika; zavod sıfırlaması silmir (Apple Support, MacRumors, Engadget 10 dek, Cult of Mac 7 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 1
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-14",
+   "slot": "ep",
+   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 13 şəhər və rayonda 33 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-14",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu həftə Azərbaycanda — 14 dekabr – 20 dekabr · 249 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-14",
+   "slot": "am",
+   "topic": "Şayiə: iOS 28 iPhone-da çoxişləməni yenidən qurur — tətbiqlər arası keçid əsas yenilik, iyun WWDC-də; iPadOS/macOS 28-ə də gələ bilər, detallar yoxdur; hədəf iPhone Duo və əyri ekranlı iPhone 20 Pro (Bloomberg/Gurman Power On, MacRumors, 9to5Mac 13 dekabr)",
+   "cover": {
+    "variant": 2,
+    "palette": 2
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-14",
+   "slot": "tip",
+   "topic": "Bilirdinmi: 2 hərf yazıb tam cümlə almaq — Settings → General → Keyboard → Text Replacement → + → Phrase/Shortcut → Save (Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 3
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-14",
+   "slot": "pm",
+   "topic": "Şayiə: Apple Watch 2027-də tam yeni dizayn — Series 13, Ultra 5, SE 4; watchOS 28 sağlamlıq mərkəzli kökündən dəyişə bilər; səbəb: insanlar saata yeni tətbiq yükləmir; SE 2020-dən, Ultra 2022-dən dəyişməyib, son redizayn Series 10 (2024) (Bloomberg/Gurman Power On, MacRumors, Digital Trends 13 dekabr)",
+   "cover": {
+    "variant": 4,
+    "palette": 5
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-15",
+   "slot": "ep",
+   "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 15 dekabr – 14 yanvar"
+  },
+  {
+   "file": null,
+   "date": "2026-12-15",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 15 dekabr · 86 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-15",
+   "slot": "am",
+   "topic": "iOS 27.3 hamı üçün çıxdı (14 dek): iPhone 11+, yeni Sağlamlıq (Health Age, 15 Pro+), Siri AI 1000-ə qədər fayl tapır, Siri AI gündəlik limit — gündə 20 sorğu, iCloud+ 200GB +20, 2TB +80 (MacRumors, iDrop News 14 dekabr)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-15",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone ekranı səslə oxuyur — Settings → Accessibility → Read & Speak → Speak Screen, iki barmaqla aşağı sürüşdür (Apple Support, AbilityNet)",
+   "cover": {
+    "variant": 2,
+    "palette": 1
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-15",
+   "slot": "pm",
+   "topic": "Şayiə: Apple 2027-də AI gözlük (WWDC iyun, rəqib Meta Ray-Ban) və ilin sonunda sapında kamera olan AirPods (kamera foto üçün deyil, Siri üçün) — Bloomberg/Gurman, Business Standard 14 dekabr",
+   "cover": {
+    "variant": 0,
+    "palette": 0
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-16",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 17 dekabr · 100 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-16",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 16 dekabr · 97 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-16",
+   "slot": "am",
+   "topic": "Counterpoint: 3-cü rüb 2026 — iPhone satışı −1%, gəliri +17%; orta topdan qiymət ilk dəfə $1000+ (+19%); iPhone 18 Pro $1199 (+$100), Pro Max $1299; Çində artım, ABŞ/Yaponiyada azalma; Apple dünya smartfon gəlirinin 50%-i (MacRumors 8 dek, MacDailyNews, Gizmochina)",
+   "cover": {
+    "variant": 4,
+    "palette": 5
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-16",
+   "slot": "tip",
+   "topic": "Bilirdinmi: arxaya iki dəfə toxunub ekran şəkli — Settings → Accessibility → Touch → Back Tap → Double Tap → Screenshot (Apple Support)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-16",
+   "slot": "pm",
+   "topic": "Apple köhnə Mac-lərə 200+ təhlükəsizlik düzəlişi: macOS Sequoia 15.8.4 (211), Tahoe 26.7.4 (205), iOS 26.7.4 (97); Intel Mac-lər macOS 27 almır (Mənbə: MacRumors, Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 4
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-17",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu nə var? — 19 dekabr – 20 dekabr · 179 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-17",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 17 dekabr · 103 tədbir"
+  },
+  {
+   "file": null,
+   "date": "2026-12-17",
+   "slot": "am",
+   "topic": "Apple və Micron $8.5 mlrd müqavilə: iPhone-un öz modemləri üçün LPDDR5X yaddaş birgə dizayn, Virciniyada (Manassas) 2028-dən istehsal, ABŞ-da ilk LPDDR5X, 3100+ iş yeri (Mənbə: MacRumors/Apple Newsroom, 9to5Mac)",
+   "cover": {
+    "variant": 2,
+    "palette": 1
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-17",
+   "slot": "tip",
+   "topic": "Bilirdinmi: istifadə olunmuş SMS kodları avtomatik silmək — Settings → General → AutoFill & Passwords → Verification Codes → Delete After Use (Apple Support)",
+   "cover": {
+    "variant": 0,
+    "palette": 2
+   }
+  },
+  {
+   "file": null,
+   "date": "2026-12-17",
+   "slot": "pm",
+   "topic": "Şayiə: Apple 20 illik yubiley iPhone-unu keramik daxili hissələrlə sınayır — test nümunələri yığılıb, arxa şüşə + titan kamera bloku, limitli buraxılış ola bilər, 2027 (Fixed Focus Digital/Weibo; MacRumors, iClarified 15 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 0
+   }
+  },
+  {
+   "file": "v/20261218-ep-evening.mp4",
+   "date": "2026-12-18",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 19 dekabr – 20 dekabr · ailə tədbirləri"
+  },
+  {
+   "file": "v/20261218-ep-morning.mp4",
+   "date": "2026-12-18",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 18 dekabr · 100 tədbir"
+  },
+  {
+   "file": "v/20261218-am-ios-27-4-beta.mp4",
+   "date": "2026-12-18",
+   "slot": "am",
+   "topic": "iOS 27.4 açıq beta çıxdı (17 dek): Safari-də şəkillə axtarış (kamera düyməsi, Google), Siri səs ayarları 3 yeni ingilis ləhcəsi, iPhone Duo dinamik Dunes divar kağızı, Apple Music/App Store-da AI axtarış sınaqda (Mənbə: MacRumors, 9to5Mac 17 dek)",
+   "cover": {
+    "variant": 3,
+    "palette": 3
+   }
+  },
+  {
+   "file": "v/20261218-tip-reduce-white-point.mp4",
+   "date": "2026-12-18",
+   "slot": "tip",
+   "topic": "Bilirdinmi: ekranı minimum parlaqlıqdan da qaraltmaq — Settings → Accessibility → Display & Text Size → Reduce White Point (Apple Support)",
+   "cover": {
+    "variant": 4,
+    "palette": 1
+   }
+  },
+  {
+   "file": "v/20261218-pm-discontinued-2026.mp4",
+   "date": "2026-12-18",
+   "slot": "pm",
+   "topic": "Apple 2026-da dayandırdığı 6 məhsul: Mac Pro (mart, 20 il), Pro Display XDR ($4999) + Pro Stand ($999), iPhone 16 Plus (sentyabr, yerinə iPhone Air), AirPods 4 ANC-siz (AirPods 5), silmə parçası $19 → $9 (Mənbə: MacRumors 17 dek)",
+   "cover": {
+    "variant": 2,
+    "palette": 2
+   }
+  },
+  {
+   "file": "v/20261219-ep-evening.mp4",
+   "date": "2026-12-19",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Bazar, 20 dekabr · 130 tədbir"
+  },
+  {
+   "file": "v/20261219-ep-morning.mp4",
+   "date": "2026-12-19",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 19 dekabr · 137 tədbir"
+  },
+  {
+   "file": "v/20261219-am-iphone-18-dummies.mp4",
+   "date": "2026-12-19",
+   "slot": "am",
+   "topic": "Şayiə: iPhone 18, 18e, Air 2 maketləri sızdı (2027 əvvəli) — iPhone 18 iki ayrı lens, 18e 6.3\" + Dynamic Island + Camera Control, Air 2 iki kamera amma bir az qalın (Vadim Yuryev; 9to5Mac 18 dek, MacTrast, iClarified)",
+   "cover": {
+    "variant": 0,
+    "palette": 5
+   }
+  },
+  {
+   "file": "v/20261219-tip-keyboard-haptic.mp4",
+   "date": "2026-12-19",
+   "slot": "tip",
+   "topic": "Bilirdinmi: klaviatura hər hərfdə titrəsin — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 4
+   }
+  },
+  {
+   "file": "v/20261219-pm-xs-max-obsolete.mp4",
+   "date": "2026-12-19",
+   "slot": "pm",
+   "topic": "Apple iPhone XS Max və iPhone 6s Plus-ı köhnəlmiş (obsolete) siyahısına saldı (17 dek): rəsmi təmir, batareya, ekran, hissə yoxdur; 7+ il qaydası; adi XS və bəzi 6s hələ vintage (Mənbə: 9to5Mac, The Mac Observer, MacRumors)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
+   }
+  },
+  {
+   "file": "v/20261220-ep-evening.mp4",
+   "date": "2026-12-20",
+   "slot": "ep",
+   "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 21 dekabr – 27 dekabr"
+  },
+  {
+   "file": "v/20261220-ep-morning.mp4",
+   "date": "2026-12-20",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 20 dekabr · 127 tədbir"
+  },
+  {
+   "file": "v/20261220-am-iphone-duo-phone-of-year.mp4",
+   "date": "2026-12-20",
+   "slot": "am",
+   "topic": "iPhone Duo Marques Brownlee-nin 2026 'İlin telefonu' mükafatını qazandı (Apple ardıcıl 2-ci il, 2025: iPhone 17); 500K+ tətbiq Duo üçün; kompromislər: Touch ID, telefoto yoxdur; Brownlee: ən yaxşı telefon deyil, ən yaxşı qatlanan Galaxy Z Fold 8 — Mənbə: Cult of Mac, Appleosophy",
+   "cover": {
+    "variant": 4,
+    "palette": 3
+   }
+  },
+  {
+   "file": "v/20261220-tip-vehicle-motion-cues.mp4",
+   "date": "2026-12-20",
+   "slot": "tip",
+   "topic": "Bilirdinmi: maşında ürəkbulanmanı azaldan ekran nöqtələri — Settings → Accessibility → Motion → Vehicle Motion Cues → Automatic (Apple Support, MacRumors)",
+   "cover": {
+    "variant": 0,
+    "palette": 0
+   }
+  },
+  {
+   "file": "v/20261220-pm-watch-siri-recap-delay.mp4",
+   "date": "2026-12-20",
+   "slot": "pm",
+   "topic": "Apple Watch: Siri Recap (gündəlik söhbətlərin AI xülasəsi) və Live Rewind (son 15 saniyəlik səs) watchOS 27.3-də çıxmadı — məxfilik tənqidi, səs yazma razılığı qanunları yoxlanılır, Apple təxirə saldı (Mənbə: MacRumors 19 dek)",
+   "cover": {
+    "variant": 3,
+    "palette": 2
+   }
+  },
+  {
+   "file": "v/20261221-am-siri-settlement.mp4",
+   "date": "2026-12-21",
+   "slot": "am",
+   "topic": "Apple Siri AI vədinə görə $250 mln ödəyir: iPhone 15 Pro/Pro Max və bütün iPhone 16 (ABŞ-da 10.06.2024–29.03.2025 alınmış), cihaz başına $25–95, son müraciət 21 dekabr, məhkəmə 24 fevral 2027 (Mənbə: PhoneArena, Tom's Guide, Rolling Out 20 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 4
+   }
+  },
+  {
+   "file": "v/20261221-ep-evening.mp4",
+   "date": "2026-12-21",
+   "slot": "ep",
+   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 15 şəhər və rayonda 36 tədbir"
+  },
+  {
+   "file": "v/20261221-ep-morning.mp4",
+   "date": "2026-12-21",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu həftə Azərbaycanda — 21 dekabr – 27 dekabr · 279 tədbir"
+  },
+  {
+   "file": "v/20261221-sample-xs-max-new-format.mp4",
+   "date": "2026-12-21",
+   "slot": "sample",
+   "topic": "NÜMUNƏ (yeni format, paylaşılmır): iPhone XS Max və 6s Plus köhnəlmiş siyahısında (Mənbə: 9to5Mac, MacRumors)",
+   "cover": {
+    "variant": 2,
+    "palette": 5
+   }
+  },
+  {
+   "file": "v/20261221-sample-xs-max-v2.mp4",
+   "date": "2026-12-21",
+   "slot": "sample",
+   "topic": "NÜMUNƏ v2 (paylaşılmır): 3D giriş, 4 növ keçid, dəqiq altyazı — iPhone XS Max köhnəlmiş (Mənbə: 9to5Mac, MacRumors)",
+   "cover": {
+    "variant": 0,
+    "palette": 3
+   }
+  },
+  {
+   "file": "v/20261221-tip-guided-access.mp4",
+   "date": "2026-12-21",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone-u bir tətbiqə kilidləmək (uşaq üçün) — Settings → Accessibility → Guided Access → On + Passcode Settings; yan düymə 3 dəfə → Start (Apple Support)",
+   "cover": {
+    "variant": 3,
+    "palette": 4
+   }
+  },
+  {
+   "file": "v/20261221-pm-next-30-years.mp4",
+   "date": "2026-12-21",
+   "slot": "pm",
+   "topic": "30 il əvvəl (20 dek 1996) Apple NeXT-i $400 mln-a aldı, Stiv Cobs geri qayıtdı: Apple iflasa yaxın idi (səhm $60→$17), NeXTSTEP Mac OS X/macOS-un təməli oldu, Cobs 9 ay sonra müvəqqəti CEO; Amelio: 'Stivi alıram' (Mənbə: MacRumors, Fortune, Cult of Mac)",
+   "cover": {
+    "variant": 1,
+    "palette": 1
+   }
+  },
+  {
+   "file": "v/20261222-ep-evening.mp4",
+   "date": "2026-12-22",
+   "slot": "ep",
+   "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 22 dekabr – 21 yanvar"
+  },
+  {
+   "file": "v/20261222-ep-morning.mp4",
+   "date": "2026-12-22",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 22 dekabr · 75 tədbir"
+  },
+  {
+   "file": "v/20261222-tip-background-sounds.mp4",
+   "date": "2026-12-22",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone tətbiqsiz yağış səsi çıxarır — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain (Apple Support)",
+   "cover": {
+    "variant": 4,
+    "palette": 5
+   }
+  },
+  {
+   "file": "v/20261222-pm-ios-27-3-1-zero-day.mp4",
+   "date": "2026-12-22",
+   "slot": "pm",
+   "topic": "iOS 27.3.1 (21 dek) 3 boşluğu bağladı: MobileBackup CVE-2026-145459 konkret şəxslərə qarşı hücumda istifadə olunmuş ola bilər (iOS 27.3-dən əvvəl), macOS 27.3.1 də çıxdı, OpenAI + Citizen Lab bildirib (Mənbə: SecurityWeek, AppleInsider, MacRumors 21-22 dek)",
+   "cover": {
+    "variant": 0,
+    "palette": 3
+   }
+  },
+  {
+   "file": "v/20261223-ep-evening.mp4",
+   "date": "2026-12-23",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 24 dekabr · 86 tədbir"
+  },
+  {
+   "file": "v/20261223-ep-morning.mp4",
+   "date": "2026-12-23",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 23 dekabr · 78 tədbir"
+  },
+  {
+   "file": "v/20261223-tip-face-id-app-lock.mp4",
+   "date": "2026-12-23",
+   "slot": "tip",
+   "topic": "Bilirdinmi: tək bir tətbiqi Face ID ilə kilidləmək — touch and hold app → Require Face ID (Apple Support)",
+   "cover": {
+    "variant": 2,
+    "palette": 0
+   }
+  },
+  {
+   "file": "v/20261223-pm-touch-macbook-slow.mp4",
+   "date": "2026-12-23",
+   "slot": "pm",
+   "topic": "İlk toxunmalı (OLED) MacBook Pro-nun satışı zəif başlayıb (ZDNet Korea): $2899, mini-LED modeldən $400 baha, eyni M5 Pro çip; şayiə: 2027 payız M7 Pro/Max-da toxunma standart ola bilər (Mənbə: MacRumors 23 dek, 9to5Mac)",
+   "cover": {
+    "variant": 3,
+    "palette": 5
+   }
+  },
+  {
+   "file": "v/20261224-ep-evening.mp4",
+   "date": "2026-12-24",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu nə var? — 26 dekabr – 27 dekabr · 163 tədbir"
+  },
+  {
+   "file": "v/20261224-ep-morning.mp4",
+   "date": "2026-12-24",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 24 dekabr · 88 tədbir"
+  },
+  {
+   "file": "v/20261224-tip-sound-recognition.mp4",
+   "date": "2026-12-24",
+   "slot": "tip",
+   "topic": "Bilirdinmi: iPhone qapı zəngi, körpə ağlaması və siren səsini tanıyıb xəbər verir — Settings → Accessibility → Sound & Name Recognition → Sound Recognition → Sounds (Apple Support)",
+   "cover": {
+    "variant": 4,
+    "palette": 3
+   }
+  },
+  {
+   "file": "v/20261224-pm-apple-tiktok-hijack.mp4",
+   "date": "2026-12-24",
+   "slot": "pm",
+   "topic": "Apple-ın TikTok hesabı görünür ələ keçirilib (23 dek): @apple adı 0 izləyicili boş hesaba keçdi, sonra bərpa olundu; Apple səbəbi açıqlamayıb; ehtimal: adı satmaq; məsləhət: ikiaddımlı doğrulama (Mənbə: MacRumors, iThinkDifferent 23-24 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
+   }
+  },
+  {
+   "file": "v/20261225-ep-evening.mp4",
+   "date": "2026-12-25",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 26 dekabr – 27 dekabr · ailə tədbirləri"
+  },
+  {
+   "file": "v/20261225-ep-morning.mp4",
+   "date": "2026-12-25",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 25 dekabr · 94 tədbir"
+  }
+ ]
+}

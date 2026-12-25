@@ -1,0 +1,182 @@
+{
+ "engine": "3d",
+ "date": "3 dekabr 2026",
+ "kicker": "BİLİRDİNMİ?",
+ "accent": "teal",
+ "cover_time": 1.5,
+ "voice": {
+  "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+  "model": "eleven_v4"
+ },
+ "keywords": [
+  "arxasına",
+  "iki",
+  "Accessibility",
+  "Touch",
+  "Back",
+  "Double",
+  "Screenshot",
+  "hazırdır"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title1": "iPhone-un arxası",
+   "title2": "gizli düymədir!",
+   "source": "Apple Support",
+   "say": [
+    "Bilirdinmi, iPhone-un arxasına iki dəfə toxunub ekran şəkli çəkmək olar? Necə edildiyini göstərirəm."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "focus": "screen",
+   "title": "1-ci addım",
+   "source": "Apple Support",
+   "screen": {
+    "ui": {
+     "header": "Settings",
+     "items": [
+      {
+       "t": "General"
+      },
+      {
+       "t": "Accessibility"
+      },
+      {
+       "t": "Privacy & Security"
+      },
+      {
+       "t": "Battery"
+      }
+     ],
+     "hl": 1
+    }
+   },
+   "say": [
+    "Ayarları aç və Accessibility bölməsinə gir."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "focus": "screen",
+   "title": "2-ci addım",
+   "source": "Apple Support",
+   "screen": {
+    "ui": {
+     "path": "‹ Settings",
+     "header": "Accessibility",
+     "items": [
+      {
+       "t": "VoiceOver"
+      },
+      {
+       "t": "Zoom"
+      },
+      {
+       "t": "Display & Text Size"
+      },
+      {
+       "t": "Touch"
+      }
+     ],
+     "hl": 3
+    }
+   },
+   "say": [
+    "Burada Touch bölməsini seç."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "focus": "screen",
+   "title": "3-cü addım",
+   "source": "Apple Support",
+   "screen": {
+    "ui": {
+     "path": "‹ Accessibility",
+     "header": "Touch",
+     "items": [
+      {
+       "t": "AssistiveTouch"
+      },
+      {
+       "t": "Haptic Touch"
+      },
+      {
+       "t": "Shake to Undo"
+      },
+      {
+       "t": "Back Tap",
+       "value": "Off"
+      }
+     ],
+     "hl": 3
+    }
+   },
+   "say": [
+    "Ən aşağıda Back Tap var, ona toxun."
+   ]
+  },
+  {
+   "type": "phone3d",
+   "focus": "screen",
+   "title": "4-cü addım",
+   "source": "Apple Support",
+   "screen": {
+    "ui": {
+     "path": "‹ Back Tap",
+     "header": "Double Tap",
+     "items": [
+      {
+       "t": "None"
+      },
+      {
+       "t": "App Switcher"
+      },
+      {
+       "t": "Screenshot"
+      },
+      {
+       "t": "Siri"
+      }
+     ],
+     "hl": 2,
+     "note": "Hazırdır!"
+    }
+   },
+   "say": [
+    "Double Tap-ı aç və Screenshot seç.",
+    "İndi arxaya iki dəfə toxun, ekran şəkli hazırdır!"
+   ]
+  },
+  {
+   "type": "cta",
+   "q1": "Bunu bilirdin?",
+   "q2": "Şərhdə yaz!",
+   "options": [
+    [
+     "BİLİRDİM",
+     "green"
+    ],
+    [
+     "YOX",
+     "red"
+    ]
+   ],
+   "handle": "@asifi4884",
+   "say": [
+    "Sən bunu bilirdin? Şərhdə yaz!"
+   ]
+  },
+  {
+   "type": "engage",
+   "title": "Faydalı idi?",
+   "title2": "Dəstək ol!",
+   "handle": "@asifi4884",
+   "say": [
+    "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   ]
+  }
+ ]
+}

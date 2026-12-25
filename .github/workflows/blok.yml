@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q faster-whisper 'av<14' || true
+      - run: pip install -q openai-whisper || true
       - run: python3 blok/run.py
         env: { KEY: '${{ secrets.ELEVENLABS_KEY }}' }
       - if: always()

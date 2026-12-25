@@ -26,11 +26,11 @@ else:
         else: R['lines'][l['id']]=d; print(l['id'],d)
     R['after']=credits()
     try:
-        from faster_whisper import WhisperModel
-        w=WhisperModel('medium',device='cpu',compute_type='int8'); R['heard']={}
+        import whisper
+        w=whisper.load_model('medium'); R['heard']={}
         for l in J['lines']:
             p=f"blok/out/{l['id']}.mp3"
-            if os.path.exists(p): R['heard'][l['id']]=' '.join(x.text for x in w.transcribe(p,language='az')[0])
+            if os.path.exists(p): R['heard'][l['id']]=w.transcribe(p,language='az',fp16=False)['text']
     except Exception as e: R['heard']=str(e)
 R['after']=credits()
 json.dump(R,open(f"blok/out/{J['name']}.json",'w'),ensure_ascii=False,indent=1); print(R['before'],R['after'])

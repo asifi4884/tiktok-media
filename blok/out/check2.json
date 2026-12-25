@@ -1,0 +1,22 @@
+{
+ "before": {
+  "tier": "starter",
+  "character_count": 34801,
+  "character_limit": 40000,
+  "voice_slots_used": 0,
+  "voice_limit": 10,
+  "ERR": null,
+  "msg": null
+ },
+ "lines": {},
+ "after": {
+  "tier": "starter",
+  "character_count": 34801,
+  "character_limit": 40000,
+  "voice_slots_used": 0,
+  "voice_limit": 10,
+  "ERR": null,
+  "msg": null
+ },
+ "heard": "[Errno 2] No such file or directory: 'ffmpeg'"
+}

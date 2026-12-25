@@ -1,23 +1,119 @@
 {
  "mode": "tts",
- "name": "pron4",
+ "name": "ep_20261230b",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v3545c6743ad4",
-   "who": "D",
-   "voice": "Nixt8tE3wPMyiOvLshXG",
-   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
-   "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Sizin evdə Şaхta baba kim olur? Şərhə yaz!"
-  },
-  {
-   "id": "v83247b2b7ffd",
+   "id": "va44805a23e3d",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "[exhausted] Qırх altı... qırх yeddi! Bitdi!"
+   "text": "[excited] Bu gün qısa gündür! Beşdə çıxırıq!"
+  },
+  {
+   "id": "vd3f64f1615d3",
+   "who": "V",
+   "voice": "TF7KyCMQ6527xmM5jUw4",
+   "owner": "02aa258e1ef886bb85341cca60e1607b1c46c91bd66be77ae8af189a1cbfedcf",
+   "vname": "Azerin - Calm and Corporate",
+   "text": "[cheerful] Mən səhərdən hazıram!"
+  },
+  {
+   "id": "v43f9322b57c5",
+   "who": "M",
+   "voice": "ZC26Jx0Yyu7uwWHMnS6j",
+   "owner": "849cbd83ea9299a542f9246e64c6b9d1857465006eba2e78b51108d5b7b4c616",
+   "vname": "Saleh Valehoğlu - Narration",
+   "text": "[serious] Telefonları qutuya! İş günüdür!"
+  },
+  {
+   "id": "v1d6989c75747",
+   "who": "V",
+   "voice": "TF7KyCMQ6527xmM5jUw4",
+   "owner": "02aa258e1ef886bb85341cca60e1607b1c46c91bd66be77ae8af189a1cbfedcf",
+   "vname": "Azerin - Calm and Corporate",
+   "text": "[whispering] İki dəqiqə qalıb..."
+  },
+  {
+   "id": "v30b54c0840db",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[whispering] Nəfəs alma, vaxt uzanır!"
+  },
+  {
+   "id": "vb494b897723b",
+   "who": "M",
+   "voice": "ZC26Jx0Yyu7uwWHMnS6j",
+   "owner": "849cbd83ea9299a542f9246e64c6b9d1857465006eba2e78b51108d5b7b4c616",
+   "vname": "Saleh Valehoğlu - Narration",
+   "text": "[calm] Səbir, dostlar. Saat düz işləyir."
+  },
+  {
+   "id": "v74b534dd8019",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[exhausted] Yenə iki dəqiqə?!"
+  },
+  {
+   "id": "v7799c4fba39f",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[shouting] Rauf! Saat səkkizdir, haradasan?"
+  },
+  {
+   "id": "v8236c1888531",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[confused] Nənə, hələ beş olmayıb!"
+  },
+  {
+   "id": "v61c7913cfd81",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "Oğlum, pəncərəyə bax!"
+  },
+  {
+   "id": "va8cbcb9bc696",
+   "who": "V",
+   "voice": "TF7KyCMQ6527xmM5jUw4",
+   "owner": "02aa258e1ef886bb85341cca60e1607b1c46c91bd66be77ae8af189a1cbfedcf",
+   "vname": "Azerin - Calm and Corporate",
+   "text": "[shouting] Saatın batareyası bitib!"
+  },
+  {
+   "id": "vb025a00c23a9",
+   "who": "M",
+   "voice": "ZC26Jx0Yyu7uwWHMnS6j",
+   "owner": "849cbd83ea9299a542f9246e64c6b9d1857465006eba2e78b51108d5b7b4c616",
+   "vname": "Saleh Valehoğlu - Narration",
+   "text": "[cheerful] Nə olsun? Sabah istirahətdir!"
+  },
+  {
+   "id": "v9656f7fd888e",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[exhausted] Ömrümün ən uzun qısa günü!"
+  },
+  {
+   "id": "v1f814c0bfdee",
+   "who": "D",
+   "voice": "Nixt8tE3wPMyiOvLshXG",
+   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
+   "vname": "Ruslan - Cinematic Azerbaijani",
+   "text": "Bu gün sən işdən neçədə çıxırsan? Şərhə yaz!"
   }
  ]
 }

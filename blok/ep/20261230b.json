@@ -1,0 +1,389 @@
+{
+ "id": "20261230b",
+ "title": "Qısa iş günü",
+ "hook": "Qısaldılmış iş günü…",
+ "caption": "Qısa gün deyirlər, saat isə tərpənmir 🕔 Bu gün sən neçədə çıxırsan? 👇 #bizimblok #azerbaycan #komediya #ofis #yeniil",
+ "scenes": [
+  {
+   "bg": "office",
+   "music": "play",
+   "story": true,
+   "cast": {
+    "R": {
+     "x": 250,
+     "y": 1550
+    },
+    "V": {
+     "x": 830,
+     "y": 1550
+    }
+   },
+   "props": {
+    "dk": {
+     "t": "desk",
+     "x": 540,
+     "y": 1660,
+     "papers": 3,
+     "front": true,
+     "s": 0.8
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Bu gün qısa gündür! Beşdə çıxırıq!",
+     "tone": "[excited]",
+     "set": {
+      "R": {
+       "arm": 0.9,
+       "jump": 1
+      }
+     },
+     "fx": [
+      "confetti"
+     ],
+     "sfx": "cheer"
+    },
+    {
+     "who": "V",
+     "say": "Mən səhərdən hazıram!",
+     "tone": "[cheerful]",
+     "set": {
+      "V": {
+       "arm": 0.7,
+       "hold": "👜"
+      }
+     },
+     "emote": {
+      "V": "💃"
+     }
+    },
+    {
+     "who": "M",
+     "say": "Telefonları qutuya! İş günüdür!",
+     "tone": "[serious]",
+     "set": {
+      "M": {
+       "fromX": 1300,
+       "x": 880,
+       "y": 1560,
+       "arm": 0.5,
+       "hold": "box"
+      },
+      "V": {
+       "x": 560,
+       "mood": "shock",
+       "hold": null
+      },
+      "R": {
+       "x": 210,
+       "mood": "shock"
+      }
+     },
+     "move": 0.7,
+     "delay": 0.4,
+     "sfx": "slam",
+     "emote": {
+      "M": "📵"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "sneak",
+   "cast": {
+    "R": {
+     "x": 190,
+     "y": 1560,
+     "mood": "tired"
+    },
+    "V": {
+     "x": 520,
+     "y": 1560,
+     "mood": "tired"
+    },
+    "M": {
+     "x": 870,
+     "y": 1560
+    }
+   },
+   "beats": [
+    {
+     "card": {
+      "type": "clock",
+      "text": "16:58"
+     },
+     "wait": 1.3,
+     "sfx": [
+      "tick",
+      "tick"
+     ]
+    },
+    {
+     "who": "V",
+     "say": "İki dəqiqə qalıb...",
+     "tone": "[whispering]",
+     "cam": {
+      "on": "V",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "R",
+     "say": "Nəfəs alma, vaxt uzanır!",
+     "tone": "[whispering]",
+     "set": {
+      "R": {
+       "mood": "shock",
+       "arm": 0.6
+      }
+     },
+     "cam": {
+      "on": "R",
+      "z": 1.35
+     },
+     "emote": {
+      "R": "🤫"
+     }
+    },
+    {
+     "who": "M",
+     "say": "Səbir, dostlar. Saat düz işləyir.",
+     "tone": "[calm]",
+     "set": {
+      "M": {
+       "arm": 0.7
+      }
+     }
+    },
+    {
+     "card": {
+      "type": "clock",
+      "text": "16:58"
+     },
+     "wait": 1.2,
+     "sfx": [
+      "tick",
+      "tick"
+     ]
+    },
+    {
+     "who": "R",
+     "say": "Yenə iki dəqiqə?!",
+     "tone": "[exhausted]",
+     "set": {
+      "R": {
+       "mood": "tired",
+       "rot": -8
+      }
+     },
+     "fx": [
+      "zoom"
+     ],
+     "stamp": "16:58?!",
+     "stampAt": 0.4,
+     "stampY": 1080
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "none",
+   "night": 0.42,
+   "story": true,
+   "cast": {
+    "R": {
+     "x": 190,
+     "y": 1560,
+     "mood": "tired"
+    },
+    "V": {
+     "x": 520,
+     "y": 1560,
+     "mood": "sleep"
+    },
+    "M": {
+     "x": 870,
+     "y": 1560,
+     "mood": "tired",
+     "arm": 0.5,
+     "hold": "box"
+    }
+   },
+   "beats": [
+    {
+     "who": "N",
+     "say": "Rauf! Saat səkkizdir, haradasan?",
+     "tone": "[shouting]",
+     "off": true,
+     "sfx": "ring",
+     "delay": 0.7,
+     "set": {
+      "V": {
+       "mood": "shock"
+      },
+      "M": {
+       "mood": "shock"
+      }
+     },
+     "emote": {
+      "M": "📱"
+     }
+    },
+    {
+     "who": "R",
+     "say": "Nənə, hələ beş olmayıb!",
+     "tone": "[confused]"
+    },
+    {
+     "who": "N",
+     "say": "Oğlum, pəncərəyə bax!",
+     "off": true,
+     "set": {
+      "R": {
+       "look": "R",
+       "mood": "shock"
+      }
+     },
+     "emote": {
+      "R": "🌙"
+     },
+     "wait": 0.4
+    },
+    {
+     "who": "V",
+     "say": "Saatın batareyası bitib!",
+     "tone": "[shouting]",
+     "quiet": true,
+     "set": {
+      "V": {
+       "jump": 1,
+       "arm": 0.9
+      }
+     },
+     "fx": [
+      "shake",
+      "burst"
+     ],
+     "stamp": "SAAT DAYANIB!",
+     "nocap": true,
+     "sfx": "boom",
+     "wait": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "toy",
+   "night": 0.42,
+   "story": true,
+   "cast": {
+    "R": {
+     "x": 230,
+     "y": 1560,
+     "mood": "tired"
+    },
+    "V": {
+     "x": 540,
+     "y": 1560,
+     "mood": "angry"
+    },
+    "M": {
+     "x": 870,
+     "y": 1560
+    }
+   },
+   "beats": [
+    {
+     "who": "M",
+     "say": "Nə olsun? Sabah istirahətdir!",
+     "tone": "[cheerful]",
+     "set": {
+      "M": {
+       "arm": 0.8
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Ömrümün ən uzun qısa günü!",
+     "tone": "[exhausted]",
+     "set": {
+      "R": {
+       "x": 330,
+       "rot": -86,
+       "y": 1690,
+       "z": 1800,
+       "mood": "shock"
+      }
+     },
+     "sfx": "crash",
+     "sfxAt": 1.3,
+     "fx": [
+      "shake"
+     ],
+     "cam": {
+      "wide": 1
+     },
+     "wait": 0.5
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Bu gün neçədə",
+   "çıxırsan?"
+  ],
+  "say": "Bu gün sən işdən neçədə çıxırsan? Şərhə yaz!",
+  "cast": [
+   "V",
+   "R"
+  ],
+  "pose": {
+   "R": {
+    "mood": "tired"
+   }
+  },
+  "colors": [
+   "#2f6690",
+   "#3a7ca5"
+  ]
+ },
+ "cover": {
+  "title": [
+   "QISA",
+   "İŞ GÜNÜ"
+  ],
+  "colors": [
+   "#3a7ca5",
+   "#5296bd"
+  ],
+  "cast": [
+   {
+    "id": "R",
+    "x": 240,
+    "y": 1700,
+    "s": 1.08,
+    "mood": "tired"
+   },
+   {
+    "id": "M",
+    "x": 850,
+    "y": 1700,
+    "s": 1.08,
+    "arm": 0.8,
+    "f": -1
+   }
+  ],
+  "front": [
+   {
+    "t": "clock",
+    "x": 545,
+    "y": 1500,
+    "s": 1.4
+   }
+  ]
+ }
+}

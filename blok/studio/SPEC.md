@@ -29,6 +29,12 @@ Beat: `who`,`say` (exact on-screen text, numbers as words), `tone` ("[whispering
 Stage: 1080 wide, floor y≈1500-1560; two people at x≈280 and 800, three at 190/520/870. A table goes in front of people (`front:true`, y≈1690).
 `end`: `ask` two short lines, `say` the question + "Şərhə yaz!", `cast` 2-3 ids, `pose`, `colors`. `cover`: `title` two short lines, `colors`, `cast`, `back`, `front`.
 
+## Topical days (owner's order)
+Every episode should fit the day it is posted. The plan already holds shortened working days, holidays, Halloween, Black Friday, 11.11, exams, school holidays, Formula weekend and football nights; keep those on their dates.
+- Before writing, one web search: what do people in Azerbaijan live through on the target date (officially moved working day, first snow or heat, big match, school break)? If the plan row is "Sərbəst", its category is not "Əsas süjet" and something bigger is on that day, write about that instead (update C, D, E of the row). Never use news about politics, accidents, deaths, crime, illness or prices.
+- Shortened days 2027 (one hour less): 19 Mar, 27 May, 14 Jun, 25 Jun, 30 Dec. Never joke about the reason of the holiday. 19 Jan is shortened too, but because of the memorial day: do not mention it.
+- Football (category "Futbol"): check with one search that the match is still on that date; if moved, use a neutral household topic and move the row. The video is made BEFORE the match: no score, no prediction, no winner. Say "millimiz", "bizim komanda", "böyük oyun", "final": no club, player, coach, broadcaster, opponent country or logo, no betting, no mocking of fans or a loss. The joke is the block watching it: remote control, tea, one ticket, light going out.
+
 ## What makes it good
 25-40 s in total. The conflict is clear in the first 3 s. One idea, three escalating steps, a twist in the last scene, then a question people want to argue about. Lines under ~45 letters, spoken Azerbaijani as neighbours talk, each character stays in character. Something moves or changes on every beat; a pause (`quiet`) before the punchline. Every joke must make sense to someone who sees the page for the first time. Different backgrounds and props from the previous two days. Do not repeat a joke from the last 14 episodes.
 

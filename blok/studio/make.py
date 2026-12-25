@@ -54,7 +54,12 @@ def lines():
         for bi,b in enumerate(s['beats']):
             if b.get('say'): yield (si,bi),b
     yield ('end',0),dict(EP['end'],who='D')
-def tts(b): return ((b.get('tone')+' ') if b.get('tone') else '')+(b.get('tts') or b['say'])
+SAY=json.load(open(f'{H}/pronounce.json'))   # [regex, spelling sent to the voice]; the screen keeps the normal spelling
+def tts(b):
+    x=b.get('tts') or b['say']
+    for a,c in SAY['rules']: x=re.sub(a,c,x)
+    return ((b.get('tone')+' ') if b.get('tone') else '')+x
+SHOW=str.maketrans(SAY['show'])
 def vid(b): return 'v'+hashlib.md5((VO[b['who']]['voice']+'|'+tts(b)).encode()).hexdigest()[:12]
 def job():
     L=[];seen=set()
@@ -95,7 +100,7 @@ def build():
                 if c==']':dep=0;cur=None
                 continue
             if c.isspace(): cur=None;continue
-            p,q=mp(p),mp(q)
+            c=c.translate(SHOW); p,q=mp(p),mp(q)
             if cur is None: cur=[c,round(p,3),round(q,3)];ws.append(cur)
             else: cur[0]+=c;cur[2]=round(q,3)
             if c.isalpha(): vis.append([c.replace('I','ı').replace('İ','i').lower(),round(p,3),round(max(q,p+.04),3)])
@@ -242,7 +247,36 @@ def render():
     sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/l.txt -i {W}/a.wav {A} -af 'apad=pad_dur=0.8,loudnorm=I=-14:TP=-1.5:LRA=11' -shortest {W}/full.mp4")
     sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/ls.txt -i {W}/st.wav {A} -af 'loudnorm=I=-14:TP=-1.5:LRA=11' -shortest {W}/story.mp4")
     for f in('full','story'): d=float(subprocess.run(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {W}/{f}.mp4",shell=True,capture_output=True,text=True).stdout); print(f'{f}.mp4 {d:.2f}s',os.path.getsize(f'{W}/{f}.mp4')//1000,'kB',f'thumbnailOffset={int(n/30*1000+400)}' if f=='full' else '')
-if CMD=='check': sys.exit(0 if check() else 1)
+def pron():
+    """measure the known weak sounds: x must not contain s, e in ver must not be an open ə"""
+    import parselmouth
+    A=align(); bad=0
+    for _,b in lines():
+        i=vid(b); W=[];cur=None;dep=0
+        if i not in A or not os.path.exists(f'{BLOK}/out/{i}.mp3'): continue
+        for c,p,q in zip(*[A[i][k] for k in('characters','character_start_times_seconds','character_end_times_seconds')]):
+            if c=='[':dep=1
+            if dep or c.isspace():
+                if c==']':dep=0
+                cur=None;continue
+            if cur is None: cur=[];W.append(cur)
+            cur.append((c.translate(SHOW).replace('İ','i').replace('I','ı').lower(),p,q))
+        w=f'{W_}/pron.wav'; subprocess.run(['ffmpeg','-v','error','-y','-i',f'{BLOK}/out/{i}.mp3','-ac','1','-ar','44100',w],check=True); S=parselmouth.Sound(w); X=S.values[0]; F=None
+        for cs in W:
+            t=''.join(c[0] for c in cs)
+            for j,(c,p,q) in enumerate(cs):
+                if c=='x' and not re.search('x[sşzcç]|[sşzcç]x',t):
+                    y=X[int(p*44100):int(q*44100)]
+                    if len(y)>400:
+                        P=np.abs(np.fft.rfft(y*np.hanning(len(y))))**2; f=np.fft.rfftfreq(len(y),1/44100); m=f>300; ce=(P[m]*f[m]).sum()/P[m].sum()
+                        if ce>(5000 if 'whisper' in (b.get('tone') or '') else 2900): bad+=1; print('PRON x sounds like "ks":',b['who'],t,int(ce),'|',b['say'])
+                if c=='e' and j==1 and t.startswith('ver') and 'whisper' not in (b.get('tone') or ''):
+                    F=F or S.to_formant_burg(time_step=.005,maximum_formant=5500 if b['who'] in 'NAT' else 5000); v=np.nanmedian([F.get_value_at_time(1,z) for z in np.linspace(p,max(q,p+.04),7)])
+                    if v>590: bad+=1; print('PRON "ver" sounds like "vər":',b['who'],t,int(v),'|',b['say'])
+    print('pron:',bad,'suspicious')
+W_=W
+if CMD=='pron': pron()
+elif CMD=='check': sys.exit(0 if check() else 1)
 elif CMD=='job': assert check(); job()
 elif CMD=='build': build()
 elif CMD=='stills': stills([float(x) for x in sys.argv[3:]] or None)

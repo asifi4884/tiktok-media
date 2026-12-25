@@ -1,111 +1,23 @@
 {
  "mode": "tts",
- "name": "pron2",
+ "name": "pron3",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "r_e2_0",
+   "id": "vbd65db333d09",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "Pulu kim vérib?"
+  },
+  {
+   "id": "v6c9209cde60d",
    "who": "E",
    "voice": "ocQBuvVZ5pyrWVLjoczx",
    "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
    "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[pleading] Rauf, beş manat vér də..."
-  },
-  {
-   "id": "r_e2_1",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[pleading] Rauf, beş manat vér də..."
-  },
-  {
-   "id": "r_e2_2",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[pleading] Rauf, beş manat vér də..."
-  },
-  {
-   "id": "r_e2_3",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Rauf, beş manat vér də..."
-  },
-  {
-   "id": "r_e2_4",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Rauf, beş manat vér də..."
-  },
-  {
-   "id": "r_q4_5",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Rauf, borc vér!"
-  },
-  {
-   "id": "r_q4_6",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Rauf, borc vér!"
-  },
-  {
-   "id": "r_q4_7",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Rauf, borc vér!"
-  },
-  {
-   "id": "r_q4_8",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "Rauf, borc vér!"
-  },
-  {
-   "id": "r_q4_9",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[pleading] Rauf, borc vér!"
-  },
-  {
-   "id": "r_q4_10",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[pleading] Rauf, borc vér!"
-  },
-  {
-   "id": "r_nb_0",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Afərin! Bəs noхud hanı?"
-  },
-  {
-   "id": "r_nb_1",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "Afərin! Bəs noхud hanı?"
+   "text": "[nervous] Pul? Sonra vérəcəklər..."
   }
  ]
 }

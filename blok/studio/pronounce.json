@@ -1,0 +1,27 @@
+{
+ "note": "Spellings that make ElevenLabs say Azerbaijani words correctly. Add a rule when the owner reports a wrong word; choose the spelling by testing takes.",
+ "rules": [
+  [
+   "\\bver",
+   "vér"
+  ],
+  [
+   "\\bVer",
+   "Vér"
+  ],
+  [
+   "noxud",
+   "noхud"
+  ],
+  [
+   "Noxud",
+   "Noхud"
+  ]
+ ],
+ "show": {
+  "é": "e",
+  "É": "E",
+  "х": "x",
+  "Х": "X"
+ }
+}

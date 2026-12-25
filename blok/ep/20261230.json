@@ -326,17 +326,22 @@
      "tone": "[cheerful]",
      "set": {
       "R": {
-       "rot": 88,
-       "y": 1640,
+       "x": 1010,
+       "rot": -86,
+       "y": 1690,
+       "z": 1800,
        "mood": "shock"
       }
      },
      "sfx": "crash",
-     "sfxAt": 0.8,
+     "sfxAt": 0.3,
      "fx": [
       "shake"
      ],
-     "wait": 0.35
+     "cam": {
+      "wide": 1
+     },
+     "wait": 0.4
     }
    ]
   }

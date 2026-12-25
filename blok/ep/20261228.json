@@ -215,7 +215,6 @@
      "sfx": "sad",
      "sfxAt": 0.9,
      "wait": 0.5,
-     "fxAll": [],
      "quiet": true
     }
    ]

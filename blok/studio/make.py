@@ -186,7 +186,7 @@ def sound(SC,TL,D,voice):
             if k%2==1: q=int(.04*SR);add(rng.standard_normal(q)*env(q,110),t,.08 if on else .04)
     mus=mix.copy(); b,a=butter(1,6/(SR/2)); en=np.clip(lfilter(b,a,np.abs(voice))*14,0,1); g2=np.ones(N)*1.5
     for l in TL: g2[max(0,int((l['t0']-.12)*SR)):int((l['t1']+.08)*SR)]=1
-    g2=lfilter(*butter(1,4/(SR/2)),g2); bed=sfx*.48*(1-.5*en)+mus*.45*(1-.72*en)*g2; o=np.tanh((voice*1.55+bed)*1.3)*.85; nv=np.tanh((sfx*.48+mus*.65)*1.3)*.85
+    g2=lfilter(*butter(1,4/(SR/2)),g2); bed=sfx*.46*(1-.68*en)+mus*.45*(1-.72*en)*g2; o=np.tanh((voice*1.55+bed)*1.3)*.85; nv=np.tanh((sfx*.48+mus*.65)*1.3)*.85
     fade=lambda y,s:np.r_[y[:-int(s*SR)],y[-int(s*SR):]*np.linspace(1,0,int(s*SR))]
     def save(f,y): w=wave.open(f'{W}/{f}','wb');w.setparams((1,2,SR,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes());w.close()
     save('a.wav',fade(o,.4)); low=[(l['id'],round(20*np.log10(np.std(voice[int(l['t0']*SR):int(l['t1']*SR)]*1.55)/(np.std(bed[int(l['t0']*SR):int(l['t1']*SR)])+1e-6)))) for l in TL]

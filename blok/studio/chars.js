@@ -10,7 +10,7 @@ let MN=0;const mth=(x,y,who,t)=>{const v=vis(who,t);if(!v)return'';const[w,h,te,
 const wob=u=>u<.7?Math.exp(-u*6)*Math.cos(u*24):0;
 const body=(sy,lean,g,y=0)=>`<g transform="translate(0 ${y}) skewX(${lean}) scale(${2-sy>0?1/Math.sqrt(sy):1} ${sy})">${g}</g>`;
 const talk=(w,t)=>TL.some(l=>l.who==w&&t>=l.t0&&t<l.t1);
-const blink=(t,o)=>((t+o)%3.1)<.12?.08:1;
+let SL=false;const blink=(t,o)=>SL?.08:((t+o)%3.1)<.12?.08:1;
 const st=(w=7)=>`stroke="${K}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
 const limb=(p,c,w)=>`<path d="${p}" fill="none" stroke="${K}" stroke-width="${w+14}" stroke-linecap="round" stroke-linejoin="round"/><path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const hand=(x,y,c,r=34)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${st()}/>`;

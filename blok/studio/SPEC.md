@@ -1,0 +1,39 @@
+# Bizim Blok studio
+
+Animated Azerbaijani comedy serial for TikTok / Instagram Reels / Story `@bizimblok`. One JSON file per episode in `blok/ep/<YYYYMMDD>.json`. All work is on branch **bizim-blok-voice** (never main).
+
+```
+python3 blok/studio/make.py check  blok/ep/X.json     # banned words, structure, credit estimate
+python3 blok/studio/make.py job    blok/ep/X.json     # writes blok/job.json; commit+push -> GitHub Actions makes the voices (~3 min)
+python3 blok/studio/make.py build  blok/ep/X.json     # after pulling blok/out: timeline + sound
+python3 blok/studio/make.py stills blok/ep/X.json     # /tmp/blok_<id>/grid.png, one picture per beat: LOOK AT IT
+python3 blok/studio/make.py render blok/ep/X.json     # full.mp4, story.mp4, cover.png in /tmp/blok_<id>/ (prints thumbnailOffset)
+```
+Needs: ffmpeg, numpy, scipy, playwright+chromium, fonts Montserrat and Noto Color Emoji. Voices are cached by voice+text, so changing pictures costs nothing. `blok/out/heard_*.json` = what a speech recogniser heard (it misreads Azerbaijani often: only a totally different sentence is a problem).
+
+## Characters
+H Həsən dayı (writes everyone's debts in his ledger, stingy, secretly kind) · N Gülsüm nənə (feeds everyone, plov, never accepts "doydum") · B Qurban baba (her husband, always live-streaming, glasses on his forehead) · A Aysel (Elvin's wife, student + young bride) · E Elvin (N+B's grandson, "businessman", always borrowing, brings "əhval-ruhiyyə" instead of gifts) · R Rauf (kind neighbour, everything happens to him) · K Nihad (Rauf's nephew, school leaver, moves in on 28 Jan) · extras U usta, S satıcı, C kuryer, T müəllim, O qonşu · D narrator (end question only).
+Running gags: 1 stəkan duz (2019) never returned; Rauf always pays; the orange cat; "Canlıya çıxıram!"; "Sonra verərəm".
+
+## Episode format
+`id, title, hook` (short banner over the first 2 s), `caption` (one funny line + question + 👇 + the hashtags from the plan), `scenes[]`, `end`, `cover`. Copy the closest existing episode and change it.
+Scene: `bg` stair | kitchen | living | street | snow | yard | hall (wedding) | lift | market | bazaar | office | classroom(board,board2) | bedroom | beach | facade | plain(color); `music` toy (loud, festive) | play | calm | sneak | none; `story:true` = goes into the 16-34 s Story; `night:.3`; `badge` text; `cast` and `props` at the start; `beats[]`.
+Beat: `who`,`say` (exact on-screen text, numbers as words), `tone` ("[whispering]", "[shouting]", "[sad]"… English tag for the voice), `tts` (only if it must be pronounced differently), `off:true` (voice on the phone); or no speech and `wait` seconds. Also `gap` (negative = interrupts), `delay`, `wait` (pause after), `quiet:true` (music stops: use before a punchline).
+ `set`: {id:{x,y,arm 0-1,mood ok|angry|sly|shock|tired|sleep,look L|R,jump:1,rot,z,fromX (enters from off screen: -250 or 1300),hold:"🍉" or a prop name,hat party|chef|santa,santa:1, H: book mic phone, N: plate, B: phone, A: tray book, E: cool:false, R: env bread}} or null = leaves. `move` = seconds of movement.
+ `props`: {name:{t,x,y,s,front:true,fall:1,wob}}; t: plov bowl table(w,cloth) yolka(lights) fikus door(open,n,c) fridge(full) sofa chair tv(e) sign(text "A|B",fs,c) envelope cart(n) samovar car cat(santa,run,f) lamp clock box gift, or `e:"🍉"` for any emoji.
+ `card` = full-screen insert: clock{text} list{title,rows[[a,b]],mark,step,scroll,count[a,b]} calc{steps[[label,value]]} live{e|scene:"ceiling",views[a,b],bg} chat{title,rows[[name,text,mine]]} text{text:"A|B",e}.
+ `fx`: shake burst zoom confetti fireworks; `stamp` big word (or two), `nocap:true` with it; `emote` {id:"😅"}; `cam` {on,z} or {wide:1}; `sfx` boom slam whoosh pop ding tick ring doorbell knock meow rooster snore cheer sad drum cash horn crash boing write splash door beep gasp steps laugh.
+Stage: 1080 wide, floor y≈1500-1560; two people at x≈280 and 800, three at 190/520/870. A table goes in front of people (`front:true`, y≈1690).
+`end`: `ask` two short lines, `say` the question + "Şərhə yaz!", `cast` 2-3 ids, `pose`, `colors`. `cover`: `title` two short lines, `colors`, `cast`, `back`, `front`.
+
+## What makes it good
+25-40 s in total. The conflict is clear in the first 3 s. One idea, three escalating steps, a twist in the last scene, then a question people want to argue about. Lines under ~45 letters, spoken Azerbaijani as neighbours talk, each character stays in character. Something moves or changes on every beat; a pause (`quiet`) before the punchline. Every joke must make sense to someone who sees the page for the first time. Different backgrounds and props from the previous two days. Do not repeat a joke from the last 14 episodes.
+
+## Hard rules (owner's order)
+- No politics of any kind: government, officials, laws, prices/economy/currency as criticism, elections, war, army, police, borders, other countries or peoples, protests, historical disputes.
+- No swearing, insults, humiliating words, body shaming, threats, violence, sexual content, alcohol, tobacco, gambling, drugs. "Qədəh" scenes use tea or compote.
+- No jokes about religion, worship, fasting, prayer, funerals, illness, disability, ethnicity, regions or accents. On religious holidays only the family table, guests, sweets.
+- No real people, brands, companies, apps, shops, channels, songs or universities by name.
+- No medical, financial or legal advice. Children only in safe everyday situations.
+- No comedy on memorial days: 20 Jan, 26 Feb, 31 Mar, 15 Jun, 27 Sep, 12 Dec (plan status "Video yoxdur"): post nothing. State holidays: a plain warm greeting or an ordinary household story, never a joke about the holiday.
+- `make.py check` must pass; it only catches words, so also read every line yourself as a strict moderator. In doubt, choose a more innocent joke.

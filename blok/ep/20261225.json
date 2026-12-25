@@ -67,16 +67,17 @@
      "who": "M",
      "say": "Deməli, az qalıb!",
      "tone": "[cheerful]",
-     "fx": [
-      "zoom"
-     ],
      "set": {
       "R": {
        "mood": "shock",
        "rot": -10
       }
      },
-     "sfx": "boing"
+     "sfx": "boing",
+     "cam": {
+      "wide": 1,
+      "z": 1.12
+     }
     },
     {
      "wait": 0.75,

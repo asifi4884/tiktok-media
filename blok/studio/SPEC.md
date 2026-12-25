@@ -30,6 +30,10 @@ Beat: `who`,`say` (exact on-screen text, numbers as words), `tone` ("[whispering
 Stage: 1080 wide, floor y≈1500-1560; two people at x≈280 and 800, three at 190/520/870. A table goes in front of people (`front:true`, y≈1690).
 `end`: `ask` two short lines, `say` the question + "Şərhə yaz!", `cast` 2-3 ids, `pose`, `colors`. `cover`: `title` two short lines, `colors`, `cast`, `back`, `front`.
 
+## Publishing files
+`bash blok/studio/publish.sh /tmp/blok_<id>/<YYYYMMDD>.mp4 /tmp/blok_<id>/<YYYYMMDD>-story.mp4` (copy full.mp4 and story.mp4 to those names first) puts the videos on branch bizim-blok-video (one commit, force-pushed, newest 8 files) and prints the URLs for Buffer upload_asset. Never commit videos to bizim-blok-voice: the repository is already over 2 GB. Raw links are cached for 5 minutes: a corrected file needs a new name.
+A scene beat may carry `title`: {t:"NAME",sub:"who it is",c:"#colour",y:330,d:1} = name plate for a new character (hidden while somebody speaks).
+
 ## Topical days (owner's order)
 Every episode should fit the day it is posted. The plan already holds shortened working days, holidays, Halloween, Black Friday, 11.11, exams, school holidays, Formula weekend and football nights; keep those on their dates.
 - Before writing, one web search: what do people in Azerbaijan live through on the target date (officially moved working day, first snow or heat, big match, school break)? If the plan row is "Sərbəst", its category is not "Əsas süjet" and something bigger is on that day, write about that instead (update C, D, E of the row). Never use news about politics, accidents, deaths, crime, illness or prices.
@@ -38,7 +42,7 @@ Every episode should fit the day it is posted. The plan already holds shortened 
 - Football (category "Futbol"): check with one search that the match is still on that date; if moved, use a neutral household topic and move the row. The video is made BEFORE the match: no score, no prediction, no winner. Say "millimiz", "bizim komanda", "böyük oyun", "final": no club, player, coach, broadcaster, opponent country or logo, no betting, no mocking of fans or a loss. The joke is the block watching it: remote control, tea, one ticket, light going out.
 
 ## What makes it good
-25-40 s in total. The conflict is clear in the first 3 s. One idea, three escalating steps, a twist in the last scene, then a question people want to argue about. Lines under ~45 letters, spoken Azerbaijani as neighbours talk, each character stays in character. Something moves or changes on every beat; a pause (`quiet`) before the punchline. Every joke must make sense to someone who sees the page for the first time. Different backgrounds and props from the previous two days. Do not repeat a joke from the last 14 episodes.
+**50-62 s in total (owner's order: about one minute, so the joke has time to be understood)**: 4-5 scenes, 15-20 spoken lines, 550-750 letters of speech. Use the extra time for a clear set-up (who wants what, why it matters), a reaction shot after each joke and 0.3-0.5 s of silence before punchlines; never for filler, repeats or slower speech. If an idea is only good for 40 s, add a second complication instead of stretching. The conflict is clear in the first 3 s. One idea, three or four escalating steps, a twist in the last scene, then a question people want to argue about. Lines under ~45 letters, spoken Azerbaijani as neighbours talk, each character stays in character. Something moves or changes on every beat; a pause (`quiet`) before the punchline. Every joke must make sense to someone who sees the page for the first time. Different backgrounds and props from the previous two days. Do not repeat a joke from the last 14 episodes.
 
 ## Hard rules (owner's order)
 - No politics of any kind: government, officials, laws, prices/economy/currency as criticism, elections, war, army, police, borders, other countries or peoples, protests, historical disputes.

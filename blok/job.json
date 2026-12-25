@@ -1,1 +1,1 @@
-{"mode":"list","name":"voices","queries":["language=az","search=grandmother","search=grandpa","age=old&gender=female&sort=cloned_by_count"]}
+{"mode":"list","name":"voices_tr","queries":["language=tr&age=old","language=tr&gender=female&age=middle_aged","language=tr&search=dede","language=tr&search=nine"]}

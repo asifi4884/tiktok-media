@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-13",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 13 dekabr · 113 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-13",
    "slot": "am",
    "topic": "Şayiə: iPhone 21 'Privacy Island' — Dynamic Island-dakı Live Activities (bəlkə bildirişlər) yandan baxanda qara qutu kimi görünür; Ice Universe/Weibo 11 dek, Apple təsdiqləməyib; Samsung Galaxy S26 Ultra Privacy Display-də var (AppleInsider, iDrop News 11 dekabr)",
    "cover": {
@@ -499,6 +493,16 @@
    "date": "2026-12-25",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 25 dekabr · 94 tədbir"
+  },
+  {
+   "file": "v/20261225-pm-iphone-20-pro-glass.mp4",
+   "date": "2026-12-25",
+   "slot": "pm",
+   "topic": "Şayiə: iPhone 20 Pro-nun dörd tərəfdən əyri ön şüşəsi sızdı (Ice Universe, 25 dek; guya Foxconn, mənbə şübhəlidir) — ekran 6.3→6.4 düym, Dynamic Island qalır, sentyabr 2027, 20 illik yubiley (Mənbə: 9to5Mac, AppleInsider, GSMArena)",
+   "cover": {
+    "variant": 0,
+    "palette": 4
+   }
   }
  ]
 }

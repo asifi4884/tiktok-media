@@ -1,0 +1,128 @@
+{
+ "file": "v/20261225-ep-morning.mp4",
+ "date": "2026-12-25",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 25 dekabr · 94 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Cümə, 25 dekabr · 94 tədbir",
+    "count": 94,
+    "icons": [
+     "⚽",
+     "🧸",
+     "🎭",
+     "🎵"
+    ],
+    "say": "Bu gün Azərbaycanda doxsan dörd tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Zaqatala – Şahdağ Qusar, Birinci Liqa",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "25",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "14:00",
+     "venue": "Zaqatala Olimpiya İdman Kompleksinin stadionu",
+     "city": "Zaqatala",
+     "big": false,
+     "range": null
+    },
+    "say": "Saat on dörddə Zaqatalada Zaqatala ilə Şahdağ Qusar qarşılaşır."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Maşa və Ayı \"Yeni İl Tamaşası\" – Qazax",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "25",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "15:00",
+     "venue": "Qazax Rayon Mədəniyyət Mərkəzi",
+     "city": "Qazax",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də saat on beşdə Qazax Rayon Mədəniyyət Mərkəzində: Maşa və Ayı Yeni İl Tamaşası, Qazax."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Komedixana – “Xaş Havası”",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "25",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "20:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra saat iyirmidə Heydər Əliyev Sarayında: Komedixana, Xaş Havası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "NO LAND – solo konsert",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "25",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": "20:00",
+     "venue": "Hayal Kahvesi",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin saat iyirmidə Hayal Kahvesində: NO LAND, solo konsert."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Hopper və çılğın dəstəsi: Xəzinə axtarışında",
+     "cat": "cinema",
+     "icon": "🎬",
+     "catLabel": "Kino",
+     "day": "25",
+     "mon": "dek",
+     "wday": "Cümə",
+     "time": null,
+     "venue": "City Cinema (City Park Mall)",
+     "city": "Bakı",
+     "big": false,
+     "range": "25 dekabr – 13 yanvar"
+    },
+    "say": "Ardınca bu gün City Park Mall-dakı City Cinema kinoteatrında: Hopper və çılğın dəstəsi: Xəzinə axtarışında."
+   },
+   {
+    "type": "cta",
+    "line": "Bütün tədbirlər bir yerdə",
+    "say": "Daha çox tədbir üçün Event Pulse nöqtə a zet saytına keçin. Hər gün yenilənir, izləməyi unutmayın!"
+   }
+  ]
+ }
+}

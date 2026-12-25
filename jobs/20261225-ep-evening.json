@@ -1,0 +1,96 @@
+{
+ "file": "v/20261225-ep-evening.mp4",
+ "date": "2026-12-25",
+ "slot": "ep",
+ "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 26 dekabr – 27 dekabr · ailə tədbirləri",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "UŞAQLARLA",
+    "title": "Həftəsonu uşaqlarla hara?",
+    "sub": "26 dekabr – 27 dekabr · ailə tədbirləri",
+    "count": 9,
+    "icons": [
+     "🧸"
+    ],
+    "say": "Həftəsonu uşaqlarla hara getmək olar? Sizin üçün seçdik."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Dənizkənarı Milli Parkda açıq buz meydançası",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "14",
+     "mon": "dek",
+     "wday": "Bazar ertəsi",
+     "time": null,
+     "venue": "Dənizkənarı Milli Park (Bakı Bulvarı)",
+     "city": "Bakı",
+     "big": false,
+     "range": "14 dekabr – 5 yanvar"
+    },
+    "say": "Həftəsonu Dənizkənarı Milli Parkda açıq buz meydançası işləyir."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Qar Kraliçası\" tamaşası (seanslar 10:00, 12:00, 14:00, 16:00)",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "10:00",
+     "venue": "Azərbaycan Dövlət Akademik Milli Dram Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də şənbə, iyirmi altı dekabr saat ondan Milli Dram Teatrında: Qar Kraliçası tamaşası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Cırtdan: Şaxta Babanın ad günü",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "11:00",
+     "venue": "Bakı Konqres Mərkəzi",
+     "city": "Bakı",
+     "big": false,
+     "range": "26 dekabr – 5 yanvar"
+    },
+    "say": "Sonra şənbə, iyirmi altı dekabr saat on birdə Bakı Konqres Mərkəzində: Cırtdan: Şaxta Babanın ad günü."
+   },
+   {
+    "type": "feature",
+    "icon": "⚡",
+    "title": "Hər səhər avtomatik yenilənir",
+    "text": "Bilet saytları, rəsmi mənbələr və regional xəbərlər hər gün yoxlanılır — 634 tədbir bir yerdə.",
+    "say": "Bilirdinizmi? Hər səhər avtomatik yenilənir. Bilet saytları, rəsmi mənbələr və regional xəbərlər hər gün yoxlanılır, altı yüz otuz dörd tədbir bir yerdə."
+   },
+   {
+    "type": "cta",
+    "line": "Həftənizi indidən planlayın",
+    "say": "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"
+   }
+  ]
+ }
+}

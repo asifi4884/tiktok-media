@@ -2,22 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-12",
-   "slot": "pm",
-   "topic": "Apple Fransadakı Qrenobl Texnologiya Mərkəzini göstərdi: iPhone kamera sensorları, linzalar, lazerlər; iPhone 18 Pro ekran altı Face ID (kiçik Dynamic Island), iPhone Duo ekran altı yaxınlıq sensoru, LiDAR; 300 mm prototip lövhələr, piksellər tükdən ~40 dəfə incə (Apple Newsroom, MacRumors 9 dek, The Apple Post 10 dek)",
-   "cover": {
-    "variant": 3,
-    "palette": 1
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-13",
-   "slot": "ep",
-   "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 14 dekabr – 20 dekabr"
-  },
-  {
-   "file": null,
    "date": "2026-12-13",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 13 dekabr · 113 tədbir"
@@ -179,19 +163,19 @@
    }
   },
   {
-   "file": "v/20261217-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-17",
    "slot": "ep",
    "topic": "EventPulse evening: Həftəsonu nə var? — 19 dekabr – 20 dekabr · 179 tədbir"
   },
   {
-   "file": "v/20261217-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-17",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 17 dekabr · 103 tədbir"
   },
   {
-   "file": "v/20261217-am-apple-micron-modem.mp4",
+   "file": null,
    "date": "2026-12-17",
    "slot": "am",
    "topic": "Apple və Micron $8.5 mlrd müqavilə: iPhone-un öz modemləri üçün LPDDR5X yaddaş birgə dizayn, Virciniyada (Manassas) 2028-dən istehsal, ABŞ-da ilk LPDDR5X, 3100+ iş yeri (Mənbə: MacRumors/Apple Newsroom, 9to5Mac)",
@@ -201,7 +185,7 @@
    }
   },
   {
-   "file": "v/20261217-tip-delete-codes.mp4",
+   "file": null,
    "date": "2026-12-17",
    "slot": "tip",
    "topic": "Bilirdinmi: istifadə olunmuş SMS kodları avtomatik silmək — Settings → General → AutoFill & Passwords → Verification Codes → Delete After Use (Apple Support)",
@@ -211,7 +195,7 @@
    }
   },
   {
-   "file": "v/20261217-pm-ceramic-iphone.mp4",
+   "file": null,
    "date": "2026-12-17",
    "slot": "pm",
    "topic": "Şayiə: Apple 20 illik yubiley iPhone-unu keramik daxili hissələrlə sınayır — test nümunələri yığılıb, arxa şüşə + titan kamera bloku, limitli buraxılış ola bilər, 2027 (Fixed Focus Digital/Weibo; MacRumors, iClarified 15 dek)",
@@ -503,6 +487,18 @@
     "variant": 1,
     "palette": 2
    }
+  },
+  {
+   "file": "v/20261225-ep-evening.mp4",
+   "date": "2026-12-25",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 26 dekabr – 27 dekabr · ailə tədbirləri"
+  },
+  {
+   "file": "v/20261225-ep-morning.mp4",
+   "date": "2026-12-25",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 25 dekabr · 94 tədbir"
   }
  ]
 }

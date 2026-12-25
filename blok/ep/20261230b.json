@@ -213,7 +213,7 @@
     },
     {
      "who": "V",
-     "say": "Eşitmisən? Müdir də paltosunu geyinib!",
+     "say": "Eşitmisən? Müdir də çantasını yığıb!",
      "tone": "[whispering]",
      "emote": {
       "V": "🤫"
@@ -225,7 +225,7 @@
     },
     {
      "who": "M",
-     "say": "Mən? Mən sadəcə... üşüyürəm!",
+     "say": "Mən? Bu... iş çantasıdır!",
      "tone": "[nervous]",
      "set": {
       "M": {
@@ -381,9 +381,8 @@
    "beats": [
     {
      "who": "R",
-     "say": "Bəs niyə heç kim bayıra baxmadı?",
-     "tone": "[confused]",
-     "tts": "Bəs niyə heç kim bayıra baхmadı?"
+     "say": "Bəs niyə heç kim gecəni görmədi?",
+     "tone": "[confused]"
     },
     {
      "who": "M",

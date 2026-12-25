@@ -1,39 +1,39 @@
 {
  "mode": "tts",
- "name": "dec_long2",
+ "name": "dec_long3",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "vbd27f64b38be",
+   "id": "v10e98dd22622",
    "who": "N",
    "voice": "ZgfahluxUmUzBjjL81NN",
    "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
    "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[cheerful] Paхlava da var, bax!"
+   "text": "[cheerful] Tort da var, dad!"
   },
   {
-   "id": "vf09577776d51",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[excited] Canlıya baхın! Qonaq hələ gedir!"
+   "id": "v927c9a419f59",
+   "who": "V",
+   "voice": "TF7KyCMQ6527xmM5jUw4",
+   "owner": "02aa258e1ef886bb85341cca60e1607b1c46c91bd66be77ae8af189a1cbfedcf",
+   "vname": "Azerin - Calm and Corporate",
+   "text": "[whispering] Eşitmisən? Müdir də çantasını yığıb!"
   },
   {
-   "id": "vf921180630b4",
+   "id": "v44fc28d3577a",
+   "who": "M",
+   "voice": "ZC26Jx0Yyu7uwWHMnS6j",
+   "owner": "849cbd83ea9299a542f9246e64c6b9d1857465006eba2e78b51108d5b7b4c616",
+   "vname": "Saleh Valehoğlu - Narration",
+   "text": "[nervous] Mən? Bu... iş çantasıdır!"
+  },
+  {
+   "id": "v47c64e77745a",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "[exhausted] Qırх yeddi dənə!"
-  },
-  {
-   "id": "v55de2fffa843",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[confused] Bəs niyə heç kim bayıra baхmadı?"
+   "text": "[confused] Bəs niyə heç kim gecəni görmədi?"
   }
  ]
 }

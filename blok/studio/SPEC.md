@@ -31,7 +31,7 @@ Stage: 1080 wide, floor y≈1500-1560; two people at x≈280 and 800, three at 1
 `end`: `ask` two short lines, `say` the question + "Şərhə yaz!", `cast` 2-3 ids, `pose`, `colors`. `cover`: `title` two short lines, `colors`, `cast`, `back`, `front`.
 
 ## Publishing files
-`bash blok/studio/publish.sh /tmp/blok_<id>/<YYYYMMDD>.mp4 /tmp/blok_<id>/<YYYYMMDD>-story.mp4` (copy full.mp4 and story.mp4 to those names first) puts the videos on branch bizim-blok-video (one commit, force-pushed, newest 16 files) and prints the URLs for Buffer upload_asset. Never commit videos to bizim-blok-voice: the repository is already over 2 GB. Raw links are cached for 5 minutes: a corrected file needs a new name.
+`bash blok/studio/publish.sh /tmp/blok_<id>/<YYYYMMDD>.mp4 /tmp/blok_<id>/<YYYYMMDD>-story.mp4` (copy full.mp4 and story.mp4 to those names first) puts the videos on branch bizim-blok-video (one commit, force-pushed, newest 18 files) and prints the URLs for Buffer upload_asset. Never commit videos to bizim-blok-voice: the repository is already over 2 GB. Raw links are cached for 5 minutes: a corrected file needs a new name.
 A scene beat may carry `title`: {t:"NAME",sub:"who it is",c:"#colour",y:330,d:1} = name plate for a new character (hidden while somebody speaks).
 
 ## Topical days (owner's order)

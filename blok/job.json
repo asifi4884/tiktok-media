@@ -1,23 +1,23 @@
 {
  "mode": "tts",
- "name": "pron3",
+ "name": "pron4",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "vbd65db333d09",
+   "id": "v3545c6743ad4",
+   "who": "D",
+   "voice": "Nixt8tE3wPMyiOvLshXG",
+   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
+   "vname": "Ruslan - Cinematic Azerbaijani",
+   "text": "Sizin evdə Şaхta baba kim olur? Şərhə yaz!"
+  },
+  {
+   "id": "v83247b2b7ffd",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "Pulu kim vérib?"
-  },
-  {
-   "id": "v6c9209cde60d",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[nervous] Pul? Sonra vérəcəklər..."
+   "text": "[exhausted] Qırх altı... qırх yeddi! Bitdi!"
   }
  ]
 }

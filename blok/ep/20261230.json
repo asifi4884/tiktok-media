@@ -282,7 +282,8 @@
     {
      "who": "R",
      "say": "Qırx yeddi dənə!",
-     "tone": "[exhausted]"
+     "tone": "[exhausted]",
+     "tts": "Qırх yeddi dənə!"
     },
     {
      "who": "S",

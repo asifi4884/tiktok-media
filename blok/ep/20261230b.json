@@ -382,7 +382,8 @@
     {
      "who": "R",
      "say": "Bəs niyə heç kim bayıra baxmadı?",
-     "tone": "[confused]"
+     "tone": "[confused]",
+     "tts": "Bəs niyə heç kim bayıra baхmadı?"
     },
     {
      "who": "M",

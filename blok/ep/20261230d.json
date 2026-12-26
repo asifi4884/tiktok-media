@@ -1,0 +1,527 @@
+{
+ "id": "20261230d",
+ "title": "Əməliyyat 17: gizli qapı",
+ "hook": "2-ci hissə: Həsən dayı bilməsin!",
+ "caption": "Dünyanın ən səs-küylü gizli əməliyyatı 🤫 İçəridə kim gözləyir? 👇 Final sabah 14:00 #bizimblok #azerbaycan #komediya #qonsu #kesfet",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "story": true,
+   "music": "sneak",
+   "night": 0.15,
+   "cast": {
+    "N": {
+     "x": 210,
+     "y": 1560
+    },
+    "R": {
+     "x": 540,
+     "y": 1540,
+     "hold": "🗝️",
+     "arm": 0.8
+    },
+    "B": {
+     "x": 870,
+     "y": 1560
+    }
+   },
+   "beats": [
+    {
+     "who": "N",
+     "say": "Bayram gecəsi heç bir qonşu tək qalmaz!",
+     "tone": "[determined]",
+     "cam": {
+      "on": "N",
+      "z": 1.3
+     },
+     "set": {
+      "N": {
+       "arm": 0.9
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Açar məndədir. Bəs Həsən dayı bilir?",
+     "tone": "[whispering]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "N",
+     "say": "Bilsə, qoymaz! Ona görə tam sakit gedirik.",
+     "tone": "[whispering]",
+     "cam": {
+      "on": "N",
+      "z": 1.4
+     }
+    },
+    {
+     "who": "B",
+     "say": "Mən kölgə kimiyəm, heç kim eşitməz!",
+     "tone": "[loud and proud]",
+     "cam": {
+      "on": "B",
+      "z": 1.3
+     },
+     "set": {
+      "B": {
+       "arm": 1
+      }
+     },
+     "sfx": "boing",
+     "wait": 0.15
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "story": true,
+   "music": "calm",
+   "night": 0.3,
+   "cast": {
+    "H": {
+     "x": 780,
+     "y": 1540
+    },
+    "F": {
+     "x": 230,
+     "y": 1600,
+     "s": 1.12
+    },
+    "J": {
+     "x": 470,
+     "y": 1610,
+     "s": 1.05,
+     "mood": "sleep"
+    }
+   },
+   "beats": [
+    {
+     "who": "F",
+     "say": "Baba, bizə nağıl danış!",
+     "tone": "[sweet]",
+     "cam": {
+      "on": "F",
+      "z": 1.35
+     },
+     "set": {
+      "F": {
+       "arm": 0.7
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Biri var idi, biri yox idi, bir borclu var idi...",
+     "tone": "[storytelling, sleepy]",
+     "cam": {
+      "on": "H",
+      "z": 1.25
+     }
+    },
+    {
+     "wait": 1.5,
+     "sfx": "snore",
+     "set": {
+      "H": {
+       "mood": "sleep"
+      }
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     }
+    },
+    {
+     "who": "F",
+     "say": "Baba yatdı. Başlayın!",
+     "tone": "[whispering into phone]",
+     "cam": {
+      "on": "F",
+      "z": 1.45
+     },
+     "set": {
+      "F": {
+       "hold": "📱",
+       "mood": "sly",
+       "arm": 0.8
+      }
+     },
+     "wait": 0.15
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "music": "none",
+   "night": 0.35,
+   "cast": {
+    "N": {
+     "x": 135,
+     "y": 1570,
+     "s": 0.8,
+     "z": 3,
+     "mood": "sly"
+    },
+    "E": {
+     "x": 330,
+     "y": 1520,
+     "s": 0.8,
+     "z": 1,
+     "mood": "sly"
+    },
+    "B": {
+     "x": 520,
+     "y": 1575,
+     "s": 0.8,
+     "z": 3,
+     "mood": "sly"
+    },
+    "R": {
+     "x": 700,
+     "y": 1520,
+     "s": 0.8,
+     "z": 1,
+     "mood": "sly"
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 930,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    }
+   },
+   "beats": [
+    {
+     "wait": 1.1,
+     "quiet": true,
+     "sfx": "tiptoe",
+     "set": {
+      "N": {
+       "x": 165
+      },
+      "E": {
+       "x": 355
+      },
+      "B": {
+       "x": 550
+      },
+      "R": {
+       "x": 735
+      }
+     },
+     "move": 1.0
+    },
+    {
+     "who": "B",
+     "say": "Canlıya çıxıram!",
+     "tone": "[shouting]",
+     "fx": [
+      "shake"
+     ],
+     "set": {
+      "B": {
+       "phone": true,
+       "arm": 1,
+       "mood": "ok"
+      }
+     },
+     "cam": {
+      "on": "B",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "N",
+     "say": "Ay kişi, sus!",
+     "tone": "[angry whisper]",
+     "cam": {
+      "on": "N",
+      "z": 1.4
+     },
+     "set": {
+      "B": {
+       "phone": false,
+       "arm": 0.1,
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "wait": 1.0,
+     "sfx": "ring",
+     "set": {
+      "E": {
+       "mood": "shock",
+       "jump": 1,
+       "arm": 0.8
+      }
+     },
+     "cam": {
+      "on": "E",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "E",
+     "say": "Alo? Hə, qardaş, pulu sabah verərəm!",
+     "tone": "[whispering, polite]",
+     "cam": {
+      "on": "E",
+      "z": 1.35
+     }
+    },
+    {
+     "wait": 1.35,
+     "sfx": [
+      "crash"
+     ],
+     "fx": [
+      "shake"
+     ],
+     "props": {
+      "q": {
+       "e": "🍳",
+       "x": 240,
+       "y": 1660,
+       "front": true,
+       "fall": 1
+      }
+     },
+     "set": {
+      "N": {
+       "mood": "shock",
+       "jump": 1
+      },
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "emote": {
+      "R": "🤦"
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     }
+    }
+   ]
+  },
+  {
+   "bg": "stair",
+   "music": "none",
+   "night": 0.35,
+   "cast": {
+    "R": {
+     "x": 480,
+     "y": 1550,
+     "hold": "🗝️",
+     "arm": 0.8,
+     "z": 3
+    },
+    "N": {
+     "x": 190,
+     "y": 1570,
+     "s": 0.92
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 830,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e"
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Yaxşı... üç, iki, bir...",
+     "tone": "[whispering, tense]",
+     "quiet": true,
+     "cam": {
+      "on": "R",
+      "z": 1.35
+     },
+     "sfx": "door"
+    },
+    {
+     "who": "H",
+     "say": "Rauf.",
+     "tone": "[cold, quiet]",
+     "quiet": true,
+     "off": true,
+     "sfx": "boom",
+     "sfxAt": 0.0,
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "cam": {
+      "on": "R",
+      "z": 1.6
+     },
+     "wait": 0.6
+    }
+   ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "calm",
+   "night": 0.4,
+   "cast": {
+    "H": {
+     "x": 230,
+     "y": 1550
+    },
+    "R": {
+     "x": 520,
+     "y": 1560,
+     "mood": "shock",
+     "s": 0.92
+    }
+   },
+   "props": {
+    "d": {
+     "t": "door",
+     "x": 870,
+     "y": 1500,
+     "n": "17",
+     "c": "#3f6d4e",
+     "open": 0
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "O qapını açma, oğlum.",
+     "tone": "[quiet, sad]",
+     "cam": {
+      "on": "H",
+      "z": 1.4
+     }
+    },
+    {
+     "who": "R",
+     "say": "Dayı, orada kim yaşayır?",
+     "tone": "[whispering]",
+     "cam": {
+      "on": "R",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "H",
+     "say": "On ildir məni görmək istəməyən adam.",
+     "tone": "[sad, quiet]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.55
+     },
+     "set": {
+      "H": {
+       "mood": "tired"
+      }
+     },
+     "wait": 0.6
+    },
+    {
+     "wait": 1.9,
+     "quiet": true,
+     "sfx": "door",
+     "props": {
+      "d": {
+       "open": 0.6
+      }
+     },
+     "set": {
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "move": 1.0,
+     "cam": {
+      "wide": 1,
+      "z": 1.5,
+      "x": 800,
+      "y": 1010
+     }
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Qapını içəridən",
+   "kim açdı?"
+  ],
+  "say": "Qapını içəridən kim açdı? Final sabah!",
+  "cta": "FİNAL sabah 14:00",
+  "cast": [
+   "N",
+   "H",
+   "R"
+  ],
+  "pose": {
+   "R": {
+    "mood": "shock"
+   },
+   "H": {
+    "mood": "shock"
+   }
+  },
+  "colors": [
+   "#1d3326",
+   "#294a37"
+  ]
+ },
+ "cover": {
+  "title": [
+   "GİZLİ",
+   "QAPI"
+  ],
+  "colors": [
+   "#1d3326",
+   "#294a37"
+  ],
+  "back": [
+   {
+    "t": "door",
+    "x": 540,
+    "y": 1640,
+    "n": "17",
+    "c": "#3f6d4e",
+    "s": 0.95
+   }
+  ],
+  "cast": [
+   {
+    "id": "R",
+    "x": 240,
+    "y": 1660,
+    "s": 0.95,
+    "mood": "shock",
+    "hold": "🗝️"
+   },
+   {
+    "id": "H",
+    "x": 850,
+    "y": 1660,
+    "s": 0.92,
+    "mood": "angry",
+    "f": -1
+   }
+  ],
+  "front": []
+ }
+}

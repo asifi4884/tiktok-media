@@ -1,465 +1,568 @@
 {
  "id": "20261227",
- "title": "Biz daha duraq",
- "hook": "“Biz daha duraq” deyən qonaq…",
- "caption": "“Biz daha duraq” = daha 7 saat 🚪 Sizdə rekord neçədir? 👇 #bizimblok #azerbaycan #komediya #qonaq #kesfet",
+ "title": "Yeddinci göz",
+ "hook": "5 saniyə qaranlıq. 12 qutab yoxdur!",
+ "hookY": 1225,
+ "caption": "Videonu geri çək və gözləri say 👀 Yeddinci kim idi? 👇 Davamı sabah 12:00 #bizimblok #azerbaycan #komediya #qonsu #kesfet",
  "scenes": [
   {
    "bg": "living",
-   "badge": "23:00",
    "story": true,
-   "cast": {
-    "H": {
-     "x": 790,
-     "y": 1560
-    },
-    "N": {
-     "x": 270,
-     "y": 1560,
-     "plate": true,
-     "arm": 0.7
-    }
-   },
-   "props": {
-    "tb": {
-     "t": "table",
-     "x": 540,
-     "y": 1690,
-     "w": 560,
-     "cloth": "#fff",
-     "front": true
-    },
-    "s": {
-     "t": "samovar",
-     "x": 540,
-     "y": 1430,
-     "front": true,
-     "s": 0.8
-    }
-   },
-   "beats": [
-    {
-     "who": "H",
-     "say": "Di yaxşı, biz daha duraq.",
-     "set": {
-      "H": {
-       "arm": 0.5
-      }
-     }
-    },
-    {
-     "who": "N",
-     "say": "Hara? Çay təzə dəmlənib!",
-     "tone": "[excited]",
-     "set": {
-      "N": {
-       "jump": 1
-      }
-     }
-    },
-    {
-     "who": "H",
-     "say": "Yox, yox... Bir dənə içim, gedirəm."
-    }
-   ]
-  },
-  {
-   "bg": "kitchen",
-   "badge": "23:40",
    "music": "play",
+   "night": 0.12,
    "cast": {
-    "N": {
-     "x": 270,
-     "y": 1560
-    },
     "H": {
+     "x": 130,
+     "y": 1560,
+     "s": 0.74,
+     "z": 2
+    },
+    "E": {
+     "x": 300,
+     "y": 1500,
+     "s": 0.74,
+     "z": 1
+    },
+    "N": {
+     "x": 465,
+     "y": 1575,
+     "s": 0.74,
+     "z": 2
+    },
+    "R": {
+     "x": 635,
+     "y": 1500,
+     "s": 0.74,
+     "z": 1
+    },
+    "B": {
      "x": 800,
      "y": 1560,
-     "arm": 0.3
+     "s": 0.74,
+     "z": 2
+    },
+    "A": {
+     "x": 955,
+     "y": 1505,
+     "s": 0.74,
+     "z": 1
     }
    },
    "props": {
     "tb": {
      "t": "table",
      "x": 540,
-     "y": 1690,
-     "w": 560,
-     "front": true
+     "y": 1720,
+     "w": 900,
+     "cloth": "#fff",
+     "front": true,
+     "z": 1
+    },
+    "q": {
+     "t": "qutab",
+     "x": 540,
+     "y": 1462,
+     "n": 12,
+     "plate": 1,
+     "front": true,
+     "z": 2
+    },
+    "ph": {
+     "e": "📱",
+     "x": 850,
+     "y": 1462,
+     "front": true,
+     "z": 3,
+     "s": 0.7
     }
    },
    "beats": [
     {
      "who": "N",
-     "say": "Qutab da bişirmişəm, ye!",
+     "say": "On iki qutab, altı nəfər. Hərəyə iki!",
      "tone": "[cheerful]",
-     "props": {
-      "p": {
-       "e": "🫓",
-       "x": 540,
-       "y": 1420,
-       "front": true,
-       "s": 1.3
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     }
+    },
+    {
+     "who": "B",
+     "say": "Canlıdayıq! Hamımız görünürük!",
+     "tone": "[excited]",
+     "cam": {
+      "on": "B",
+      "z": 1.3
+     },
+     "set": {
+      "B": {
+       "arm": 1
       }
      }
     },
     {
-     "who": "H",
-     "say": "Bircə dənə... Üç dənə olsun.",
-     "tone": "[sly]",
+     "who": "E",
+     "say": "Bir dəqiqə, bu işıqları da qoşum!",
+     "tone": "[proud]",
+     "cam": {
+      "on": "E",
+      "z": 1.3
+     },
      "set": {
-      "H": {
-       "mood": "sly",
+      "E": {
        "arm": 0.7
       }
-     }
-    },
-    {
-     "who": "N",
-     "say": "Evə də bağlama qoyuram!",
-     "tone": "[excited]",
-     "set": {
-      "N": {
-       "jump": 1
-      }
      },
      "props": {
-      "g": {
-       "t": "box",
-       "x": 330,
-       "y": 1420,
+      "pg": {
+       "e": "🔌",
+       "x": 350,
+       "y": 1350,
+       "s": 0.9,
        "front": true,
-       "fall": 1
-      },
-      "g2": {
-       "t": "box",
-       "x": 730,
-       "y": 1420,
-       "front": true,
-       "fall": 1
+       "z": 5
       }
      }
-    },
-    {
-     "who": "H",
-     "say": "Ağırdır... Oturum, yüngülləşsin.",
-     "tone": "[sighing]",
-     "set": {
-      "H": {
-       "mood": "tired"
-      }
-     },
-     "wait": 0.3
     }
    ]
   },
   {
-   "bg": "stair",
-   "badge": "00:30",
+   "bg": "dark",
+   "story": true,
+   "music": "none",
+   "lead": 0.7,
+   "tail": 0.05,
+   "cast": {},
+   "beats": [
+    {
+     "wait": 0.45,
+     "sfx": "power",
+     "sfxAt": 0,
+     "cam": {
+      "wide": 1,
+      "z": 1.0
+     }
+    },
+    {
+     "who": "H",
+     "say": "Ay oğul, yenə nə eləmisən?!",
+     "tone": "[shouting]",
+     "off": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.0
+     }
+    },
+    {
+     "who": "E",
+     "say": "Heç nə! Özü söndü!",
+     "tone": "[nervous]",
+     "off": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.0
+     }
+    },
+    {
+     "who": "N",
+     "say": "Qutablara əl vurmayın!",
+     "tone": "[warning]",
+     "off": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.0
+     }
+    },
+    {
+     "wait": 2.7,
+     "seven": 1,
+     "sfx": "tiptoe",
+     "sfxAt": 0.15,
+     "cam": {
+      "wide": 1,
+      "z": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "bg": "living",
+   "story": true,
+   "music": "none",
    "cast": {
     "H": {
-     "x": 800
+     "x": 130,
+     "y": 1560,
+     "s": 0.74,
+     "z": 2,
+     "mood": "shock"
+    },
+    "E": {
+     "x": 300,
+     "y": 1500,
+     "s": 0.74,
+     "z": 1,
+     "mood": "shock"
     },
     "N": {
-     "x": 300
+     "x": 465,
+     "y": 1575,
+     "s": 0.74,
+     "z": 2,
+     "mood": "shock"
+    },
+    "R": {
+     "x": 635,
+     "y": 1500,
+     "s": 0.74,
+     "z": 1,
+     "mood": "shock"
+    },
+    "B": {
+     "x": 800,
+     "y": 1560,
+     "s": 0.74,
+     "z": 2,
+     "mood": "shock"
+    },
+    "A": {
+     "x": 955,
+     "y": 1505,
+     "s": 0.74,
+     "z": 1,
+     "mood": "shock"
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 540,
+     "y": 1720,
+     "w": 900,
+     "cloth": "#fff",
+     "front": true,
+     "z": 1
+    },
+    "q": {
+     "t": "qutab",
+     "x": 540,
+     "y": 1462,
+     "n": 0,
+     "plate": 1,
+     "front": true,
+     "z": 2
+    },
+    "ph": {
+     "e": "📱",
+     "x": 850,
+     "y": 1462,
+     "front": true,
+     "z": 3,
+     "s": 0.7
     }
    },
    "beats": [
     {
-     "card": {
-      "type": "clock",
-      "text": "00:30"
+     "wait": 1.15,
+     "sfx": "light",
+     "sfxAt": 0,
+     "cam": {
+      "wide": 1,
+      "z": 1.25,
+      "x": 540,
+      "y": 1230
      },
-     "wait": 1.0
+     "quiet": true
     },
     {
      "who": "N",
-     "say": "Qapıda söhbət olmaz, bir çay da iç!"
+     "say": "Qutablar hanı?!",
+     "tone": "[shouting]",
+     "fx": [
+      "shake"
+     ],
+     "cam": {
+      "on": "N",
+      "z": 1.4
+     },
+     "set": {
+      "N": {
+       "arm": 1,
+       "jump": 1
+      }
+     }
     },
     {
      "who": "H",
-     "say": "Yox, tələsirəm! Hə, nə deyirdim...",
+     "say": "Heç kim yerindən tərpənməsin!",
+     "tone": "[shouting]",
+     "cam": {
+      "on": "H",
+      "z": 1.45
+     },
      "set": {
       "H": {
-       "arm": 0.6
+       "mood": "angry",
+       "arm": 0.9,
+       "book": true
       }
-     }
+     },
+     "sfx": "sting",
+     "wait": 0.25
     }
    ]
   },
   {
-   "bg": "lift",
-   "badge": "02:00",
+   "bg": "spot",
    "music": "sneak",
    "cast": {
     "H": {
-     "x": 800,
-     "look": "R"
+     "x": 255,
+     "y": 1560,
+     "mood": "angry",
+     "book": true
     },
-    "R": {
-     "x": 360,
-     "mood": "tired"
+    "E": {
+     "x": 800,
+     "y": 1560
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 540,
+     "y": 1740,
+     "w": 1000,
+     "front": true
+    },
+    "m": {
+     "t": "mug",
+     "x": 520,
+     "y": 1480,
+     "front": true
     }
    },
    "beats": [
     {
-     "card": {
-      "type": "clock",
-      "text": "02:00",
-      "a": "#3a2f63",
-      "b": "#463a75"
-     },
-     "wait": 1.0
-    },
-    {
      "who": "H",
-     "say": "Yaxşı, getdim. Hə, bir söz də deyim!",
-     "set": {
-      "H": {
-       "look": "L"
-      }
-     }
+     "say": "Birinci sən gəl! Boynuna al!",
+     "tone": "[serious]"
     },
     {
-     "who": "R",
-     "say": "Dayı, lifti buraxın... Mən işə gedirəm.",
-     "tone": "[tired]",
+     "who": "E",
+     "say": "Yaxşı! Dəftərdən adımı mən silmişəm!",
+     "tone": "[panicking]",
      "set": {
-      "R": {
-       "arm": 0.4
+      "E": {
+       "mood": "shock",
+       "arm": 0.8
       }
      },
      "emote": {
-      "R": "🥱"
+      "E": "😰"
      }
-    }
-   ]
-  },
-  {
-   "bg": "stair",
-   "night": 0.4,
-   "music": "calm",
-   "cast": {
-    "A": {
-     "x": 320,
-     "tray": true,
-     "arm": 0.8,
-     "mood": "sleep"
-    },
-    "H": {
-     "x": 800,
-     "arm": 0.7
-    }
-   },
-   "beats": [
-    {
-     "card": {
-      "type": "clock",
-      "text": "04:00",
-      "a": "#1b2350",
-      "b": "#222b60"
-     },
-     "wait": 1.0
     },
     {
-     "wait": 1.1,
+     "who": "H",
+     "say": "Mən qutabı soruşurdum...",
+     "tone": "[stunned]",
+     "quiet": true,
      "set": {
-      "A": {
-       "mood": "sleep",
-       "rot": -4
+      "H": {
+       "mood": "shock"
       }
      },
-     "sfx": "snore",
      "cam": {
-      "on": "A",
+      "on": "H",
       "z": 1.35
+     },
+     "wait": 0.35
+    },
+    {
+     "who": "B",
+     "say": "Üç aydır televizorun pultunu mən gizlədirəm!",
+     "tone": "[guilty]",
+     "set": {
+      "E": null,
+      "B": {
+       "x": 800,
+       "y": 1560,
+       "mood": "tired"
+      },
+      "H": {
+       "mood": "angry"
+      }
+     },
+     "move": 0.01,
+     "fx": [
+      "zoom"
+     ],
+     "sfx": "slam"
+    },
+    {
+     "who": "N",
+     "say": "Üç ay?!",
+     "tone": "[shouting]",
+     "off": true,
+     "set": {
+      "B": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "emote": {
+      "B": "😱"
      }
     },
     {
      "who": "A",
-     "say": "Buyurun... yenə çay...",
-     "tone": "[sleepy]",
+     "say": "Dünənki plovu hazır almışdım!",
+     "tone": "[crying]",
+     "set": {
+      "B": null,
+      "A": {
+       "x": 800,
+       "y": 1560,
+       "mood": "shock"
+      }
+     },
+     "move": 0.01,
+     "fx": [
+      "zoom"
+     ],
+     "sfx": "slam"
+    },
+    {
+     "who": "N",
+     "say": "Hazır?!",
+     "tone": "[horrified]",
+     "off": true,
+     "fx": [
+      "shake"
+     ],
      "set": {
       "A": {
-       "mood": "ok",
-       "rot": 0
-      }
-     }
-    }
-   ]
-  },
-  {
-   "bg": "stair",
-   "badge": "05:00",
-   "music": "play",
-   "night": 0.25,
-   "cast": {
-    "B": {
-     "x": 280,
-     "phone": true,
-     "arm": 0.9
-    },
-    "H": {
-     "x": 800,
-     "mood": "tired"
-    }
-   },
-   "beats": [
-    {
-     "who": "B",
-     "say": "Canlıya baxın! Qonaq hələ gedir!",
-     "tone": "[excited]",
-     "set": {
-      "B": {
        "jump": 1
       }
      },
-     "tts": "Canlıya baхın! Qonaq hələ gedir!"
+     "emote": {
+      "A": "😭"
+     },
+     "wait": 0.2
     },
     {
-     "card": {
-      "type": "chat",
-      "title": "CANLI ŞƏRHLƏR",
-      "rows": [
-       [
-        "Əli",
-        "Hələ gedir?",
-        0
-       ],
-       [
-        "Nailə",
-        "Yatıb durdum, hələ gedir!",
-        0
-       ],
-       [
-        "Vüqar",
-        "Ayaqqabısını geyinib?",
-        0
-       ],
-       [
-        "Sevil",
-        "Birini geyinib 😂",
-        0
-       ]
-      ]
+     "who": "R",
+     "say": "Vicdanıma and olsun, mən heç nə etməmişəm!",
+     "tone": "[nervous]",
+     "set": {
+      "A": null,
+      "R": {
+       "x": 800,
+       "y": 1560
+      }
      },
-     "wait": 3.0,
-     "sfx": "pop"
+     "move": 0.01,
+     "sfx": "slam"
     },
     {
      "who": "H",
-     "say": "Bu dəqiqə gedirəm! O nə iyidir?",
-     "tone": "[excited]",
+     "say": "Ən şübhəlisi elə budur!",
+     "tone": "[triumphant]",
      "set": {
       "H": {
-       "mood": "sly",
-       "arm": 0.6
+       "arm": 0.9
       }
      }
     },
     {
-     "who": "N",
-     "say": "Səhər yeməyi bişirirəm!",
-     "tone": "[cheerful]",
-     "off": true,
-     "emote": {
-      "H": "😋"
+     "who": "R",
+     "say": "Dayı, bəs siz niyə çeynəyirsiniz?",
+     "tone": "[suspicious]",
+     "quiet": true,
+     "cam": {
+      "on": "R",
+      "z": 1.3
      },
-     "wait": 0.2
+     "wait": 0.1
+    },
+    {
+     "wait": 1.35,
+     "quiet": true,
+     "sfx": "munch",
+     "set": {
+      "H": {
+       "book": false,
+       "hold": "qutab",
+       "mood": "shock",
+       "arm": 0.75
+      }
+     },
+     "cam": {
+      "on": "H",
+      "z": 1.45
+     }
+    },
+    {
+     "who": "H",
+     "say": "Bu... sübutdur. Yoxlayıram!",
+     "tone": "[awkward]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.35
+     },
+     "wait": 0.4
     }
    ]
   },
   {
-   "bg": "stair",
-   "story": true,
-   "music": "play",
+   "bg": "living",
+   "music": "none",
    "cast": {
-    "N": {
-     "x": 250
+    "R": {
+     "x": 280,
+     "y": 1560,
+     "hold": "📱",
+     "arm": 0.8
     },
-    "H": {
-     "x": 600
-    }
-   },
-   "props": {
-    "d": {
-     "t": "door",
-     "x": 930,
-     "y": 1500,
-     "n": "13",
-     "c": "#3a6ea5"
+    "A": {
+     "x": 800,
+     "y": 1560
     }
    },
    "beats": [
     {
+     "who": "R",
+     "say": "Dayanın! Telefon hər şeyi çəkib!",
+     "tone": "[excited]"
+    },
+    {
      "card": {
-      "type": "clock",
-      "text": "06:00",
-      "a": "#f3722c",
-      "b": "#f8854a"
+      "type": "rewind",
+      "phase": "rewind"
      },
-     "wait": 1.2,
-     "sfx": "rooster",
-     "sfxAt": 0.45
+     "wait": 1.0,
+     "sfx": "rewind"
     },
     {
-     "who": "N",
-     "say": "Elə qal, səhər yeməyi də ye!",
-     "tone": "[happy]"
-    },
-    {
-     "who": "H",
-     "say": "Yox! Yol uzaqdır, tələsirəm.",
-     "set": {
-      "H": {
-       "arm": 0.5
-      }
-     }
-    },
-    {
-     "wait": 0.75,
-     "quiet": true,
-     "set": {
-      "H": {
-       "x": 860,
-       "look": "R"
-      }
+     "who": "A",
+     "say": "Bir... iki... üç... dörd... beş... altı.",
+     "tone": "[whispering]",
+     "card": {
+      "type": "rewind",
+      "phase": "count"
      },
-     "props": {
-      "d": {
-       "open": 1
-      }
-     },
-     "sfx": "door",
-     "move": 0.6
-    },
-    {
-     "wait": 0.7,
-     "quiet": true,
-     "set": {
-      "H": null
-     },
-     "props": {
-      "d": {
-       "open": 0
-      }
-     },
-     "sfx": "slam",
-     "move": 0.25,
-     "stamp": "QONŞUDUR!"
+     "wait": 0.35
     },
     {
      "who": "R",
-     "say": "Üç addım. Yeddi saat.",
-     "tone": "[deadpan]",
-     "set": {
-      "R": {
-       "fromX": -200,
-       "x": 600,
-       "mood": "tired"
-      }
+     "say": "Biz altı nəfərik. Bəs bu yeddinci kimdir?!",
+     "tone": "[whispering]",
+     "card": {
+      "type": "rewind",
+      "phase": "seven"
      },
-     "delay": 0.35,
-     "quiet": true,
+     "sfx": "sting",
      "wait": 0.3
     }
    ]
@@ -468,164 +571,188 @@
    "tag": 1,
    "bg": "stair",
    "music": "sneak",
-   "night": 0.38,
+   "night": 0.3,
    "cast": {
     "R": {
-     "x": 300,
-     "y": 1560,
-     "mood": "tired"
+     "x": 130,
+     "y": 1590,
+     "s": 0.85,
+     "mood": "shock"
+    },
+    "H": {
+     "x": 340,
+     "y": 1540,
+     "s": 0.85
+    },
+    "N": {
+     "x": 545,
+     "y": 1600,
+     "s": 0.85
     }
    },
    "props": {
     "d": {
      "t": "door",
-     "x": 800,
+     "x": 850,
      "y": 1500,
      "n": "17",
      "c": "#3f6d4e"
     },
-    "p": {
-     "t": "plov",
-     "x": 640,
-     "y": 1590,
-     "front": true,
-     "s": 0.8
+    "q": {
+     "t": "qutab",
+     "x": 850,
+     "y": 1600,
+     "n": 0,
+     "plate": 2,
+     "s": 0.62
+    },
+    "l": {
+     "e": "✨",
+     "x": 930,
+     "y": 1560,
+     "s": 0.5
     }
    },
    "beats": [
     {
      "who": "R",
-     "say": "Bu yemək burada nə gəzir?",
+     "say": "Hansı oğru boşqabı yuyub qaytarır?",
      "tone": "[confused]",
-     "wait": 0.2
+     "sfx": "knock",
+     "delay": 0.55
     },
     {
-     "wait": 0.8,
-     "quiet": true,
-     "sfx": "door",
+     "who": "H",
+     "say": "“On bir qutab yedim. Duzu azdır.”",
+     "tone": "[reading slowly]",
      "card": {
       "type": "text",
-      "text": "...",
-      "a": "#0b1238",
-      "b": "#0b1238"
-     }
-    },
-    {
-     "who": "R",
-     "say": "Boşqab bomboşdur!",
-     "tone": "[shocked]",
-     "props": {
-      "p": {
-       "t": "bowl",
-       "x": 640,
-       "y": 1590,
-       "s": 0.01
-      },
-      "q": {
-       "e": "🍽️",
-       "x": 640,
-       "y": 1580,
-       "front": true
-      }
+      "text": "On bir qutab|yedim.|Duzu azdır.",
+      "a": "#1b1f3b",
+      "b": "#2a2f5a"
      },
-     "set": {
-      "R": {
-       "mood": "shock",
-       "jump": 1
-      }
-     },
-     "fx": [
-      "zoom"
-     ],
-     "sfx": "gasp"
+     "wait": 0.3
     },
     {
      "who": "N",
-     "say": "Oğlum, on ildir hər gecə belə olur!",
-     "tone": "[whispering]",
+     "say": "Duzu azdır?!",
+     "tone": "[offended, shouting]",
+     "fx": [
+      "shake"
+     ],
      "set": {
       "N": {
-       "fromX": -250,
-       "x": 170,
-       "y": 1580
-      },
-      "R": {
-       "x": 460
+       "mood": "shock",
+       "jump": 1,
+       "arm": 1
       }
      },
+     "cam": {
+      "on": "N",
+      "z": 1.4
+     },
+     "wait": 0.25
+    },
+    {
+     "who": "H",
+     "say": "Mən bu xətti tanıyıram...",
+     "tone": "[whispering]",
      "quiet": true,
+     "set": {
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "cam": {
+      "on": "H",
+      "z": 1.5
+     },
      "wait": 0.35
+    },
+    {
+     "wait": 1.7,
+     "quiet": true,
+     "sfx": "door",
+     "props": {
+      "d": {
+       "open": 0.45,
+       "eyes": 1
+      }
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.7,
+      "x": 850,
+      "y": 1010
+     }
     }
    ]
   }
  ],
  "end": {
   "ask": [
-   "Yeməyi kim",
-   "yeyir?"
+   "Yeddinci",
+   "kim idi?"
   ],
-  "say": "Hər gecə yeməyi kim yeyir? Fikrini yaz, davamı sabah!",
+  "say": "Yeddinci kim idi? Videonu geri çək, gözləri say!",
+  "cta": "Davamı sabah 12:00",
   "cast": [
-   "N",
    "H",
+   "N",
    "R"
   ],
   "pose": {
+   "H": {
+    "book": true
+   },
    "N": {
     "plate": true
-   },
-   "R": {
-    "mood": "tired"
    }
   },
   "colors": [
-   "#0f4c5c",
-   "#165a6b"
-  ],
-  "cta": "Davamı sabah 21:00"
+   "#1b1f3b",
+   "#262c52"
+  ]
  },
  "cover": {
   "title": [
-   "BİZ DAHA",
-   "DURAQ"
+   "YEDDİNCİ",
+   "KİM İDİ?"
   ],
   "colors": [
-   "#0f4c5c",
-   "#165a6b"
-  ],
-  "back": [
-   {
-    "t": "door",
-    "x": 860,
-    "y": 1660,
-    "s": 0.95,
-    "n": "13",
-    "c": "#3a6ea5"
-   }
+   "#1b1f3b",
+   "#2a2f5a"
   ],
   "cast": [
    {
-    "id": "N",
-    "x": 230,
-    "y": 1700,
-    "s": 1.05,
-    "arm": 1,
-    "plate": true
-   },
-   {
-    "id": "A",
-    "x": 540,
-    "y": 1640,
-    "s": 0.95,
-    "arm": 0.9,
-    "tray": true
-   },
-   {
     "id": "H",
-    "x": 830,
-    "y": 1740,
-    "s": 1.02,
-    "arm": 0.6
+    "x": 300,
+    "y": 1640,
+    "mood": "angry",
+    "book": true
+   },
+   {
+    "id": "R",
+    "x": 800,
+    "y": 1640,
+    "mood": "shock",
+    "f": -1
+   }
+  ],
+  "front": [
+   {
+    "t": "table",
+    "x": 540,
+    "y": 1820,
+    "w": 1000,
+    "cloth": "#fff"
+   },
+   {
+    "t": "qutab",
+    "x": 540,
+    "y": 1562,
+    "n": 0,
+    "plate": 1
    }
   ]
  }

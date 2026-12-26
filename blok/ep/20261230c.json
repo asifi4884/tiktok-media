@@ -1,0 +1,429 @@
+{
+ "id": "20261230c",
+ "title": "Əməliyyat 17: ofisdən qaçış",
+ "hook": "1-ci hissə: ofisdən qaçış",
+ "caption": "Qısa iş günü, uzun iclas 🏃 Bu gün səni işdən vaxtında buraxdılar? 👇 2-ci hissə bu axşam 21:00 #bizimblok #azerbaycan #komediya #ofis #isyeri",
+ "scenes": [
+  {
+   "bg": "office",
+   "story": true,
+   "music": "sneak",
+   "cast": {
+    "R": {
+     "x": 260,
+     "y": 1560,
+     "hold": "📱",
+     "arm": 0.8
+    },
+    "V": {
+     "x": 830,
+     "y": 1560
+    }
+   },
+   "props": {},
+   "beats": [
+    {
+     "who": "N",
+     "say": "Rauf! Bu gecə on yeddinci qapını açırıq!",
+     "tone": "[excited, phone voice]",
+     "off": true,
+     "sfx": "ring",
+     "delay": 0.35,
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "N",
+     "say": "Düz beşdə evdə ol, tək getməyək!",
+     "tone": "[commanding, phone voice]",
+     "off": true
+    },
+    {
+     "who": "R",
+     "say": "Bu gün qısa gündür, nənə, gəlirəm!",
+     "tone": "[confident]",
+     "set": {
+      "R": {
+       "mood": "ok",
+       "hold": null
+      }
+     }
+    },
+    {
+     "who": "M",
+     "say": "Qısa gündür? Onda qısa iclas edək!",
+     "tone": "[cheerful]",
+     "set": {
+      "M": {
+       "fromX": 1300,
+       "x": 870,
+       "y": 1560,
+       "arm": 0.9
+      },
+      "V": {
+       "x": 560,
+       "mood": "shock"
+      },
+      "R": {
+       "x": 210,
+       "mood": "shock"
+      }
+     },
+     "move": 0.5,
+     "sfx": "slam",
+     "cam": {
+      "on": "M",
+      "z": 1.25
+     },
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "story": true,
+   "music": "sneak",
+   "night": 0.15,
+   "cast": {
+    "R": {
+     "x": 270,
+     "y": 1580
+    },
+    "V": {
+     "x": 790,
+     "y": 1580,
+     "mood": "sly"
+    }
+   },
+   "beats": [
+    {
+     "who": "V",
+     "say": "Mənim bir planım var.",
+     "tone": "[whispering]",
+     "cam": {
+      "on": "V",
+      "z": 1.4
+     }
+    },
+    {
+     "who": "V",
+     "say": "Saatı düz beşə çəkirik, müdir bizi özü buraxır!",
+     "tone": "[whispering, excited]",
+     "card": {
+      "type": "list",
+      "title": "QAÇIŞ PLANI",
+      "step": 0.75,
+      "rows": [
+       [
+        "1. Saatı çək",
+        "17:00"
+       ],
+       [
+        "2. Sevin",
+        "😀"
+       ],
+       [
+        "3. Qaç",
+        "🏃"
+       ]
+      ]
+     },
+     "wait": 0.2
+    },
+    {
+     "who": "R",
+     "say": "Ömrümdə bundan ağıllı plan eşitməmişəm!",
+     "tone": "[impressed whisper]",
+     "cam": {
+      "on": "R",
+      "z": 1.35
+     }
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "none",
+   "cast": {
+    "M": {
+     "x": 850,
+     "y": 1560
+    },
+    "R": {
+     "x": 220,
+     "y": 1560
+    },
+    "V": {
+     "x": 520,
+     "y": 1560
+    }
+   },
+   "beats": [
+    {
+     "card": {
+      "type": "clock",
+      "text": "17:00"
+     },
+     "wait": 1.1,
+     "sfx": "tick"
+    },
+    {
+     "who": "V",
+     "say": "Vay, saat beş oldu! Hamı evə!",
+     "tone": "[fake surprise]",
+     "set": {
+      "V": {
+       "arm": 1
+      },
+      "R": {
+       "arm": 1,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "M",
+     "say": "Qəribədir... Mən onu gizlicə geri çəkmişdim.",
+     "tone": "[suspicious]",
+     "quiet": true,
+     "cam": {
+      "on": "M",
+      "z": 1.4
+     },
+     "wait": 0.35
+    },
+    {
+     "who": "R",
+     "say": "Geri?! Bəs indi əsl saat neçədir?",
+     "tone": "[horrified]",
+     "cam": {
+      "on": "R",
+      "z": 1.35
+     },
+     "set": {
+      "R": {
+       "mood": "shock",
+       "arm": 0.3
+      }
+     }
+    },
+    {
+     "who": "N",
+     "say": "Rauf! Saat səkkizdir, hamı səni gözləyir!",
+     "tone": "[angry, phone voice]",
+     "off": true,
+     "card": {
+      "type": "clock",
+      "text": "20:00",
+      "a": "#0b1238",
+      "b": "#1b2250"
+     },
+     "sfx": "ring",
+     "wait": 0.15
+    },
+    {
+     "who": "V",
+     "say": "Deməli, biz üç saatdır azadıq?!",
+     "tone": "[devastated]",
+     "cam": {
+      "on": "V",
+      "z": 1.4
+     },
+     "set": {
+      "V": {
+       "mood": "shock",
+       "arm": 0.2
+      }
+     },
+     "fx": [
+      "shake"
+     ],
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "calm",
+   "night": 0.25,
+   "cast": {
+    "M": {
+     "x": 790,
+     "y": 1560,
+     "mood": "tired"
+    },
+    "R": {
+     "x": 280,
+     "y": 1560
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Kamil müəllim, siz niyə evə getmirsiniz?",
+     "tone": "[gentle]"
+    },
+    {
+     "who": "M",
+     "say": "Evdə mənə on kilo kartof soydururlar...",
+     "tone": "[confessing, sad]",
+     "quiet": true,
+     "cam": {
+      "on": "M",
+      "z": 1.4
+     },
+     "emote": {
+      "M": "🥔"
+     },
+     "wait": 0.3
+    },
+    {
+     "who": "M",
+     "say": "Bir iclas da edək, nolar!",
+     "tone": "[begging]",
+     "cam": {
+      "on": "M",
+      "z": 1.3
+     },
+     "set": {
+      "M": {
+       "arm": 1
+      }
+     },
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "tag": 1,
+   "bg": "street",
+   "music": "sneak",
+   "night": 0.4,
+   "cast": {
+    "R": {
+     "x": 300,
+     "y": 1540,
+     "arm": 0.4
+    },
+    "V": {
+     "x": 790,
+     "y": 1540
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Dayan... cibimdə nəsə var.",
+     "tone": "[confused]",
+     "cam": {
+      "on": "R",
+      "z": 1.35
+     }
+    },
+    {
+     "wait": 1.0,
+     "quiet": true,
+     "sfx": "ding",
+     "set": {
+      "R": {
+       "hold": "🗝️",
+       "arm": 0.9,
+       "mood": "shock"
+      }
+     },
+     "cam": {
+      "on": "R",
+      "z": 1.5
+     }
+    },
+    {
+     "who": "V",
+     "say": "Üstündə on yeddi yazılıb!",
+     "tone": "[shocked whisper]",
+     "cam": {
+      "on": "V",
+      "z": 1.35
+     },
+     "set": {
+      "V": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Bütün günü iclasda idim. Bunu kim qoydu?",
+     "tone": "[whispering]",
+     "quiet": true,
+     "cam": {
+      "on": "R",
+      "z": 1.5
+     },
+     "sfx": "sting",
+     "wait": 0.45
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Açarı cibinə",
+   "kim qoydu?"
+  ],
+  "say": "Açarı cibinə kim qoydu? İkinci hissə bu axşam!",
+  "cta": "2-ci hissə bu axşam 21:00",
+  "cast": [
+   "V",
+   "R",
+   "M"
+  ],
+  "pose": {
+   "R": {
+    "mood": "shock"
+   }
+  },
+  "colors": [
+   "#14213d",
+   "#1f335e"
+  ]
+ },
+ "cover": {
+  "title": [
+   "OFİSDƏN",
+   "QAÇIŞ"
+  ],
+  "colors": [
+   "#14213d",
+   "#1f335e"
+  ],
+  "back": [
+   {
+    "t": "clock",
+    "x": 540,
+    "y": 1330,
+    "s": 1.7,
+    "a": -1.2
+   }
+  ],
+  "cast": [
+   {
+    "id": "V",
+    "x": 230,
+    "y": 1640,
+    "s": 0.95,
+    "mood": "shock"
+   },
+   {
+    "id": "R",
+    "x": 820,
+    "y": 1640,
+    "mood": "shock",
+    "f": -1
+   }
+  ],
+  "front": []
+ }
+}

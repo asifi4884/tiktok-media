@@ -1,0 +1,573 @@
+{
+ "id": "20261231b",
+ "title": "Yeni il: boş stul",
+ "hook": "FİNAL: 17-ci qapı açıldı!",
+ "caption": "Bizim Blok-dan yeni iliniz mübarək! 🎄 Zəng edən kimdir? Bir boş stul da siz qoyun 👇 Davamı 1 yanvar 21:00 #bizimblok #azerbaycan #komediya #yeniil #aile",
+ "scenes": [
+  {
+   "bg": "living",
+   "colors": null,
+   "story": true,
+   "music": "sneak",
+   "night": 0.35,
+   "cast": {
+    "R": {
+     "x": 230,
+     "y": 1560,
+     "mood": "shock"
+    },
+    "N": {
+     "x": 840,
+     "y": 1560
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 540,
+     "y": 1700,
+     "w": 520,
+     "front": true
+    },
+    "m1": {
+     "t": "mug",
+     "x": 450,
+     "y": 1440,
+     "front": true,
+     "z": 5,
+     "c": "#3f6d4e"
+    },
+    "m2": {
+     "t": "mug",
+     "x": 640,
+     "y": 1440,
+     "front": true,
+     "z": 5,
+     "c": "#3a6ea5"
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Heç kim yoxdur! Çay isə hələ istidir!",
+     "tone": "[shocked whisper]",
+     "cam": {
+      "on": "R",
+      "z": 1.25
+     }
+    },
+    {
+     "who": "N",
+     "say": "İki stəkan süzülüb. O, kimisə gözləyirdi...",
+     "tone": "[soft, moved]",
+     "cam": {
+      "on": "N",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "H",
+     "say": "Gedək. Bu çay mənim üçün deyil.",
+     "tone": "[hiding sadness]",
+     "set": {
+      "H": {
+       "fromX": -300,
+       "x": 170,
+       "y": 1520,
+       "mood": "tired"
+      },
+      "R": {
+       "x": 480
+      }
+     },
+     "move": 0.6,
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.35
+     },
+     "wait": 0.35
+    }
+   ]
+  },
+  {
+   "bg": "living",
+   "music": "toy",
+   "cast": {
+    "N": {
+     "x": 180,
+     "y": 1560,
+     "arm": 0.9
+    },
+    "E": {
+     "x": 500,
+     "y": 1500,
+     "z": 1450,
+     "hat": "party"
+    },
+    "H": {
+     "x": 850,
+     "y": 1530,
+     "hat": "party"
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 540,
+     "y": 1700,
+     "w": 940,
+     "cloth": "#fff",
+     "front": true
+    },
+    "y": {
+     "t": "yolka",
+     "x": 690,
+     "y": 1480,
+     "s": 0.95,
+     "lights": 1
+    },
+    "s1": {
+     "t": "bowl",
+     "x": 180,
+     "y": 1450,
+     "front": true,
+     "z": 5,
+     "s": 0.95
+    },
+    "s2": {
+     "t": "bowl",
+     "x": 360,
+     "y": 1450,
+     "front": true,
+     "z": 5,
+     "s": 0.95,
+     "c": "#f6d6de"
+    },
+    "s3": {
+     "t": "bowl",
+     "x": 540,
+     "y": 1450,
+     "front": true,
+     "z": 5,
+     "s": 0.95
+    },
+    "s4": {
+     "t": "bowl",
+     "x": 720,
+     "y": 1450,
+     "front": true,
+     "z": 5,
+     "s": 0.95,
+     "c": "#f6d6de"
+    },
+    "s5": {
+     "t": "bowl",
+     "x": 900,
+     "y": 1450,
+     "front": true,
+     "z": 5,
+     "s": 0.95
+    }
+   },
+   "beats": [
+    {
+     "who": "N",
+     "say": "On dördüncü salat! Bəlkə çatmadı?",
+     "tone": "[worried]",
+     "cam": {
+      "on": "N",
+      "z": 1.2
+     }
+    },
+    {
+     "who": "M",
+     "say": "Beş dəqiqəlik gəlmişəm! Kartofdan qaçmışam!",
+     "tone": "[relieved]",
+     "set": {
+      "M": {
+       "fromX": 1300,
+       "x": 860,
+       "y": 1540,
+       "hold": "🧳",
+       "arm": 0.6
+      },
+      "H": {
+       "x": 640
+      }
+     },
+     "move": 0.5,
+     "sfx": "doorbell",
+     "cam": {
+      "on": "M",
+      "z": 1.2
+     }
+    },
+    {
+     "who": "N",
+     "say": "Çox yaxşı! Al, bu kartofları soy!",
+     "tone": "[cheerful, commanding]",
+     "fx": [
+      "zoom"
+     ],
+     "set": {
+      "M": {
+       "mood": "shock",
+       "hold": "🥔"
+      }
+     },
+     "wait": 0.2
+    },
+    {
+     "who": "E",
+     "say": "Mən hamıya əhval-ruhiyyə gətirmişəm!",
+     "tone": "[proud]",
+     "cam": {
+      "on": "E",
+      "z": 1.25
+     },
+     "set": {
+      "E": {
+       "arm": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Dəftərə yazıram: əhval-ruhiyyə, sıfır manat.",
+     "tone": "[deadpan]",
+     "cam": {
+      "on": "H",
+      "z": 1.3
+     },
+     "set": {
+      "H": {
+       "book": true
+      }
+     },
+     "quiet": true,
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "living",
+   "music": "calm",
+   "cast": {
+    "F": {
+     "x": 240,
+     "y": 1610,
+     "s": 1.12
+    },
+    "H": {
+     "x": 570,
+     "y": 1540,
+     "hat": "party"
+    },
+    "J": {
+     "x": 400,
+     "y": 1640,
+     "s": 1.0,
+     "z": 1300
+    }
+   },
+   "props": {
+    "ch": {
+     "t": "chair",
+     "x": 860,
+     "y": 1590,
+     "s": 1.25
+    },
+    "y": {
+     "t": "yolka",
+     "x": 720,
+     "y": 1470,
+     "s": 0.9,
+     "lights": 1
+    }
+   },
+   "beats": [
+    {
+     "who": "F",
+     "say": "Baba, bu boş stul kimindir?",
+     "tone": "[sweet, curious]",
+     "cam": {
+      "on": "F",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "H",
+     "say": "Köhnə bir... tanışın.",
+     "tone": "[quiet, sad]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.4
+     },
+     "set": {
+      "H": {
+       "mood": "tired"
+      }
+     },
+     "wait": 0.4
+    },
+    {
+     "who": "J",
+     "say": "Onda ona da salat qoyaq!",
+     "tone": "[cheerful]",
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     },
+     "props": {
+      "bl": {
+       "t": "bowl",
+       "x": 860,
+       "y": 1300,
+       "s": 1.1
+      }
+     },
+     "set": {
+      "J": {
+       "arm": 1,
+       "jump": 1
+      }
+     },
+     "emote": {
+      "H": "🥹"
+     },
+     "wait": 0.3
+    }
+   ]
+  },
+  {
+   "bg": "yard",
+   "music": "toy",
+   "night": 0.45,
+   "cast": {
+    "R": {
+     "x": 180,
+     "y": 1560,
+     "hat": "party"
+    },
+    "B": {
+     "x": 420,
+     "y": 1530,
+     "hat": "party",
+     "phone": true,
+     "arm": 1
+    },
+    "N": {
+     "x": 640,
+     "y": 1570
+    },
+    "H": {
+     "x": 880,
+     "y": 1540,
+     "hat": "party"
+    }
+   },
+   "beats": [
+    {
+     "who": "B",
+     "say": "Canlıdayıq! Üç... iki... bir!",
+     "tone": "[excited countdown]",
+     "cam": {
+      "on": "B",
+      "z": 1.15
+     }
+    },
+    {
+     "wait": 2.0,
+     "fx": [
+      "fireworks",
+      "confetti"
+     ],
+     "stamp": "YENİ İL!",
+     "set": {
+      "R": {
+       "jump": 1,
+       "arm": 1
+      },
+      "N": {
+       "jump": 1,
+       "arm": 1
+      },
+      "H": {
+       "arm": 0.6
+      }
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     }
+    }
+   ]
+  },
+  {
+   "tag": 1,
+   "bg": "yard",
+   "music": "calm",
+   "night": 0.5,
+   "cast": {
+    "H": {
+     "x": 250,
+     "y": 1560,
+     "hat": "party"
+    }
+   },
+   "props": {
+    "w": {
+     "t": "win",
+     "x": 800,
+     "y": 1180,
+     "s": 1.15,
+     "n": "17",
+     "lit": 1,
+     "sil": 1
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Dayı, on yeddidə işıq yanır!",
+     "tone": "[whispering]",
+     "off": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.2,
+      "x": 700,
+      "y": 1000
+     }
+    },
+    {
+     "wait": 1.3,
+     "sfx": "ring",
+     "quiet": true,
+     "set": {
+      "H": {
+       "phone": true,
+       "mood": "shock",
+       "arm": 0.8
+      }
+     },
+     "cam": {
+      "on": "H",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "G",
+     "say": "Yeni ilin mübarək, Həsən.",
+     "tone": "[warm, quiet, emotional]",
+     "off": true,
+     "quiet": true,
+     "props": {
+      "w": {
+       "arm": 1
+      }
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.45,
+      "x": 790,
+      "y": 990
+     },
+     "wait": 0.5
+    },
+    {
+     "wait": 1.5,
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.6
+     },
+     "emote": {
+      "H": "🥹"
+     },
+     "props": {
+      "w": {
+       "lit": 0
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Yeni iliniz mübarək!",
+   "Zəng edən kimdir?"
+  ],
+  "say": "Yeni iliniz mübarək! Bəs zəng edən kimdir?",
+  "cta": "Davamı 1 yanvar 21:00",
+  "fireworks": 1,
+  "cast": [
+   "B",
+   "H",
+   "E",
+   "N",
+   "R",
+   "A",
+   "M",
+   "V",
+   "F",
+   "J"
+  ],
+  "pose": {
+   "N": {
+    "plate": true
+   },
+   "B": {
+    "phone": true
+   }
+  },
+  "colors": [
+   "#24305e",
+   "#2d3b70"
+  ]
+ },
+ "cover": {
+  "title": [
+   "BOŞ",
+   "STUL"
+  ],
+  "colors": [
+   "#14532d",
+   "#1b6b3a"
+  ],
+  "back": [
+   {
+    "t": "yolka",
+    "x": 800,
+    "y": 1500,
+    "s": 1.05,
+    "lights": 1
+   }
+  ],
+  "cast": [
+   {
+    "id": "H",
+    "x": 280,
+    "y": 1640,
+    "mood": "tired",
+    "arm": 0.3
+   },
+   {
+    "id": "F",
+    "x": 520,
+    "y": 1690,
+    "s": 1.2
+   }
+  ],
+  "front": [
+   {
+    "t": "chair",
+    "x": 830,
+    "y": 1700,
+    "s": 1.35
+   }
+  ]
+ }
+}

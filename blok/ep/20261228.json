@@ -1,630 +1,574 @@
 {
  "id": "20261228",
- "title": "Yolka biznesi",
- "hook": "Elvin yolka biznesi açır…",
- "caption": "İyirmi yolka satıldı, gəlir: sıfır manat 🎄 Sizdə yolka quruldumu? 👇 #bizimblok #azerbaycan #komediya #yeniil #kesfet",
+ "title": "Qəhvə maşını",
+ "hook": "Bir maşın, dörd yalan…",
+ "caption": "Hamı yalan danışır, kamera danışmır 📹 Sizin ofisdə maşını kim sındırır? 👇 Davamı sabah 21:00 #bizimblok #azerbaycan #komediya #ofis #isyeri",
  "scenes": [
   {
-   "bg": "snow",
+   "bg": "office",
    "story": true,
+   "music": "sneak",
    "cast": {
-    "E": {
-     "x": 300,
-     "y": 1540,
-     "arm": 0.7
-    },
-    "R": {
+    "M": {
      "x": 860,
-     "y": 1550
+     "y": 1560,
+     "mood": "shock"
+    },
+    "V": {
+     "x": 210,
+     "y": 1560
     }
    },
    "props": {
-    "y1": {
-     "t": "yolka",
-     "x": 560,
-     "y": 1440,
-     "s": 0.8
-    },
-    "y2": {
-     "t": "yolka",
-     "x": 120,
-     "y": 1430,
-     "s": 0.7
-    },
-    "y3": {
-     "t": "yolka",
-     "x": 960,
-     "y": 1430,
-     "s": 0.72
-    },
-    "sg": {
-     "t": "sign",
-     "x": 545,
-     "y": 1000,
-     "text": "YOLKA|20 ƏDƏD",
-     "fs": 46,
-     "c": "#ffd166"
+    "k": {
+     "t": "coffee",
+     "x": 540,
+     "y": 1500,
+     "broken": 1
     }
    },
    "beats": [
     {
-     "who": "E",
-     "say": "İyirmi yolka almışam. Sabah milyoneram!",
-     "tone": "[confident]"
-    },
-    {
-     "who": "R",
-     "say": "Pulu kim verib?"
-    },
-    {
-     "who": "E",
-     "say": "Sən.",
-     "wait": 0.3,
-     "quiet": true,
+     "who": "M",
+     "say": "Qəhvə maşınını kim sındırıb?!",
+     "tone": "[shouting]",
      "fx": [
-      "zoom"
-     ]
-    },
-    {
-     "who": "R",
-     "say": "Mən?!",
-     "tone": "[shocked]",
-     "set": {
-      "R": {
-       "mood": "shock",
-       "jump": 1
-      }
-     },
-     "fx": [
-      "shake",
-      "burst"
+      "shake"
      ],
-     "stamp": "MƏN?!",
-     "nocap": true,
-     "wait": 0.2
-    },
-    {
-     "who": "R",
-     "say": "Bəs iyirmisini kim alacaq?",
-     "tone": "[worried]",
+     "sfx": "crash",
      "set": {
-      "R": {
-       "mood": "tired"
+      "M": {
+       "arm": 0.9,
+       "mood": "angry"
       }
      }
     },
     {
-     "who": "E",
-     "say": "On doqquzunu qonşular, birini biz!",
-     "tone": "[confident]",
-     "set": {
-      "E": {
-       "arm": 1
-      }
+     "who": "V",
+     "say": "Mən hər şeyi öz gözümlə görmüşəm!",
+     "tone": "[dramatic]",
+     "cam": {
+      "on": "V",
+      "z": 1.3
      },
-     "wait": 0.2
+     "set": {
+      "V": {
+       "arm": 0.8
+      }
+     }
+    },
+    {
+     "who": "M",
+     "say": "Danış, Sevda. Hamısını danış.",
+     "tone": "[serious]",
+     "cam": {
+      "on": "M",
+      "z": 1.4
+     }
     }
    ]
   },
   {
-   "bg": "snow",
+   "bg": "office",
+   "story": true,
+   "music": "sneak",
+   "tint": "#d6457a",
+   "tintK": 0.2,
    "cast": {
-    "E": {
-     "x": 300,
-     "y": 1540,
-     "arm": 0.6
+    "R": {
+     "x": 820,
+     "y": 1560,
+     "mood": "angry",
+     "s": 1.15
     },
-    "H": {
-     "x": 800,
-     "y": 1540
+    "V": {
+     "x": 220,
+     "y": 1560,
+     "mood": "shock",
+     "hold": "🌹"
     }
    },
    "props": {
-    "y1": {
-     "t": "yolka",
-     "x": 560,
-     "y": 1440,
-     "s": 0.8
-    },
-    "y2": {
-     "t": "yolka",
-     "x": 110,
-     "y": 1430,
-     "s": 0.7
+    "k": {
+     "t": "coffee",
+     "x": 540,
+     "y": 1500
     }
    },
    "beats": [
     {
-     "who": "H",
-     "say": "Birini ver, sonra verərəm."
+     "wait": 0.95,
+     "sfx": "whoosh",
+     "title": {
+      "t": "1-Cİ VERSİYA",
+      "sub": "Sevda danışır",
+      "c": "#b5477a",
+      "y": 330
+     }
     },
     {
-     "who": "E",
-     "say": "Əlbəttə, dayı! Hörmət!",
-     "tone": "[happy]"
-    },
-    {
+     "who": "R",
+     "say": "Mən bu maşını parça-parça edəcəyəm!",
+     "tone": "[evil growl]",
+     "cam": {
+      "on": "R",
+      "z": 1.35
+     },
      "set": {
-      "H": {
-       "x": 1330
-      }
-     },
-     "props": {
-      "y1": {
-       "x": 1330
-      }
-     },
-     "move": 0.5,
-     "wait": 0.5
-    },
-    {
-     "card": {
-      "type": "list",
-      "title": "SATIŞ",
-      "rows": [
-       [
-        "Həsən dayı",
-        "sonra"
-       ],
-       [
-        "Qonşu Əli",
-        "sonra"
-       ],
-       [
-        "3-cü mərtəbə",
-        "sonra"
-       ],
-       [
-        "Tanımadığım adam",
-        "sonra"
-       ],
-       [
-        "Pişik",
-        "bəxşiş"
-       ]
-      ],
-      "step": 0.22,
-      "count": [
-       20,
-       0
-      ]
-     },
-     "wait": 2.3
-    },
-    {
-     "who": "E",
-     "say": "Hamısı satıldı!",
-     "tone": "[excited]",
-     "set": {
-      "E": {
-       "x": 430,
-       "jump": 1,
-       "arm": 1
-      },
       "R": {
-       "fromX": 1300,
-       "x": 820,
-       "y": 1550
+       "arm": 1
       }
      },
-     "props": {
-      "y2": null
+     "emote": {
+      "R": "😈"
+     }
+    },
+    {
+     "who": "V",
+     "say": "Rauf, etmə! O hələ cavandır!",
+     "tone": "[crying dramatically]",
+     "cam": {
+      "on": "V",
+      "z": 1.3
+     },
+     "set": {
+      "V": {
+       "arm": 1
+      }
+     },
+     "wait": 0.15
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "toy",
+   "tint": "#ffd166",
+   "tintK": 0.22,
+   "cast": {
+    "M": {
+     "x": 540,
+     "y": 1540,
+     "arm": 1,
+     "z": 1700
+    },
+    "R": {
+     "x": 180,
+     "y": 1560,
+     "arm": 1
+    },
+    "V": {
+     "x": 900,
+     "y": 1560,
+     "arm": 1
+    }
+   },
+   "beats": [
+    {
+     "wait": 0.95,
+     "sfx": "whoosh",
+     "title": {
+      "t": "2-Cİ VERSİYA",
+      "sub": "Müdir danışır",
+      "c": "#4a5568",
+      "y": 330
+     }
+    },
+    {
+     "who": "M",
+     "say": "Dostlar, hamınıza bir ay məzuniyyət!",
+     "tone": "[noble, heroic]",
+     "cam": {
+      "on": "M",
+      "z": 1.25
      },
      "fx": [
       "confetti"
      ],
-     "stamp": "SATILDI!",
-     "nocap": true
+     "set": {
+      "R": {
+       "jump": 1
+      },
+      "V": {
+       "jump": 1
+      }
+     }
     },
     {
      "who": "R",
-     "say": "Bəs pul hanı?"
-    },
-    {
-     "who": "E",
-     "say": "Pul? Sonra verəcəklər...",
-     "tone": "[nervous]",
+     "say": "Yaşasın bizim müdirimiz!",
+     "tone": "[overjoyed]",
      "set": {
-      "E": {
-       "cool": false,
-       "arm": 0.2
-      },
       "R": {
-       "mood": "tired"
-      }
-     },
-     "sfx": "sad",
-     "sfxAt": 0.9,
-     "wait": 0.5,
-     "quiet": true
-    }
-   ]
-  },
-  {
-   "bg": "stair",
-   "music": "sneak",
-   "cast": {
-    "E": {
-     "x": 280,
-     "y": 1540,
-     "arm": 0.5
-    }
-   },
-   "props": {
-    "d": {
-     "t": "door",
-     "x": 820,
-     "y": 1500,
-     "n": "7"
-    }
-   },
-   "beats": [
-    {
-     "who": "E",
-     "say": "Qonşu! Yolkanın pulu!",
-     "tone": "[shouting]",
-     "sfx": "knock"
-    },
-    {
-     "who": "O",
-     "say": "Sonra!",
-     "tone": "[shouting]",
-     "off": true,
-     "props": {
-      "d": {
-       "wob": 1
-      }
-     },
-     "set": {
-      "E": {
-       "mood": "shock"
-      }
-     },
-     "wait": 0.15
-    },
-    {
-     "who": "E",
-     "say": "Həsən dayı! Yolkanın pulu?",
-     "tone": "[hopeful]",
-     "set": {
-      "E": {
-       "mood": "ok"
-      },
-      "H": {
-       "fromX": 1300,
-       "x": 640,
-       "y": 1550
-      }
-     },
-     "props": {
-      "d": {
-       "wob": 0,
-       "open": 1
-      },
-      "y": {
-       "t": "yolka",
-       "x": 935,
-       "y": 1530,
-       "s": 0.62,
-       "lights": 1
-      }
-     },
-     "move": 0.4,
-     "sfx": "door"
-    },
-    {
-     "who": "H",
-     "say": "Hansı yolka? O, kaktusdur!",
-     "tone": "[innocent]",
-     "set": {
-      "H": {
-       "mood": "sly",
-       "arm": 0.6
-      }
-     },
-     "emote": {
-      "H": "🌵"
-     }
-    },
-    {
-     "who": "E",
-     "say": "Kaktus işıq saçmır, dayı!",
-     "tone": "[annoyed]",
-     "set": {
-      "E": {
-       "arm": 0.9
-      }
-     }
-    },
-    {
-     "who": "H",
-     "say": "Bu, bayram kaktusudur!",
-     "tone": "[proud]",
-     "set": {
-      "H": {
        "jump": 1
       }
      },
-     "fx": [
-      "zoom"
-     ],
-     "wait": 0.25
+     "emote": {
+      "V": "😍"
+     }
     },
     {
-     "who": "E",
-     "say": "Pişik, heç olmasa sən ver...",
-     "tone": "[sad]",
-     "set": {
-      "H": null,
-      "E": {
-       "cool": false,
-       "arm": 0.2
-      }
-     },
-     "props": {
-      "c": {
-       "t": "cat",
-       "x": 600,
-       "y": 1600,
-       "front": true
-      }
-     },
-     "sfx": "meow",
-     "sfxAt": 1.4,
+     "who": "V",
+     "say": "Maşın da sevincindən partladı, hə?",
+     "tone": "[deadpan]",
      "quiet": true,
-     "wait": 0.6
+     "cam": {
+      "on": "V",
+      "z": 1.35
+     },
+     "set": {
+      "V": {
+       "arm": 0,
+       "look": "L"
+      },
+      "M": {
+       "mood": "shock",
+       "arm": 0.1
+      }
+     },
+     "wait": 0.3
     }
    ]
   },
   {
-   "bg": "living",
-   "music": "sneak",
-   "story": true,
+   "bg": "office",
+   "music": "play",
+   "tint": "#3a86ff",
+   "tintK": 0.18,
    "cast": {
-    "N": {
+    "R": {
      "x": 260,
      "y": 1560
     },
-    "E": {
-     "x": 800,
-     "y": 1560,
-     "cool": false
+    "V": {
+     "x": 840,
+     "y": 1560
+    }
+   },
+   "props": {
+    "k": {
+     "t": "coffee",
+     "x": 540,
+     "y": 1500,
+     "broken": 1
     }
    },
    "beats": [
     {
-     "who": "N",
-     "say": "Bəs bizim yolka hanı?"
+     "wait": 0.95,
+     "sfx": "whoosh",
+     "title": {
+      "t": "3-CÜ VERSİYA",
+      "sub": "Rauf danışır",
+      "c": "#d98a00",
+      "y": 330
+     }
     },
     {
-     "who": "E",
-     "say": "Nənə... onu da satmışam.",
-     "tone": "[ashamed]",
+     "who": "R",
+     "say": "Mən düyməyə basmadım. Düymə özü mənə basıldı!",
+     "tone": "[innocent]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     },
      "set": {
-      "E": {
-       "mood": "shock"
+      "R": {
+       "arm": 0.7
+      }
+     }
+    },
+    {
+     "who": "V",
+     "say": "Rauf... bu, lap pis yalandır.",
+     "tone": "[deadpan]",
+     "quiet": true,
+     "cam": {
+      "on": "V",
+      "z": 1.3
+     },
+     "wait": 0.25
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "sneak",
+   "cctv": 1,
+   "night": 0.3,
+   "cast": {},
+   "props": {
+    "k": {
+     "t": "coffee",
+     "x": 540,
+     "y": 1500
+    }
+   },
+   "beats": [
+    {
+     "wait": 1.5,
+     "sfx": [
+      "steps"
+     ],
+     "title": {
+      "t": "HƏQİQƏT",
+      "sub": "Kamera danışır",
+      "c": "#2a9d6f",
+      "y": 330
+     },
+     "set": {
+      "M": {
+       "fromX": 1300,
+       "x": 800,
+       "y": 1560,
+       "mood": "sly"
       }
      },
-     "quiet": true,
-     "wait": 0.3
+     "move": 1.0
     },
     {
-     "who": "N",
-     "say": "Eybi yox. Fikusu gətir!",
-     "tone": "[confident]",
+     "who": "M",
+     "say": "İyirminci fincan... Heç kim bilməz!",
+     "tone": "[whispering]",
+     "cam": {
+      "on": "M",
+      "z": 1.3
+     },
      "set": {
-      "N": {
+      "M": {
+       "arm": 0.7,
+       "hold": "mug"
+      }
+     }
+    },
+    {
+     "wait": 1.0,
+     "sfx": "crash",
+     "fx": [
+      "shake"
+     ],
+     "props": {
+      "k": {
+       "broken": 1
+      }
+     },
+     "set": {
+      "M": {
+       "mood": "shock",
        "jump": 1
       }
-     },
-     "props": {
-      "f": {
-       "t": "fikus",
-       "x": 530,
-       "y": 1540,
-       "s": 1.1,
-       "fall": 1
-      }
+     }
+    }
+   ]
+  },
+  {
+   "bg": "office",
+   "music": "none",
+   "cast": {
+    "M": {
+     "x": 540,
+     "y": 1560,
+     "mood": "shock"
+    },
+    "R": {
+     "x": 200,
+     "y": 1560,
+     "mood": "angry"
+    },
+    "V": {
+     "x": 880,
+     "y": 1560
+    }
+   },
+   "beats": [
+    {
+     "wait": 0.8,
+     "quiet": true,
+     "cam": {
+      "on": "M",
+      "z": 1.4
      }
     },
     {
-     "props": {
-      "f": {
-       "lights": 1
+     "who": "M",
+     "say": "İclas bitdi! Hamı işinə!",
+     "tone": "[panicking]",
+     "set": {
+      "M": {
+       "x": 1400,
+       "arm": 1
       }
      },
-     "fx": [
-      "confetti",
-      "burst"
-     ],
-     "sfx": "ding",
-     "wait": 1.1,
-     "emote": {
-      "E": "😍"
-     },
+     "move": 1.2,
      "cam": {
       "wide": 1,
-      "z": 1.15
-     }
-    },
-    {
-     "who": "B",
-     "say": "Canlıya baxın! Bəzəkli fikus!",
-     "tone": "[excited]",
-     "card": {
-      "type": "live",
-      "e": "🪴",
-      "views": [
-       3,
-       120000
-      ],
-      "bg": "#ffe5b4"
+      "z": 1.04
      },
-     "wait": 0.3
+     "sfx": "steps"
     },
     {
-     "who": "H",
-     "say": "Rauf! Fikus neçəyədir?",
-     "tone": "[shouting]",
+     "who": "R",
+     "say": "Ömrümdə ilk dəfə iclas vaxtında bitdi.",
+     "tone": "[amazed]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     },
      "set": {
-      "H": {
-       "fromX": 1300,
-       "x": 850,
-       "y": 1580,
-       "book": true,
-       "arm": 0.7
-      },
-      "E": {
-       "x": 1400
+      "R": {
+       "mood": "ok"
       }
      },
-     "delay": 0.25
+     "wait": 0.3
     }
    ]
   },
   {
    "tag": 1,
-   "bg": "stair",
+   "bg": "office",
    "music": "sneak",
-   "night": 0.38,
-   "cast": {
-    "E": {
-     "x": 290,
-     "y": 1550
-    }
-   },
+   "cctv": 1,
+   "night": 0.35,
+   "cast": {},
    "props": {
-    "d": {
-     "t": "door",
-     "x": 800,
-     "y": 1500,
-     "n": "17",
-     "c": "#3f6d4e"
+    "dk": {
+     "t": "desk",
+     "x": 300,
+     "y": 1600,
+     "s": 0.85,
+     "pc": 0,
+     "front": true
     }
    },
    "beats": [
     {
-     "who": "E",
-     "say": "İyirmi yolka... on doqquz alıcı?",
-     "tone": "[confused]",
-     "emote": {
-      "E": "🧮"
+     "who": "V",
+     "say": "Dayan! Müdirdən sonra bir nəfər də girib...",
+     "tone": "[whispering]",
+     "off": true,
+     "set": {
+      "G": {
+       "fromX": 1300,
+       "x": 640,
+       "y": 1540,
+       "arm": 0.5
+      }
      },
-     "wait": 0.15
+     "move": 1.6
     },
     {
      "wait": 0.9,
      "quiet": true,
-     "sfx": "door",
+     "sfx": "tiptoe",
      "props": {
-      "d": {
-       "open": 1
-      },
-      "y": {
-       "t": "yolka",
-       "x": 800,
-       "y": 1495,
-       "s": 0.62,
-       "lights": 1,
-       "front": true
+      "en": {
+       "t": "envelope",
+       "x": 290,
+       "y": 1372,
+       "front": true,
+       "z": 9,
+       "s": 1.3
       }
      },
      "set": {
-      "E": {
-       "mood": "shock",
-       "look": "R"
+      "G": {
+       "arm": 0.9
       }
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.25,
+      "x": 430,
+      "y": 1150
      }
     },
     {
-     "who": "E",
-     "say": "O mənim yolkamdır!",
-     "tone": "[shouting]",
-     "set": {
-      "E": {
-       "x": 400,
-       "arm": 0.9,
-       "jump": 1
-      }
-     }
+     "who": "R",
+     "say": "“Qutablar üçün sağ ol. Tezliklə görüşərik.”",
+     "tone": "[reading, whispering]",
+     "card": {
+      "type": "text",
+      "text": "Qutablar üçün|sağ ol.|Tezliklə görüşərik.",
+      "a": "#1b1f3b",
+      "b": "#2a2f5a"
+     },
+     "wait": 0.1
     },
     {
-     "wait": 0.9,
+     "who": "R",
+     "say": "Bu, on yeddinci qapının xəttidir!",
+     "tone": "[shocked whisper]",
+     "off": true,
      "quiet": true,
-     "sfx": "slam",
-     "fx": [
-      "shake"
-     ],
-     "props": {
-      "d": {
-       "open": 0
-      },
-      "y": {
-       "y": 3200
+     "cam": {
+      "on": "G",
+      "z": 1.55
+     },
+     "set": {
+      "G": {
+       "look": "L"
       }
-     }
+     },
+     "sfx": "sting",
+     "wait": 0.5
     }
    ]
   }
  ],
  "end": {
   "ask": [
-   "Yolkanı kim",
-   "götürüb?"
+   "Gecə ofisə",
+   "kim girib?"
   ],
-  "say": "İyirminci yolkanı kim götürüb? Fikrini yaz, davamı sabah!",
+  "say": "Gecə ofisə kim girib? Fikrini yaz, davamı sabah!",
+  "cta": "Davamı sabah 21:00",
   "cast": [
-   "E",
-   "N",
+   "V",
+   "M",
    "R"
   ],
   "pose": {
-   "E": {
-    "cool": true
-   },
-   "R": {
+   "M": {
     "mood": "shock"
    }
   },
   "colors": [
-   "#14532d",
-   "#1b6b3a"
-  ],
-  "cta": "Davamı sabah 21:00"
+   "#1b3a4b",
+   "#24506a"
+  ]
  },
  "cover": {
   "title": [
-   "YOLKA",
-   "BİZNESİ"
+   "DÖRD",
+   "YALAN"
   ],
   "colors": [
-   "#14532d",
-   "#1b6b3a"
-  ],
-  "back": [
-   {
-    "t": "yolka",
-    "x": 540,
-    "y": 1560,
-    "s": 1.15,
-    "lights": 1
-   }
+   "#1b3a4b",
+   "#24506a"
   ],
   "cast": [
    {
-    "id": "E",
-    "x": 260,
-    "y": 1740,
-    "s": 1.08,
-    "arm": 0.9
+    "id": "V",
+    "x": 220,
+    "y": 1640,
+    "s": 0.9
    },
    {
-    "id": "R",
-    "x": 830,
-    "y": 1750,
-    "s": 1.08,
+    "id": "M",
+    "x": 850,
+    "y": 1640,
+    "s": 0.95,
     "mood": "shock",
     "f": -1
+   }
+  ],
+  "front": [
+   {
+    "t": "coffee",
+    "x": 540,
+    "y": 1700,
+    "broken": 1,
+    "s": 1.15
    }
   ]
  }

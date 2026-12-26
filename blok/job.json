@@ -1,63 +1,15 @@
 {
  "mode": "tts",
- "name": "ep_season1b",
+ "name": "ep_season1c",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v665ada739770",
-   "who": "F",
-   "voice": "XJ2fW4ybq7HouelYYGcL",
-   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
-   "vname": "Cherry Twinkle - Bubbly and Sweet",
-   "text": "[sweet] Əmi, bura otur görüm. Niyə qorxursan?"
-  },
-  {
-   "id": "v1a09512ad1cc",
+   "id": "va335e2a0893c",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "[nervous] Mən niyə qorxum ki? Heç qorxmuram!"
-  },
-  {
-   "id": "vf9416cf31fea",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[shocked] Necə yəni geri çəkmisiniz? Bəs indi saat neçədir?"
-  },
-  {
-   "id": "v42169b700a2f",
-   "who": "M",
-   "voice": "ZC26Jx0Yyu7uwWHMnS6j",
-   "owner": "849cbd83ea9299a542f9246e64c6b9d1857465006eba2e78b51108d5b7b4c616",
-   "vname": "Saleh Valehoğlu - Narration",
-   "text": "[pleading] Nə olar, gəlin bir dənə də iclas keçirək!"
-  },
-  {
-   "id": "vda27a6fde47a",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[loud, happy] Ay camaat, hamınıza salam, canlıdayam!"
-  },
-  {
-   "id": "v7d4ae76b4969",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[cheerful] Lap yaxşı oldu! Keç otur, bunları da sən soyarsan!"
-  },
-  {
-   "id": "vdad936ff0a0d",
-   "who": "J",
-   "voice": "XjGYkUkzth8BPs29fmcV",
-   "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
-   "vname": "Teddy Twinkle - Cute Cartoon",
-   "text": "[cheerful] Gəlin ona da yemək qoyaq, ac qalmasın!"
+   "text": "[nervous] Yox, balaca, sadəcə bura bir az istidir..."
   }
  ]
 }

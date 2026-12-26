@@ -3,26 +3,6 @@
   {
    "file": null,
    "date": "2026-12-13",
-   "slot": "am",
-   "topic": "Şayiə: iPhone 21 'Privacy Island' — Dynamic Island-dakı Live Activities (bəlkə bildirişlər) yandan baxanda qara qutu kimi görünür; Ice Universe/Weibo 11 dek, Apple təsdiqləməyib; Samsung Galaxy S26 Ultra Privacy Display-də var (AppleInsider, iDrop News 11 dekabr)",
-   "cover": {
-    "variant": 0,
-    "palette": 3
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-13",
-   "slot": "tip",
-   "topic": "Bilirdinmi: zəng və bildirişdə işıq yanır — Settings → Accessibility → Audio & Visual → Flash for Alerts (Apple Support)",
-   "cover": {
-    "variant": 4,
-    "palette": 4
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-13",
    "slot": "pm",
    "topic": "Apple Managed Financing: kreditlə alınan iPhone ödəniş gecikəndə Məhdud Rejimə düşə bilər — cəmi 11 tətbiq (Phone, Messages, Wallet, Health…) işləyir; iPhone 15+, iOS 27.2+, ilk Cənubi Afrika; zavod sıfırlaması silmir (Apple Support, MacRumors, Engadget 10 dek, Cult of Mac 7 dek)",
    "cover": {
@@ -199,19 +179,19 @@
    }
   },
   {
-   "file": "v/20261218-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-18",
    "slot": "ep",
    "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 19 dekabr – 20 dekabr · ailə tədbirləri"
   },
   {
-   "file": "v/20261218-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-18",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 18 dekabr · 100 tədbir"
   },
   {
-   "file": "v/20261218-am-ios-27-4-beta.mp4",
+   "file": null,
    "date": "2026-12-18",
    "slot": "am",
    "topic": "iOS 27.4 açıq beta çıxdı (17 dek): Safari-də şəkillə axtarış (kamera düyməsi, Google), Siri səs ayarları 3 yeni ingilis ləhcəsi, iPhone Duo dinamik Dunes divar kağızı, Apple Music/App Store-da AI axtarış sınaqda (Mənbə: MacRumors, 9to5Mac 17 dek)",
@@ -221,7 +201,7 @@
    }
   },
   {
-   "file": "v/20261218-tip-reduce-white-point.mp4",
+   "file": null,
    "date": "2026-12-18",
    "slot": "tip",
    "topic": "Bilirdinmi: ekranı minimum parlaqlıqdan da qaraltmaq — Settings → Accessibility → Display & Text Size → Reduce White Point (Apple Support)",
@@ -231,7 +211,7 @@
    }
   },
   {
-   "file": "v/20261218-pm-discontinued-2026.mp4",
+   "file": null,
    "date": "2026-12-18",
    "slot": "pm",
    "topic": "Apple 2026-da dayandırdığı 6 məhsul: Mac Pro (mart, 20 il), Pro Display XDR ($4999) + Pro Stand ($999), iPhone 16 Plus (sentyabr, yerinə iPhone Air), AirPods 4 ANC-siz (AirPods 5), silmə parçası $19 → $9 (Mənbə: MacRumors 17 dek)",
@@ -503,6 +483,18 @@
     "variant": 0,
     "palette": 4
    }
+  },
+  {
+   "file": "v/20261226-ep-evening.mp4",
+   "date": "2026-12-26",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Bazar, 27 dekabr · 113 tədbir"
+  },
+  {
+   "file": "v/20261226-ep-morning.mp4",
+   "date": "2026-12-26",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 26 dekabr · 140 tədbir"
   }
  ]
 }

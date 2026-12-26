@@ -2,6 +2,7 @@
  "id": "20270199",
  "title": "Yeddinci göz",
  "hook": "5 saniyə qaranlıq. 12 qutab yoxdur!",
+ "hookY": 1225,
  "caption": "Videonu geri çək və gözləri say 👀 Yeddinci kim idi? 👇 #bizimblok #azerbaycan #komediya #qonsu #kesfet",
  "scenes": [
   {
@@ -81,8 +82,8 @@
      "say": "On iki qutab, altı nəfər. Hərəyə iki!",
      "tone": "[cheerful]",
      "cam": {
-      "on": "N",
-      "z": 1.35
+      "wide": 1,
+      "z": 1.04
      }
     },
     {
@@ -109,8 +110,17 @@
      },
      "set": {
       "E": {
-       "hold": "🔌",
        "arm": 0.7
+      }
+     },
+     "props": {
+      "pg": {
+       "e": "🔌",
+       "x": 350,
+       "y": 1350,
+       "s": 0.9,
+       "front": true,
+       "z": 5
       }
      }
     }
@@ -615,17 +625,13 @@
      "who": "H",
      "say": "“On bir qutab yedim. Duzu azdır.”",
      "tone": "[reading slowly]",
-     "set": {
-      "H": {
-       "hold": "envelope",
-       "arm": 0.8
-      }
+     "card": {
+      "type": "text",
+      "text": "On bir qutab|yedim.|Duzu azdır.",
+      "a": "#1b1f3b",
+      "b": "#2a2f5a"
      },
-     "cam": {
-      "on": "H",
-      "z": 1.25
-     },
-     "wait": 0.1
+     "wait": 0.3
     },
     {
      "who": "N",

@@ -1,0 +1,128 @@
+{
+ "file": "v/20261226-ep-morning.mp4",
+ "date": "2026-12-26",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 26 dekabr · 140 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Şənbə, 26 dekabr · 140 tədbir",
+    "count": 140,
+    "icons": [
+     "⚽",
+     "🧸",
+     "🎉",
+     "🎭"
+    ],
+    "say": "Bu gün Azərbaycanda yüz qırx tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Yunan-Roma və sərbəst güləş üzrə Azərbaycan çempionatı",
+     "cat": "sport",
+     "icon": "⚽",
+     "catLabel": "İdman",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "10:00",
+     "venue": "Milli Gimnastika Arenası",
+     "city": "Bakı",
+     "big": false,
+     "range": "26 dekabr – 30 dekabr"
+    },
+    "say": "Saat onda Milli Gimnastika Arenasında: Yunan-Roma və sərbəst güləş üzrə Azərbaycan çempionatı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Cırtdan: Şaxta Babanın ad günü",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "11:00",
+     "venue": "Bakı Konqres Mərkəzi",
+     "city": "Bakı",
+     "big": false,
+     "range": "26 dekabr – 5 yanvar"
+    },
+    "say": "Sonra saat on birdə Bakı Konqres Mərkəzində: Cırtdan: Şaxta Babanın ad günü."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Qax Nağılı\" Yeni il yarmarkası",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "12:00",
+     "venue": "İçəribazar, Qax",
+     "city": "Qax",
+     "big": false,
+     "range": "26 dekabr – 2 yanvar"
+    },
+    "say": "Həmçinin saat on ikidə İçəribazarda: Qax Nağılı Yeni il yarmarkası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Komedixana – \"Xaş Havası\"",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "20:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Ardınca saat iyirmidə Heydər Əliyev Sarayında: Komedixana, Xaş Havası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Miri Yusif",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "20:00",
+     "venue": "Baku Events Hall",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də saat iyirmidə Baku Events Hallda: Miri Yusif."
+   },
+   {
+    "type": "cta",
+    "line": "Həftənizi indidən planlayın",
+    "say": "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"
+   }
+  ]
+ }
+}

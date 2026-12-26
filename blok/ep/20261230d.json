@@ -220,8 +220,8 @@
     },
     {
      "who": "B",
-     "say": "Canlıya çıxıram!",
-     "tone": "[shouting]",
+     "say": "Ay camaat, hamınıza salam, canlıdayam!",
+     "tone": "[loud, happy]",
      "fx": [
       "shake"
      ],

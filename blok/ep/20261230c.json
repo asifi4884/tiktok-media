@@ -86,7 +86,7 @@
    "bg": "office",
    "story": true,
    "music": "sneak",
-   "night": 0.15,
+   "night": 0.28,
    "cast": {
     "R": {
      "x": 270,
@@ -114,9 +114,17 @@
      "tone": "[whispering, excited]",
      "card": {
       "type": "list",
-      "title": "QAÇIŞ PLANI",
+      "title": " ",
       "step": 0.75,
       "rows": [
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
        [
         "1. Saatı çək",
         "17:00"
@@ -146,6 +154,7 @@
   },
   {
    "bg": "office",
+   "night": 0.28,
    "music": "none",
    "cast": {
     "M": {
@@ -197,8 +206,8 @@
     },
     {
      "who": "R",
-     "say": "Geri?! Bəs indi əsl saat neçədir?",
-     "tone": "[horrified]",
+     "say": "Necə yəni geri çəkmisiniz? Bəs indi saat neçədir?",
+     "tone": "[shocked]",
      "cam": {
       "on": "R",
       "z": 1.35
@@ -248,7 +257,7 @@
   {
    "bg": "office",
    "music": "calm",
-   "night": 0.25,
+   "night": 0.32,
    "cast": {
     "M": {
      "x": 790,
@@ -282,8 +291,8 @@
     },
     {
      "who": "M",
-     "say": "Bir iclas da edək, nolar!",
-     "tone": "[begging]",
+     "say": "Nə olar, gəlin bir dənə də iclas keçirək!",
+     "tone": "[pleading]",
      "cam": {
       "on": "M",
       "z": 1.3

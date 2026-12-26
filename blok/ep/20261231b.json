@@ -5,8 +5,11 @@
  "caption": "Bizim Blok-dan yeni iliniz mübarək! 🎄 Zəng edən kimdir? Bir boş stul da siz qoyun 👇 Davamı 1 yanvar 21:00 #bizimblok #azerbaycan #komediya #yeniil #aile",
  "scenes": [
   {
-   "bg": "living",
-   "colors": null,
+   "bg": "kitchen",
+   "colors": [
+    "#7fa08a",
+    "#5f7f5a"
+   ],
    "story": true,
    "music": "sneak",
    "night": 0.35,
@@ -205,8 +208,8 @@
     },
     {
      "who": "N",
-     "say": "Çox yaxşı! Al, bu kartofları soy!",
-     "tone": "[cheerful, commanding]",
+     "say": "Lap yaxşı oldu! Keç otur, bunları da sən soyarsan!",
+     "tone": "[cheerful]",
      "fx": [
       "zoom"
      ],
@@ -314,7 +317,7 @@
     },
     {
      "who": "J",
-     "say": "Onda ona da salat qoyaq!",
+     "say": "Gəlin ona da yemək qoyaq, ac qalmasın!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -409,7 +412,7 @@
    "tag": 1,
    "bg": "yard",
    "music": "calm",
-   "night": 0.5,
+   "night": 0.33,
    "cast": {
     "H": {
      "x": 250,

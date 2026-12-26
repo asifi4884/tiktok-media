@@ -108,8 +108,8 @@
    "beats": [
     {
      "who": "F",
-     "say": "Otur, Rauf əmi. Niyə tərləyirsən?",
-     "tone": "[sweet but menacing]",
+     "say": "Əmi, bura otur görüm. Niyə qorxursan?",
+     "tone": "[sweet]",
      "cam": {
       "on": "F",
       "z": 1.3
@@ -117,7 +117,7 @@
     },
     {
      "who": "R",
-     "say": "Mən... mən tərləmirəm!",
+     "say": "Mən niyə qorxum ki? Heç qorxmuram!",
      "tone": "[nervous]",
      "cam": {
       "on": "R",

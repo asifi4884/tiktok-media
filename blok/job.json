@@ -1,55 +1,223 @@
 {
  "mode": "tts",
- "name": "gv1",
+ "name": "ep_20270199",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "g_G0",
-   "who": "G",
-   "voice": "V6jwrhELTameIoMZ1qOx",
-   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
-   "vname": "Dede Hasan - Deep, Wise & Warm",
-   "text": "[calm] Gəldin, oğlum? Mən səni gözləyirdim."
+   "id": "vaec252a3829d",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[cheerful] On iki qutab, altı nəfər. Hərəyə iki!"
   },
   {
-   "id": "g_G1",
-   "who": "G",
-   "voice": "V6jwrhELTameIoMZ1qOx",
-   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
-   "vname": "Dede Hasan - Deep, Wise & Warm",
-   "text": "[mysterious] Mən səni on ildir gözləyirəm, Rauf."
+   "id": "v2849e90f4f2d",
+   "who": "B",
+   "voice": "w1rsvPqUG3rlqfR8qlTU",
+   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
+   "vname": "Lalo - Husky Grandpa Character",
+   "text": "[excited] Canlıdayıq! Hamımız görünürük!"
   },
   {
-   "id": "g_U0",
-   "who": "G",
-   "voice": "ZQJv3hwvRAIC7fvWZ1Qr",
-   "owner": "6f7559f1882edb7bde3c8cf2c87ed5ee05c9fcd7dd3520d2cc0b56aa8916a31f",
-   "vname": "Arif - Azerbaijani Narrator",
-   "text": "[calm] Gəldin, oğlum? Mən səni gözləyirdim."
+   "id": "vfa2a3b0ff50a",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[proud] Bir dəqiqə, bu işıqları da qoşum!"
   },
   {
-   "id": "g_U1",
-   "who": "G",
-   "voice": "ZQJv3hwvRAIC7fvWZ1Qr",
-   "owner": "6f7559f1882edb7bde3c8cf2c87ed5ee05c9fcd7dd3520d2cc0b56aa8916a31f",
-   "vname": "Arif - Azerbaijani Narrator",
-   "text": "[mysterious] Mən səni on ildir gözləyirəm, Rauf."
+   "id": "v2bc4b21fdb69",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[shouting] Elvin! Nə elədin?"
   },
   {
-   "id": "g_O0",
-   "who": "G",
-   "voice": "IVMbfLv3KqUc4qDj6Yif",
-   "owner": "6392e6029dbbab24098df3905fb122f070ad302957267b57628e652b02a0931c",
-   "vname": "Abbas - Engaging Delivery",
-   "text": "[calm] Gəldin, oğlum? Mən səni gözləyirdim."
+   "id": "v792752a97768",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[nervous] Heç nə! Özü söndü!"
   },
   {
-   "id": "g_O1",
-   "who": "G",
-   "voice": "IVMbfLv3KqUc4qDj6Yif",
-   "owner": "6392e6029dbbab24098df3905fb122f070ad302957267b57628e652b02a0931c",
-   "vname": "Abbas - Engaging Delivery",
-   "text": "[mysterious] Mən səni on ildir gözləyirəm, Rauf."
+   "id": "vee65aca11caa",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[warning] Qutablara əl vurmayın!"
+  },
+  {
+   "id": "v915fdcc96f12",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[shouting] Qutablar hanı?!"
+  },
+  {
+   "id": "v511e3a5bfbc1",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[shouting] Heç kim yerindən tərpənməsin!"
+  },
+  {
+   "id": "vaf5cef80037a",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[serious] Elvin, boynuna al!"
+  },
+  {
+   "id": "v69d78fe42185",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[panicking] Yaxşı! Dəftərdən adımı mən silmişəm!"
+  },
+  {
+   "id": "ve9bc5a833ab7",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[stunned] Mən qutabı soruşurdum..."
+  },
+  {
+   "id": "v2e19767e3eda",
+   "who": "B",
+   "voice": "w1rsvPqUG3rlqfR8qlTU",
+   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
+   "vname": "Lalo - Husky Grandpa Character",
+   "text": "[guilty] Üç aydır televizorun pultunu mən gizlədirəm!"
+  },
+  {
+   "id": "v886b685df994",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[shouting] Üç ay?!"
+  },
+  {
+   "id": "v424223ffda37",
+   "who": "A",
+   "voice": "BSUWh3WMOo1ZcNYKH87p",
+   "owner": "2244e886623698c0d93531092b60fd9053434c3eda06c25916081f73a9b8d272",
+   "vname": "Leyla - Casual",
+   "text": "[crying] Dünənki plovu hazır almışdım!"
+  },
+  {
+   "id": "v17ebb4280412",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[horrified] Hazır?!"
+  },
+  {
+   "id": "v8e752693621e",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[nervous] Vicdanıma and olsun, mən heç nə etməmişəm!"
+  },
+  {
+   "id": "v82bd50129289",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[triumphant] Ən şübhəlisi elə budur!"
+  },
+  {
+   "id": "v0189e8aa8ae8",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[suspicious] Dayı, bəs siz niyə çeynəyirsiniz?"
+  },
+  {
+   "id": "v321177e5c7f7",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[awkward] Bu... sübutdur. Yoxlayıram!"
+  },
+  {
+   "id": "v73c5d0e5a7cb",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[excited] Dayanın! Telefon hər şeyi çəkib!"
+  },
+  {
+   "id": "v851157c5301f",
+   "who": "A",
+   "voice": "BSUWh3WMOo1ZcNYKH87p",
+   "owner": "2244e886623698c0d93531092b60fd9053434c3eda06c25916081f73a9b8d272",
+   "vname": "Leyla - Casual",
+   "text": "[whispering] Bir... iki... üç... dörd... beş... altı."
+  },
+  {
+   "id": "vba821e0866f0",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[whispering] Biz altı nəfərik. Bəs bu yeddinci kimdir?!"
+  },
+  {
+   "id": "v91e7cb330632",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[confused] Hansı oğru boşqabı yuyub qaytarır?"
+  },
+  {
+   "id": "vaac09fb6e9b8",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[reading slowly] “On bir qutab yedim. Duzu azdır.”"
+  },
+  {
+   "id": "v248e58475b57",
+   "who": "N",
+   "voice": "ZgfahluxUmUzBjjL81NN",
+   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
+   "vname": "Babushka Valya - Grandma Storyteller",
+   "text": "[offended, shouting] Duzu azdır?!"
+  },
+  {
+   "id": "v0e2b6a08fe37",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[whispering] Mən bu xətti tanıyıram..."
+  },
+  {
+   "id": "v9b76f8ed7ebc",
+   "who": "D",
+   "voice": "Nixt8tE3wPMyiOvLshXG",
+   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
+   "vname": "Ruslan - Cinematic Azerbaijani",
+   "text": "Yeddinci kim idi? Videonu geri çək, gözləri say!"
   }
  ]
 }

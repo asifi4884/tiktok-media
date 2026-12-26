@@ -152,6 +152,11 @@ def sound(SC,TL,D,voice):
      'crash':lambda t:(boom(t,.7),add(noise(.7,1500,11000),t,.4),[add(tone(rng.uniform(1500,3500),.2,18),t+q*.05,.06) for q in range(9)]),'boing':lambda t:add(np.sin(2*np.pi*np.cumsum(220+160*np.sin(np.linspace(0,40,int(.5*SR)))*np.linspace(1,.1,int(.5*SR)))/SR)*env(int(.5*SR),5),t,.25),
      'write':lambda t:[add(noise(.07,2500,8000),t+q*.09,.16) for q in range(6)],'splash':lambda t:add(noise(.6,300,6000),t,.35),'fireworks':lambda t:[(sweep(t+q*.7,500,1500,.3,.05),boom(t+.32+q*.7,.35),add(noise(.7,2500,9000),t+.32+q*.7,.14)) for q in range(4)],
      'door':lambda t:(add(tone(170,.12,25),t,.3),sweep(t-.25,300,380,.25,.05)),'beep':lambda t:add(tone(1000,.08,20),t,.16),'gasp':lambda t:add(noise(.35,900,3500),t,.22),'steps':lambda t:[add(tone(150,.05,55),t+q*.2,.16) for q in range(4)],'laugh':lambda t:[add(reson(saw(np.full(int(.11*SR),f*(1-.03*q))),900,250)*np.hanning(int(.11*SR)),t+q*.15+o,.5) for o,f in((0,190),(.05,260),(.02,330)) for q in range(6)]}
+    S['power']=lambda t:(boom(t,.5),sweep(t,420,45,.7,.3)); S['light']=lambda t:(add(tone(2400,.05,70),t,.2),boom(t,.5))
+    S['rewind']=lambda t:[sweep(t+q*.09,500+q*130,1500+q*90,.08,.12) for q in range(9)]
+    S['munch']=lambda t:[add(noise(.09,900,5000),t+q*.23,.42) for q in range(5)]
+    S['tiptoe']=lambda t:[add(tone(190,.05,50),t+q*.27,.34) for q in range(4)]+[add(noise(.09,900,5000),t+1.05+q*.17,.4) for q in range(3)]+[add(tone(190,.05,50),t+1.75+q*.16,.34) for q in range(4)]
+    S['sting']=lambda t:[add(saw(np.full(int(1.1*SR),f))*env(int(1.1*SR),3),t,.09) for f in(110,130.8,155.6,220)]
     steps=lambda a,z:[add(tone(150,.05,55),q,.16) for q in np.arange(a,z,.21)]
     for si,s in enumerate(SC):
         S['whoosh'](s['a']) if si else (boom(.02,.5),S['pop'](.08))

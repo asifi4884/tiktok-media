@@ -13,10 +13,11 @@ const talk=(w,t)=>TL.some(l=>l.who==w&&t>=l.t0&&t<l.t1);
 let SL=false;const blink=(t,o)=>SL?.08:((t+o)%3.1)<.12?.08:1;
 const st=(w=7)=>`stroke="${K}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
 const limb=(p,c,w)=>`<path d="${p}" fill="none" stroke="${K}" stroke-width="${w+14}" stroke-linecap="round" stroke-linejoin="round"/><path d="${p}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
-const hand=(x,y,c,r=34)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${st()}/>`;
-function eye(x,y,r,o,lx,ly=0,sc=1){return `<g transform="translate(${x} ${y})"><ellipse rx="${r*sc}" ry="${r*1.1*sc*o}" fill="#fff" ${st(6)}/>${o>.3?`<circle cx="${lx}" cy="${ly}" r="${r*.42}" fill="${K}"/><circle cx="${lx+3}" cy="${ly-4}" r="${r*.13}" fill="#fff"/>`:''}</g>`}
+let EX=null;const BRW=(id,o)=>EX?V2.brow(id):o,RST=(id,o)=>EX?V2.rest(id):o,HR=v=>EX?EX.tilt+EX.nod:v,HB=(v,t)=>EX?3*Math.sin(t*2.1+EX.seed)-EX.nod*.8:v,ARM2=(x,y,o)=>EX?`<g transform="rotate(${EX.arm2} ${x} ${y})">${o}</g>`:o;
+const hand=(x,y,c,r=34)=>EX?V2.hand(x,y,c,r):`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${st()}/>`;
+function eye(x,y,r,o,lx,ly=0,sc=1){if(EX)return V2.eye(x,y,r,lx);return `<g transform="translate(${x} ${y})"><ellipse rx="${r*sc}" ry="${r*1.1*sc*o}" fill="#fff" ${st(6)}/>${o>.3?`<circle cx="${lx}" cy="${ly}" r="${r*.42}" fill="${K}"/><circle cx="${lx+3}" cy="${ly-4}" r="${r*.13}" fill="#fff"/>`:''}</g>`}
 // Hesen: faces LEFT natively
-function hesen(t,{mood='ok',arm=0,phone=false,mic=false,book=false}={}){const m=mouth('H',t),T=talk('H',t),bob=Math.sin(t*(T?11:2.4))*(T?5:4),sk='#e8a77c',hu=since(t,HIT),hat=hu<.45?-120*Math.sin(Math.PI*hu/.45):0;
+function hesen(t,{mood='ok',arm=0,phone=false,mic=false,book=false}={}){const m=mouth('H',t),T=talk('H',t),bob=HB(Math.sin(t*(T?11:2.4))*(T?5:4),t),sk='#e8a77c',hu=since(t,HIT),hat=hu<.45?-120*Math.sin(Math.PI*hu/.45):0;
  const hx=mic?-92:lerp(-120,-215,arm),hy=mic?-520:lerp(-330,-560,arm)+(T?Math.sin(t*13)*(mic?5:16):0);
  if(mic){arm=.5}
  const br=(mood=='angry'?16:mood=='sly'?-10+7*Math.sin(t*9):0)+(T?4*Math.sin(t*8):0);
@@ -25,20 +26,20 @@ function hesen(t,{mood='ok',arm=0,phone=false,mic=false,book=false}={}){const m=
  ${[-95,-62,62,95].map(x=>`<path d="M${x} -240 L${x*1.02} -42" stroke="#3d4370" stroke-width="9"/>`).join('')}
  <path d="M-160 0 q0 -46 60 -46 h72 q14 0 14 24 v22z M-6 0 q0 -46 60 -46 h72 q14 0 14 24 v22z" fill="#17182b" ${st()}/>
  <g transform="translate(0 ${bob})">
- ${limb('M130 -500 Q205 -400 150 -290','#3b4270',58)}${hand(140,-280,sk)}
+ ${ARM2(130,-500,limb('M130 -500 Q205 -400 150 -290','#3b4270',58)+hand(140,-280,sk))}
  <path d="M-120 -560 Q-215 -400 -172 -290 Q-120 -205 0 -205 Q130 -205 172 -290 Q205 -400 122 -560 Q0 -610 -120 -560Z" fill="#3b4270" ${st()}/>
  <path d="M-62 -580 L0 -330 L62 -580Z" fill="#fff" ${st(6)}/><path d="M-16 -556 h32 l-8 26 20 120 -28 40 -28 -40 20 -120z" fill="#d62839" ${st(5)}/>
  <path d="M-66 -582 L-92 -480 L-2 -318 M66 -582 L92 -480 L2 -318" fill="none" ${st(6)}/><circle cy="-280" r="8" fill="${K}"/>
  <path d="M60 -420 q30 40 8 92 M-100 -330 q20 24 50 26" fill="none" stroke="#2b3054" stroke-width="7" stroke-linecap="round"/>
- <g transform="rotate(${T?Math.sin(t*9)*2.5:0} 0 -580)">
+ <g transform="rotate(${HR(T?Math.sin(t*9)*2.5:0)} 0 -580)">
  <path d="M-122 -770 Q-128 -590 -10 -574 Q118 -580 124 -770Z" fill="${sk}" ${st()}/>
  <circle cx="124" cy="-712" r="27" fill="${sk}" ${st()}/>
  <path d="M-112 -668 Q-92 -582 -8 -580 Q86 -584 112 -676 Q60 -640 0 -644 Q-60 -644 -112 -668Z" fill="#c98a68" opacity=".6"/>
  <path d="M-119 -758 V-775 Q-90 -842 2 -842 Q94 -842 121 -775 V-758Z" fill="${sk}"/><path d="M-122 -762 Q-104 -842 2 -842 Q108 -842 124 -762" fill="none" ${st()}/><path d="M-50 -812q22 -14 50 -14" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".7"/><g transform="translate(0 ${hat}) rotate(${hat*.08} 0 -800)"><path d="M-140 -768 Q-150 -872 10 -880 Q150 -876 140 -768 Q0 -800 -140 -768Z" fill="#5a4a42" ${st()}/><path d="M-176 -762 Q-90 -812 40 -782 Q-70 -752 -176 -762Z" fill="#463832" ${st()}/></g>
  ${eye(-62,-722,24,blink(t,.4)*(mood=='sly'?.6:1),-8)}${eye(24,-722,24,blink(t,.4)*(mood=='sly'?.6:1),-8)}
- <path d="M-98 ${-760-br*.3} L-34 ${-756+br} M-6 ${-756+br} L62 ${-760-br*.3}" stroke="${K}" stroke-width="17" stroke-linecap="round"/>
+ ${BRW('H',`<path d="M-98 ${-760-br*.3} L-34 ${-756+br} M-6 ${-756+br} L62 ${-760-br*.3}" stroke="${K}" stroke-width="17" stroke-linecap="round"/>`)}
  <path d="M-34 -712 Q-76 -664 -38 -656 Q0 -652 2 -676" fill="#dd9467" ${st()}/>
- ${T?mth(-22,-614,'H',t):`<path d="M-46 -616q24 8 48 0" fill="none" ${st(6)}/>`}
+ ${T?mth(-22,-614,'H',t):RST('H',`<path d="M-46 -616q24 8 48 0" fill="none" ${st(6)}/>`)}
  <path d="M-22 -652 Q-96 -664 -106 -610 Q-66 -632 -22 -632 Q24 -632 66 -608 Q56 -664 -22 -652Z" fill="#3b2c28" ${st(5)}/>
  </g>
  ${limb(`M-126 -500 Q${lerp(-215,-250,arm)} ${lerp(-400,-430,arm)} ${hx} ${hy}`,'#3b4270',58)}
@@ -47,44 +48,44 @@ function hesen(t,{mood='ok',arm=0,phone=false,mic=false,book=false}={}){const m=
  ${book?`<g transform="translate(${hx-30} ${hy-40}) rotate(-8)"><path d="M-120 -60 Q-60 -90 0 -60 Q60 -90 120 -60 V70 Q60 44 0 70 Q-60 44 -120 70Z" fill="#8c2f39" ${st()}/><path d="M-106 -58 Q-56 -82 0 -54 Q56 -82 106 -58 V56 Q56 32 0 58 Q-56 32 -106 56Z" fill="#fffbe9" ${st(5)}/><path d="M0 -54V58M-86 -36l62 0M-86 -14h62M-86 8h62M24 -36h62M24 -14h62M24 8h62" ${st(4)}/></g>`:''}${hand(hx,hy,sk)}${arm>.8&&!phone&&!book?`<path d="M${hx-8} ${hy-22} l-14 -52" ${st(34)}/><path d="M${hx-8} ${hy-22} l-14 -52" stroke="${sk}" stroke-width="20" stroke-linecap="round"/>`:''}
  </g>`}
 // Rauf: faces RIGHT natively
-function rauf(t,{mood='ok',arm=0,look=8,desk=false,env=0,walk=null,bread=0}={}){const m=mouth('R',t),T=talk('R',t),bob=Math.sin(t*(T?11:2.1)+1)*(T?4:3),sk='#f2bd94',sh=mood=='shock',hd='#f2a516';
+function rauf(t,{mood='ok',arm=0,look=8,desk=false,env=0,walk=null,bread=0}={}){const m=mouth('R',t),T=talk('R',t),bob=HB(Math.sin(t*(T?11:2.1)+1)*(T?4:3),t),sk='#f2bd94',sh=mood=='shock',hd='#f2a516';
  const hx=lerp(105,190,arm),hy=lerp(-300,-520,arm)+(T?Math.sin(t*12)*12:0);
  return `${desk?'':`<ellipse cx="0" cy="6" rx="140" ry="20" fill="#0003"/>
  ${[[-44,0],[44,Math.PI]].map(([x,o])=>{const p=walk==null?0:walk+o,fx=x*(walk==null?1.1:.25)+(walk==null?0:Math.sin(p)*78),ly=walk==null?0:-Math.max(0,Math.cos(p))*46;return limb(`M${x*.9} -290 Q${x+(walk==null?0:14+Math.sin(p)*30)} ${-170+ly*.6} ${fx} ${-52+ly}`,'#6c757d',60)+`<path transform="translate(${fx-4} ${ly})" d="M-42 0 q0 -44 26 -44 h34 q46 8 48 44z" fill="#fff" ${st()}/>`}).join('')}`}
  <g transform="translate(0 ${bob})">
- ${limb('M-88 -500 Q-140 -400 -104 -300',hd,52)}${hand(-104,-286,sk,28)}
+ ${ARM2(-88,-500,limb('M-88 -500 Q-140 -400 -104 -300',hd,52)+hand(-104,-286,sk,28))}
  <path d="M-104 -540 Q-116 -400 -98 -262 Q0 -244 98 -262 Q116 -400 104 -540 Q0 -600 -104 -540Z" fill="${hd}" ${st()}/>
  <path d="M40 -575 Q104 -560 104 -540 Q116 -400 98 -262 Q70 -252 40 -250 Q66 -400 40 -575Z" fill="#c77d00" opacity=".35"/><path d="M-62 -350 h124 l14 78 q-76 12 -152 0z" fill="#dc9208" ${st(5)}/>
  <path d="M-74 -562 Q0 -494 76 -562 Q60 -520 0 -512 Q-60 -520 -74 -562Z" fill="#dc9208" ${st(6)}/><path d="M-26 -506v50M26 -506v56" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M0 -528 l-44 -24 v48z M0 -528 l44 -24 v48z" fill="#d62839" ${st(5)}/>
- <g transform="translate(${sh?Math.sin(t*60)*3:0} 0) rotate(${T?Math.sin(t*8)*2.5:0} 0 -560)">
+ <g transform="translate(${sh?Math.sin(t*60)*3:0} 0) rotate(${HR(T?Math.sin(t*8)*2.5:0)} 0 -560)">
  <circle cx="-104" cy="-690" r="24" fill="${sk}" ${st()}/>
  <path d="M-100 -800 Q-108 -560 6 -548 Q106 -562 100 -800Z" fill="${sk}" ${st()}/>
  <path d="M-118 -708 Q-136 -830 -60 -846 Q-40 -884 6 -858 Q60 -886 82 -838 Q130 -816 110 -728 Q96 -776 60 -778 Q20 -758 -20 -784 Q-70 -770 -84 -770 Q-96 -740 -98 -706Z" fill="#4b2e2a" ${st()}/>
  <path d="M-30 -652q20 10 38 0M44 -652q18 10 34 0" fill="none" stroke="#c98a68" stroke-width="6" stroke-linecap="round"/>
  ${eye(-10,-694,24,sh?1.15:blink(t,1.7)*(mood=='tired'?.7:1),sh?6*Math.sign(Math.sin(t*5.3)):look,0,sh?1.25:1)}${eye(62,-694,24,sh?1.15:blink(t,1.7)*(mood=='tired'?.7:1),sh?6*Math.sign(Math.sin(t*5.3)):look,0,sh?1.25:1)}
  <g fill="none" ${st(8)}><rect x="-48" y="-732" width="74" height="74" rx="24"/><rect x="28" y="-732" width="70" height="74" rx="24"/><path d="M-48 -700L-98 -706"/></g>
- <path d="M-40 ${sh?-768:-750} L8 ${sh?-770:mood=='tired'?-744:-752} M40 ${sh?-770:mood=='tired'?-744:-752} L88 ${sh?-764:-750}" stroke="#4b2e2a" stroke-width="12" stroke-linecap="round"/>
+ ${BRW('R',`<path d="M-40 ${sh?-768:-750} L8 ${sh?-770:mood=='tired'?-744:-752} M40 ${sh?-770:mood=='tired'?-744:-752} L88 ${sh?-764:-750}" stroke="#4b2e2a" stroke-width="12" stroke-linecap="round"/>`)}
  <path d="M34 -670 q22 26 -2 32" fill="none" ${st(6)}/>
- ${T?mth(30,-600,'R',t):sh?`<ellipse cx="30" cy="-598" rx="20" ry="27" fill="#6d1f2b" ${st(6)}/>`:m>0?`<ellipse cx="30" cy="-602" rx="${22+m*6}" ry="${4+m*19}" fill="#6d1f2b" ${st(6)}/>`:`<path d="M6 -600 q24 ${mood=='tired'?-12:10} 48 0" fill="none" ${st(7)}/>`}
- ${sh?`<path d="M-70 ${-740+((t*60)%50)} q-20 32 0 38 q20 -6 0 -38z" fill="#7fd6ff" ${st(4)}/>`:''}
+ ${T?mth(30,-600,'R',t):EX?V2.rest('R'):sh?`<ellipse cx="30" cy="-598" rx="20" ry="27" fill="#6d1f2b" ${st(6)}/>`:m>0?`<ellipse cx="30" cy="-602" rx="${22+m*6}" ry="${4+m*19}" fill="#6d1f2b" ${st(6)}/>`:`<path d="M6 -600 q24 ${mood=='tired'?-12:10} 48 0" fill="none" ${st(7)}/>`}
+ ${sh&&!EX?`<path d="M-70 ${-740+((t*60)%50)} q-20 32 0 38 q20 -6 0 -38z" fill="#7fd6ff" ${st(4)}/>`:''}
  </g>
  ${limb(`M90 -500 Q${lerp(142,185,arm)} ${lerp(-400,-410,arm)} ${hx} ${hy}`,hd,52)}${bread?loaf(hx+6,hy+10,bread):''}${env?`<g transform="translate(${hx+14} ${hy-22}) rotate(-12)"><rect x="-52" y="-34" width="104" height="68" rx="6" fill="#fff" ${st(6)}/><path d="M-50 -32L0 8L50 -32" fill="none" ${st(5)}/></g>`:''}${hand(hx,hy,sk,28)}
  </g>`}
 function cam(s,fx,fy,g){return `<g transform="translate(540 960) scale(${s}) translate(${-fx} ${-fy})">${g}</g>`}
 const shoes=(c,x=46)=>[-1,1].map(d=>`<path transform="translate(${d*x} 0)" d="M-40 0 q0 -42 26 -42 h32 q42 8 44 42z" fill="${c}" ${st()}/>`).join('');
 const legs=(c,sc,x=46,w=60)=>`<ellipse cx="0" cy="6" rx="140" ry="20" fill="#0003"/>`+[-1,1].map(d=>limb(`M${d*x*.9} -290 L${d*x} -50`,c,w)).join('')+shoes(sc,x);
-const anim=(w,t,o=0)=>{const T=talk(w,t);return[T,Math.sin(t*(T?11:2.2)+o)*(T?5:3.5),T?Math.sin(t*8)*2.6:Math.sin(t*1.6+o)*1.2]};
+const anim=(w,t,o=0)=>{const T=talk(w,t);return[T,HB(Math.sin(t*(T?11:2.2)+o)*(T?5:3.5),t),HR(T?Math.sin(t*8)*2.6:Math.sin(t*1.6+o)*1.2)]};
 function nene(t,{arm=0,plate=false,look=7}={}){const[T,b,rt]=anim('N',t),sk='#efb992',cg='#8e5ea2',hx=lerp(118,215,arm),hy=lerp(-330,-520,arm)+(T?Math.sin(t*12)*12:0);
  return `<g transform="scale(.92)"><ellipse cx="0" cy="6" rx="170" ry="20" fill="#0003"/>${shoes('#b5838d',58)}
  <path d="M-122 -340 Q-172 -90 -158 -28 Q0 6 158 -28 Q172 -90 122 -340Z" fill="#3d405b" ${st()}/>
- <g transform="translate(0 ${b})">${limb('M-118 -480 Q-190 -390 -132 -316',cg,56)}${hand(-126,-308,sk,28)}
+ <g transform="translate(0 ${b})">${ARM2(-118,-480,limb('M-118 -480 Q-190 -390 -132 -316',cg,56)+hand(-126,-308,sk,28))}
  <path d="M-126 -520 Q-172 -400 -142 -290 Q0 -256 142 -290 Q172 -400 126 -520 Q0 -584 -126 -520Z" fill="${cg}" ${st()}/>
  <path d="M-78 -470 Q-104 -160 -92 -120 Q0 -92 92 -120 Q104 -160 78 -470 Q0 -440 -78 -470Z" fill="#fff6e6" ${st(6)}/>${[[-46,-380],[30,-330],[-20,-240],[48,-200],[-52,-170]].map(([x,y])=>`<g transform="translate(${x} ${y})">${[0,1,2,3,4].map(i=>`<circle cx="${11*Math.cos(i*1.257)}" cy="${11*Math.sin(i*1.257)}" r="8" fill="#ef476f"/>`).join('')}<circle r="6" fill="#ffd166"/></g>`).join('')}
  <g transform="rotate(${rt} 0 -540)"><path d="M-122 -650 Q-134 -806 2 -812 Q136 -806 124 -650 Q124 -560 44 -534 L70 -470 L4 -506 L-62 -470 L-38 -534 Q-122 -560 -122 -650Z" fill="#fff1d6" ${st()}/><path d="M-104 -652 Q-114 -790 2 -796 Q118 -790 106 -652" fill="none" stroke="#d62839" stroke-width="13" stroke-dasharray="20 15"/>
  <path d="M-84 -668 Q-84 -552 10 -546 Q98 -552 96 -668 Q92 -752 8 -754 Q-82 -752 -84 -668Z" fill="${sk}" ${st()}/><path d="M-80 -694 Q-60 -756 8 -754 Q80 -756 92 -694 Q50 -738 8 -722 Q-40 -738 -80 -694Z" fill="#dfe2ea" ${st(5)}/>
  <circle cx="-44" cy="-612" r="19" fill="#f08a8a" opacity=".6"/><circle cx="76" cy="-612" r="17" fill="#f08a8a" opacity=".6"/>
- ${eye(-14,-664,20,blink(t,.9),look*.8)}${eye(54,-664,20,blink(t,.9),look*.8)}<path d="M-40 -${T?704:700} q22 -12 46 0 M34 -${T?704:700} q22 -12 44 0" fill="none" stroke="#b9bdc9" stroke-width="11" stroke-linecap="round"/>
- <path d="M-58 -650l-16 -6M-58 -640l-16 4M88 -640l8 4" ${st(4)}/><path d="M24 -642 q24 22 -2 28" fill="none" ${st(6)}/>${T?mth(24,-584,'N',t):`<path d="M-6 -592 q30 24 60 0" fill="none" ${st(7)}/>`}</g>
+ ${eye(-14,-664,20,blink(t,.9),look*.8)}${eye(54,-664,20,blink(t,.9),look*.8)}${BRW('N',`<path d="M-40 -${T?704:700} q22 -12 46 0 M34 -${T?704:700} q22 -12 44 0" fill="none" stroke="#b9bdc9" stroke-width="11" stroke-linecap="round"/>`)}
+ <path d="M-58 -650l-16 -6M-58 -640l-16 4M88 -640l8 4" ${st(4)}/><path d="M24 -642 q24 22 -2 28" fill="none" ${st(6)}/>${T?mth(24,-584,'N',t):RST('N',`<path d="M-6 -592 q30 24 60 0" fill="none" ${st(7)}/>`)}</g>
  ${limb(`M112 -480 Q${lerp(170,205,arm)} ${lerp(-400,-400,arm)} ${hx} ${hy}`,cg,56)}${plate?plov(hx+18,hy-38):''}${hand(hx,hy,sk,28)}</g></g>`}
 const plov=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M-78 -8 Q0 -92 78 -8Z" fill="#ffd166" ${st(6)}/><circle cx="-26" cy="-30" r="12" fill="#a4452c"/><circle cx="22" cy="-36" r="13" fill="#a4452c"/><circle cx="2" cy="-54" r="9" fill="#e76f51"/><path d="M-100 -10 H100 Q80 26 0 26 Q-80 26 -100 -10Z" fill="#fff" ${st(6)}/><path d="M-78 6H78" stroke="#4fa3a0" stroke-width="6"/></g>`;
 function baba(t,{arm=0,phone=false,look=8}={}){const[T,b,rt]=anim('B',t,2),sk='#e6a87e',hx=lerp(112,205,arm),hy=lerp(-300,-560,arm)+(T&&!phone?Math.sin(t*12)*14:0);
@@ -95,8 +96,8 @@ function baba(t,{arm=0,phone=false,look=8}={}){const[T,b,rt]=anim('B',t,2),sk='#
  <path d="M-96 -660 Q-92 -536 8 -530 Q104 -536 100 -664 Q86 -600 60 -612 Q20 -640 -20 -612 Q-70 -596 -96 -660Z" fill="#f1f3f5" ${st(6)}/>
  <path d="M-112 -766 L-126 -902 Q2 -940 128 -902 L112 -766 Q0 -796 -112 -766Z" fill="#6d6875" ${st()}/>${[...Array(18)].map((_,i)=>`<path d="M${-96+(i%6)*38} ${-880+Math.floor(i/6)*36} q9 -13 18 0 q-9 13 -18 0" fill="none" stroke="#57525e" stroke-width="6"/>`).join('')}
  <g fill="#bfe9ff" fill-opacity=".55" ${st(7)}><circle cx="-16" cy="-792" r="31"/><circle cx="62" cy="-792" r="31"/><path d="M15 -794h16M-47 -796l-60 6" fill="none"/></g>
- ${eye(-14,-696,21,blink(t,2.2)*.85,look)}${eye(58,-696,21,blink(t,2.2)*.85,look)}<path d="M-46 -${T?738:732} q30 -20 58 2 M32 -${T?736:730} q28 -22 58 -2" fill="none" stroke="${K}" stroke-width="26" stroke-linecap="round"/><path d="M-46 -${T?738:732} q30 -20 58 2 M32 -${T?736:730} q28 -22 58 -2" fill="none" stroke="#f1f3f5" stroke-width="15" stroke-linecap="round"/>
- <path d="M26 -686 Q62 -640 26 -632 Q4 -632 2 -644" fill="#d9956b" ${st()}/>${T?mth(26,-588,'B',t):`<path d="M4 -592 q22 10 46 0" fill="none" ${st(6)}/>`}<path d="M26 -626 Q-46 -640 -62 -592 Q-20 -606 26 -608 Q72 -606 104 -594 Q96 -640 26 -626Z" fill="#fff" ${st(5)}/></g>
+ ${eye(-14,-696,21,blink(t,2.2)*.85,look)}${eye(58,-696,21,blink(t,2.2)*.85,look)}${BRW('B',`<path d="M-46 -${T?738:732} q30 -20 58 2 M32 -${T?736:730} q28 -22 58 -2" fill="none" stroke="${K}" stroke-width="26" stroke-linecap="round"/><path d="M-46 -${T?738:732} q30 -20 58 2 M32 -${T?736:730} q28 -22 58 -2" fill="none" stroke="#f1f3f5" stroke-width="15" stroke-linecap="round"/>`)}
+ <path d="M26 -686 Q62 -640 26 -632 Q4 -632 2 -644" fill="#d9956b" ${st()}/>${T?mth(26,-588,'B',t):RST('B',`<path d="M4 -592 q22 10 46 0" fill="none" ${st(6)}/>`)}<path d="M26 -626 Q-46 -640 -62 -592 Q-20 -606 26 -608 Q72 -606 104 -594 Q96 -640 26 -626Z" fill="#fff" ${st(5)}/></g>
  ${limb(`M96 -500 Q${lerp(150,200,arm)} ${lerp(-400,-430,arm)} ${hx} ${hy}`,'#f8f9fa',54)}${phone?`<g transform="translate(${hx+8} ${hy-54}) rotate(8)"><circle r="104" cy="-14" fill="none" stroke="#fff" stroke-width="20"/><circle r="104" cy="-14" fill="none" stroke="#ffe9a8" stroke-width="8"/><rect x="-36" y="-66" width="72" height="124" rx="13" fill="#22223b" ${st(6)}/><rect x="-26" y="-54" width="52" height="94" fill="#ff5d8f"/></g>`:''}${hand(hx,hy,sk,29)}</g>`}
 function aysel(t,{arm=0,tray=false,book=false,look=8}={}){const[T,b,rt]=anim('A',t,1),sk='#f6c9a4',tp='#2ec4b6',hr='#3a2230',sw=Math.sin(t*3)*6,hx=lerp(100,185,arm),hy=lerp(-300,-500,arm)+(tray?Math.sin(t*5)*6:0);
  return `<g transform="scale(.95)">${legs('#3f5f9e','#ff5d8f',42,56)}<g transform="translate(0 ${b})">
@@ -106,16 +107,16 @@ function aysel(t,{arm=0,tray=false,book=false,look=8}={}){const[T,b,rt]=anim('A'
  <g transform="rotate(${rt} 0 -550)"><path d="M-94 -754 Q-98 -566 8 -548 Q100 -566 98 -754Z" fill="${sk}" ${st()}/>
  <circle cx="-40" cy="-622" r="17" fill="#ff8fab" opacity=".6"/><circle cx="82" cy="-622" r="14" fill="#ff8fab" opacity=".6"/>
  <path d="M-104 -690 Q-122 -850 6 -856 Q126 -850 106 -690 Q94 -776 40 -790 Q-16 -776 -62 -776 Q-92 -748 -104 -690Z" fill="${hr}" ${st()}/><path d="M-106 -768 Q-70 -858 6 -858 Q80 -858 108 -768" fill="none" stroke="#ffd166" stroke-width="16"/>
- ${eye(-12,-688,25,blink(t,.2),look)}${eye(60,-688,25,blink(t,.2),look)}<path d="M-38 -706l-14 -10M-32 -716l-10 -14M84 -706l14 -10M80 -716l9 -14" ${st(6)}/><path d="M-38 -734 q24 -14 48 0 M38 -734 q24 -14 46 0" fill="none" stroke="${hr}" stroke-width="9" stroke-linecap="round"/>
- <path d="M30 -662 q14 16 -2 20" fill="none" ${st(5)}/>${T?mth(26,-602,'A',t):`<path d="M4 -608 q24 20 46 0" fill="none" ${st(7)}/>`}<circle cx="-94" cy="-622" r="11" fill="#ffd166" ${st(4)}/></g>
+ ${eye(-12,-688,25,blink(t,.2),look)}${eye(60,-688,25,blink(t,.2),look)}<path d="M-38 -706l-14 -10M-32 -716l-10 -14M84 -706l14 -10M80 -716l9 -14" ${st(6)}/>${BRW('A',`<path d="M-38 -734 q24 -14 48 0 M38 -734 q24 -14 46 0" fill="none" stroke="${hr}" stroke-width="9" stroke-linecap="round"/>`)}
+ <path d="M30 -662 q14 16 -2 20" fill="none" ${st(5)}/>${T?mth(26,-602,'A',t):RST('A',`<path d="M4 -608 q24 20 46 0" fill="none" ${st(7)}/>`)}<circle cx="-94" cy="-622" r="11" fill="#ffd166" ${st(4)}/></g>
  ${limb(`M84 -496 Q${lerp(138,180,arm)} ${lerp(-400,-392,arm)} ${hx} ${hy}`,tp,48)}${tray?`<g transform="translate(${hx+10} ${hy-32}) rotate(${Math.sin(t*5)*4})"><rect x="-120" y="-8" width="240" height="20" rx="9" fill="#c0c7d1" ${st(6)}/>${[-62,48].map(x=>`<g transform="translate(${x} -10)"><path d="M-22 -76 Q-10 -46 -20 -22 Q-20 0 0 0 Q20 0 20 -22 Q10 -46 22 -76Z" fill="#c8551b" ${st(5)}/><path d="M-6 -92q-10 -16 0 -30t0 -30" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8" transform="translate(${Math.sin(t*4+x)*4} 0)"/></g>`).join('')}</g>`:''}${hand(hx,hy,sk,26)}<circle cx="${hx-8}" cy="${hy+16}" r="7" fill="#ffd166" ${st(3)}/></g></g>`}
 function elvin(t,{arm=0,cool=true,look=8}={}){const[T,b,rt]=anim('E',t,3),sk='#eeb58a',c='#c1121f',hx=lerp(104,176,arm),hy=lerp(-300,-560,arm)+(T?Math.sin(t*11)*12:0);
- return `${legs('#2b2d42','#d9a066',44,54)}<g transform="translate(0 ${b})">${limb('M-94 -500 Q-176 -440 -120 -380',c,52)}<rect x="-146" y="-440" width="50" height="92" rx="10" fill="#22223b" ${st(5)}/>${hand(-112,-370,sk,28)}
+ return `${legs('#2b2d42','#d9a066',44,54)}<g transform="translate(0 ${b})">${ARM2(-94,-500,limb('M-94 -500 Q-176 -440 -120 -380',c,52)+`<rect x="-146" y="-440" width="50" height="92" rx="10" fill="#22223b" ${st(5)}/>`+hand(-112,-370,sk,28))}
  <path d="M-108 -544 Q-112 -400 -92 -258 Q0 -240 92 -258 Q112 -400 108 -544 Q0 -600 -108 -544Z" fill="${c}" ${st()}/><path d="M-50 -574 L0 -360 L50 -574Z" fill="#fff" ${st(6)}/><path d="M-26 -566 L0 -500 L26 -566Z" fill="${sk}"/><path d="M-36 -560 Q0 -466 36 -560" fill="none" stroke="#ffd166" stroke-width="9"/><path d="M-54 -576 L-84 -470 L-2 -340 M54 -576 L84 -470 L2 -340" fill="none" ${st(6)}/><circle cy="-306" r="8" fill="${K}"/><path d="M48 -430h36l-6 -22 -12 12 -10 -14z" fill="#ffd166"/>
  <g transform="rotate(${rt} 0 -555)"><circle cx="-98" cy="-686" r="24" fill="${sk}" ${st()}/><path d="M-98 -770 Q-104 -560 8 -546 Q104 -560 102 -770Z" fill="${sk}" ${st()}/><path d="M-98 -690 Q-94 -560 8 -546 Q102 -560 102 -690 Q88 -626 28 -634 Q-60 -622 -98 -690Z" fill="#5b3a29" opacity=".45"/>
  <path d="M-106 -700 Q-124 -800 -96 -822 Q-60 -900 60 -884 Q136 -866 112 -760 Q70 -806 -40 -790 Q-84 -780 -88 -704Z" fill="#241a1a" ${st()}/><path d="M-70 -826 Q0 -866 84 -846 M-76 -806 Q0 -838 96 -820" fill="none" stroke="#5a4646" stroke-width="7" stroke-linecap="round"/>
  ${cool?'':eye(-10,-696,22,blink(t,1),look)+eye(60,-696,22,blink(t,1),look)}<g transform="translate(0 ${cool?0:-92})"><path d="M-52 -722 H26 Q28 -664 -12 -662 Q-50 -664 -52 -722Z M36 -722 H104 Q104 -664 68 -662 Q36 -664 36 -722Z M22 -714h18M-52 -716L-100 -700" fill="#22223b" ${st(7)}/><path d="M-36 -708l22 26M52 -708l22 26" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/></g>
- <path d="M-44 -${cool?746:742} L12 -${cool?752:738} M40 -${cool?760:738} L94 -${cool?756:744}" stroke="#241a1a" stroke-width="12" stroke-linecap="round"/><path d="M32 -664 q18 22 -4 28" fill="none" ${st(6)}/>${T?mth(28,-598,'E',t):cool?`<path d="M2 -602 q34 12 54 -10" fill="none" ${st(7)}/>`:`<path d="M4 -596 q24 -14 48 0" fill="none" ${st(7)}/>`}</g>
+ ${BRW('E',`<path d="M-44 -${cool?746:742} L12 -${cool?752:738} M40 -${cool?760:738} L94 -${cool?756:744}" stroke="#241a1a" stroke-width="12" stroke-linecap="round"/>`)}<path d="M32 -664 q18 22 -4 28" fill="none" ${st(6)}/>${T?mth(28,-598,'E',t):EX?V2.rest('E'):cool?`<path d="M2 -602 q34 12 54 -10" fill="none" ${st(7)}/>`:`<path d="M4 -596 q24 -14 48 0" fill="none" ${st(7)}/>`}</g>
  ${limb(`M94 -500 Q${lerp(146,190,arm)} ${lerp(-400,-420,arm)} ${hx} ${hy}`,c,52)}<rect x="${hx-24}" y="${hy-78}" width="50" height="92" rx="10" fill="#22223b" ${st(5)}/>${hand(hx,hy,sk,28)}<path d="M${hx-26} ${hy+26}l34 12" stroke="#ffd166" stroke-width="13" stroke-linecap="round"/></g>`}
 // ---- backgrounds
 const floor=(y,c,l)=>`<rect x="-300" y="${y}" width="1700" height="900" fill="${c}"/><path d="M-300 ${y}H1400" ${st(9)}/><path d="M-300 ${y+90}H1400M-300 ${y+210}H1400" stroke="${l}" stroke-width="7"/>`;

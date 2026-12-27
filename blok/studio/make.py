@@ -213,7 +213,7 @@ def story(SC):
 # ---- picture ---------------------------------------------------------------
 def page():
     J=json.load(open(f'{W}/tl.json')); f=f'{W}/p.html'
-    open(f,'w').write("<meta charset=utf8><style>*{font-family:Montserrat}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}</style><body></body><script>const TL="+json.dumps(J['TL'],ensure_ascii=False)+",EP="+json.dumps(J['EP'],ensure_ascii=False)+";\n"+open(f'{H}/chars.js').read()+"\n"+open(f'{H}/stage.js').read()+"</script>")
+    open(f,'w').write("<meta charset=utf8><style>*{font-family:Montserrat}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}</style><body></body><script>const TL="+json.dumps(J['TL'],ensure_ascii=False)+",EP="+json.dumps(J['EP'],ensure_ascii=False)+";\n"+open(f'{H}/chars.js').read()+"\n"+open(f'{H}/stage.js').read()+"\n"+open(f'{H}/v2.js').read()+"</script>")
     return J,f
 def browser():
     from playwright.sync_api import sync_playwright
@@ -238,7 +238,7 @@ def part(name,a,z,st):
     f.stdin.close(); assert f.wait()==0; os.rename(f'{W}/t{name}.mp4',f'{W}/{name}.mp4'); b.close(); p.stop()
 def render():
     J,_=page(); n=J['n']; P=max(2,min(8,(os.cpu_count() or 2)*2)); cut=[n*i//P for i in range(P+1)]
-    R=story(J['EP']['scenes']); jobs=[(f'f{i}',cut[i],cut[i+1],0) for i in range(P)]+[(f'g{i}',a,z,s) for i,(a,z,s) in enumerate(R)]
+    R=story(J['EP']['scenes']); jobs=[(f'f{i}',cut[i],cut[i+1],0) for i in range(P)]+[(f'g{i}',a,z,s) for i,(a,z,s) in enumerate(R) if s]
     run=[]
     for j in jobs:
         while len([q for q in run if q.poll() is None])>=P: import time; time.sleep(.3)
@@ -246,6 +246,10 @@ def render():
     assert all(q.wait()==0 for q in run)
     p,b,g=browser(); g.goto('file://'+f'{W}/p.html'); g.evaluate('cover()'); g.wait_for_timeout(200); g.screenshot(path=f'{W}/cover.png'); b.close(); p.stop()
     sh=lambda c:subprocess.run(c,shell=True,check=True)
+    # story scenes are cut out of the finished pictures instead of being drawn twice
+    open(f'{W}/lf.txt','w').write(''.join(f"file '{W}/f{i}.mp4'\n" for i in range(P)))
+    for i,(a,z,s) in enumerate(R):
+        if not s: sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/lf.txt -vf trim=start_frame={a}:end_frame={z},setpts=PTS-STARTPTS {ENC.replace('-threads 1','')} -r 30 {W}/g{i}.mp4")
     sh(f"ffmpeg -v error -y -framerate 30 -i {W}/cover.png -vf 'scale=1080:1920:out_color_matrix=bt709:out_range=tv,format=yuv420p,loop=-1:1,trim=end_frame=24' {ENC} {W}/cv.mp4")
     open(f'{W}/l.txt','w').write(''.join(f"file '{W}/f{i}.mp4'\n" for i in range(P))+f"file '{W}/cv.mp4'\n"); open(f'{W}/ls.txt','w').write(''.join(f"file '{W}/g{i}.mp4'\n" for i in range(len(R))))
     A='-map 0:v -map 1:a -c:v copy -ar 48000 -c:a aac -b:a 192k -movflags +faststart'

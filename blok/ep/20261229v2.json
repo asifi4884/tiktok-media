@@ -1,0 +1,503 @@
+{
+ "id": "20261229v2",
+ "title": "Balaca detektivlər",
+ "hook": "Həsən dayının dəftəri itib!",
+ "caption": "Detektivlərin yaşı 5 və 6, amma bütün blok tər tökür 🕵️ 17-dəki o biri baba kimdir? 👇 Davamı sabah 12:00 #bizimblok #azerbaycan #komediya #usaqlar #kesfet",
+ "scenes": [
+  {
+   "bg": "living",
+   "story": true,
+   "music": "sneak",
+   "cast": {
+    "H": {
+     "x": 560,
+     "y": 1540,
+     "mood": "shock"
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Dəftərim yoxdur! On ilin borcları!",
+     "tone": "[shouting]",
+     "fx": [
+      "shake"
+     ],
+     "sfx": "boom",
+     "set": {
+      "H": {
+       "arm": 1,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "F",
+     "say": "Baba, ağlama! Oğrunu biz taparıq!",
+     "tone": "[sweet, determined]",
+     "set": {
+      "F": {
+       "fromX": -250,
+       "x": 210,
+       "y": 1600,
+       "s": 1.15
+      },
+      "J": {
+       "fromX": 1300,
+       "x": 900,
+       "y": 1600,
+       "s": 1.15,
+       "hold": "🔎",
+       "arm": 0.8
+      }
+     },
+     "move": 0.5,
+     "cam": {
+      "on": "F",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "J",
+     "say": "Heç kim evdən çıxmasın! Mən də daxil!",
+     "tone": "[serious]",
+     "cam": {
+      "on": "J",
+      "z": 1.35
+     },
+     "set": {
+      "J": {
+       "jump": 1
+      }
+     },
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "spot",
+   "story": true,
+   "music": "sneak",
+   "cast": {
+    "F": {
+     "x": 190,
+     "y": 1590,
+     "s": 1.12,
+     "mood": "sly"
+    },
+    "J": {
+     "x": 420,
+     "y": 1610,
+     "s": 1.05
+    },
+    "R": {
+     "x": 810,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 300,
+     "y": 1760,
+     "w": 560,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "F",
+     "say": "Əmi, bura otur görüm. Niyə qorxursan?",
+     "tone": "[sweet]",
+     "cam": {
+      "on": "F",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "R",
+     "say": "Yox, balaca, sadəcə bura bir az istidir...",
+     "tone": "[nervous]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     },
+     "emote": {
+      "R": "😰"
+     },
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "J",
+     "say": "Dəftərdə nə qədər borcun var?",
+     "tone": "[serious]",
+     "cam": {
+      "on": "J",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "R",
+     "say": "Yüz altmış yeddi manat...",
+     "tone": "[ashamed]",
+     "set": {
+      "R": {
+       "mood": "tired"
+      }
+     }
+    },
+    {
+     "who": "F",
+     "say": "Onda səbəbin də var!",
+     "tone": "[triumphant, sweet]",
+     "cam": {
+      "on": "F",
+      "z": 1.45
+     },
+     "set": {
+      "F": {
+       "arm": 1
+      }
+     },
+     "sfx": "sting",
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "spot",
+   "music": "sneak",
+   "cast": {
+    "F": {
+     "x": 190,
+     "y": 1590,
+     "s": 1.12,
+     "mood": "sly"
+    },
+    "J": {
+     "x": 420,
+     "y": 1610,
+     "s": 1.05
+    },
+    "E": {
+     "x": 810,
+     "y": 1560
+    }
+   },
+   "props": {
+    "tb": {
+     "t": "table",
+     "x": 300,
+     "y": 1760,
+     "w": 560,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "J",
+     "say": "Bəs sənin borcun neçədir, əmi?",
+     "tone": "[suspicious]"
+    },
+    {
+     "who": "E",
+     "say": "Orada dəftər qurtardı, borc qurtarmadı.",
+     "tone": "[embarrassed]",
+     "quiet": true,
+     "cam": {
+      "on": "E",
+      "z": 1.35
+     },
+     "set": {
+      "E": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.3
+    },
+    {
+     "who": "N",
+     "say": "Balalarım, əvvəl qutab yeyin, sonra məni tutun!",
+     "tone": "[warm, cheerful]",
+     "set": {
+      "E": null,
+      "N": {
+       "x": 790,
+       "y": 1560,
+       "plate": true,
+       "arm": 0.9
+      }
+     },
+     "move": 0.01,
+     "sfx": "slam"
+    },
+    {
+     "who": "F",
+     "say": "Nənə günahsızdır! Növbəti!",
+     "tone": "[mouth full, happy]",
+     "sfx": "munch",
+     "cam": {
+      "on": "F",
+      "z": 1.35
+     },
+     "set": {
+      "F": {
+       "hold": "qutab",
+       "arm": 0.8,
+       "mood": "ok"
+      },
+      "J": {
+       "hold": "qutab",
+       "arm": 0.8
+      }
+     },
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "living",
+   "music": "none",
+   "cast": {
+    "H": {
+     "x": 800,
+     "y": 1540,
+     "mood": "angry"
+    },
+    "J": {
+     "x": 230,
+     "y": 1600,
+     "s": 1.15,
+     "mood": "shock",
+     "hold": "🖍️",
+     "arm": 0.7
+    },
+    "F": {
+     "x": 470,
+     "y": 1610,
+     "s": 1.12
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Tunar, bəs sənin əllərin niyə rənglidir?",
+     "tone": "[suspicious]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "J",
+     "say": "Fidan, bizi tapdılar!",
+     "tone": "[panicking whisper]",
+     "cam": {
+      "on": "J",
+      "z": 1.45
+     },
+     "emote": {
+      "J": "😱"
+     },
+     "set": {
+      "J": {
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "F",
+     "say": "Baba, biz borcları günəş elədik!",
+     "tone": "[very sweet]",
+     "card": {
+      "type": "book",
+      "pic": "sun"
+     },
+     "wait": 0.5
+    },
+    {
+     "who": "H",
+     "say": "Mənim... on ilim...",
+     "tone": "[devastated]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.4
+     },
+     "set": {
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.3
+    },
+    {
+     "who": "F",
+     "say": "Sən də günəşsən, baba!",
+     "tone": "[very sweet]",
+     "cam": {
+      "on": "F",
+      "z": 1.4
+     },
+     "set": {
+      "F": {
+       "arm": 1
+      }
+     },
+     "emote": {
+      "F": "💛"
+     }
+    },
+    {
+     "who": "H",
+     "say": "Yaxşı... günəşdən borc istəməzlər.",
+     "tone": "[melting, tender]",
+     "cam": {
+      "on": "H",
+      "z": 1.3
+     },
+     "set": {
+      "H": {
+       "mood": "ok",
+       "arm": 0.5
+      }
+     },
+     "emote": {
+      "H": "🥹"
+     },
+     "wait": 0.25
+    }
+   ]
+  },
+  {
+   "tag": 1,
+   "bg": "living",
+   "music": "sneak",
+   "night": 0.35,
+   "cast": {
+    "H": {
+     "x": 780,
+     "y": 1540,
+     "book": true
+    },
+    "F": {
+     "x": 300,
+     "y": 1600,
+     "s": 1.15
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Bu mənəm. Bəs yanımdakı kimdir?",
+     "tone": "[curious]",
+     "card": {
+      "type": "book",
+      "pic": "two"
+     }
+    },
+    {
+     "who": "F",
+     "say": "O biri baba! On yeddidə yaşayır!",
+     "tone": "[innocent, sweet]",
+     "card": {
+      "type": "book",
+      "pic": "two",
+      "all": 1
+     },
+     "wait": 0.1
+    },
+    {
+     "wait": 1.0,
+     "quiet": true,
+     "sfx": "boom",
+     "set": {
+      "H": {
+       "mood": "shock",
+       "book": false
+      }
+     },
+     "cam": {
+      "on": "H",
+      "z": 1.55
+     }
+    },
+    {
+     "who": "F",
+     "say": "Onun da bığı var. O da tək qalıb.",
+     "tone": "[soft, innocent]",
+     "quiet": true,
+     "cam": {
+      "on": "F",
+      "z": 1.45
+     },
+     "wait": 0.5
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "O biri baba",
+   "kimdir?"
+  ],
+  "say": "O biri baba kimdir? Fikrini yaz, davamı sabah!",
+  "cta": "Davamı sabah 12:00",
+  "cast": [
+   "F",
+   "H",
+   "J"
+  ],
+  "pose": {
+   "H": {
+    "mood": "shock"
+   }
+  },
+  "colors": [
+   "#4a2545",
+   "#66345f"
+  ]
+ },
+ "cover": {
+  "title": [
+   "BALACA",
+   "DETEKTİVLƏR"
+  ],
+  "colors": [
+   "#4a2545",
+   "#66345f"
+  ],
+  "cast": [
+   {
+    "id": "H",
+    "x": 800,
+    "y": 1640,
+    "s": 0.95,
+    "mood": "shock",
+    "f": -1
+   },
+   {
+    "id": "F",
+    "x": 210,
+    "y": 1660,
+    "s": 1.25,
+    "mood": "sly"
+   },
+   {
+    "id": "J",
+    "x": 500,
+    "y": 1690,
+    "s": 1.2,
+    "hold": "🔎"
+   }
+  ],
+  "front": []
+ },
+ "v2": 1
+}

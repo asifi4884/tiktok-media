@@ -1,0 +1,86 @@
+{
+ "test27a0": [
+  "Rauf, sən hələ evə getməmisən?",
+  " Rauf, sən həvə evə getməm sən?"
+ ],
+ "test27a1": [
+  "Getmirəm, dayı. Getsəm, nənə yenə mənə yemək verəcək.",
+  " Getmirən dayı, getsem nəni yenə mənə yemək verəcək."
+ ],
+ "test27a2": [
+  "Ay bala, gəl otur, yemək soyudu!",
+  " Ay bala, gəl otur, yəmək soydu."
+ ],
+ "test27a3": [
+  "Nənə, mənə də çək, çox acmışam!",
+  " Nənə, mənə də çək, çox acımışam."
+ ],
+ "test27a4": [
+  "Bəs mən? Mənə heç nə qalmadı!",
+  " Bəs mən mənə heç nə qanmadın."
+ ],
+ "test27a5": [
+  "Baba, mən də istəyirəm!",
+  " Baba, mən də istəyirəm."
+ ],
+ "test27a6": [
+  "Yaxşı, hərəyə bir dənə. Amma dəftərə yazıram!",
+  " Yaxşı, hərəyə bir dənə. Amma dəftərə yazıram."
+ ],
+ "test27b0": [
+  "[curious, casual] Ay Rauf, sən hələ getmiyibsən evə?",
+  " Ayrı haf, sən hələ getməyim sən evə"
+ ],
+ "test27b1": [
+  "[sighs] Getmirəm də, dayı... Getsəm, nənə məni yenə yedizdirəcək!",
+  " Getmirəm dədəyi. Getisəm nənə mənini yenə gedizdirəcək."
+ ],
+ "test27b2": [
+  "[warm, casual] Ay bala, gə otur da, soyudu axı!",
+  " Ay, bala, ge otur da soyudaxı."
+ ],
+ "test27b3": [
+  "[playful, casual] Nənə, can nənə, mənə də çək dana, lap acmışam!",
+  " Nənə, can nənə, mənə də çəkdənə, laf acımışam!"
+ ],
+ "test27b4": [
+  "[whining] Bə mən? Mənə heç nə qalmadı axı!",
+  " Bə mən mənə heç nə qomaldaxıq?"
+ ],
+ "test27b5": [
+  "[whining sweetly] Baba, mən də istiyirəm daaa!",
+  " Baba, mən də istirəm də."
+ ],
+ "test27b6": [
+  "[chuckles] Yaxşı, yaxşı... hərəyə bir dənə. Amma yazıram ha, bilin!",
+  " Yaxşı, yaxşı, hərəyə bir dənə. Amma yazır, amma bilin."
+ ],
+ "test27c0": [
+  "[natural Baku street accent, curious, casual] Ay Rauf, sən hələ getmiyibsən evə?",
+  " Ayrı, uf! Sən hələ getməyim səni və!"
+ ],
+ "test27c1": [
+  "[natural Baku street accent, sighs] Getmirəm də, dayı... Getsəm, nənə məni yenə yedizdirəcək!",
+  " Getmirəm də, dayı. Getisəm, nənə məni yenə gedizdirəcək."
+ ],
+ "test27c2": [
+  "[natural Baku street accent, warm, casual] Ay bala, gə otur da, soyudu axı!",
+  " Ə, bala, ge otur da soyudaxı."
+ ],
+ "test27c3": [
+  "[natural Baku street accent, playful, casual] Nənə, can nənə, mənə də çək dana, lap acmışam!",
+  " Nənə, can nənə, mənə də çəkdana laf acımışam."
+ ],
+ "test27c4": [
+  "[natural Baku street accent, whining] Bə mən? Mənə heç nə qalmadı axı!",
+  " Bə mən mənə heç nə qalma daxı."
+ ],
+ "test27c5": [
+  "[natural Baku street accent, whining sweetly] Baba, mən də istiyirəm daaa!",
+  " Baba, mən də istirəndəm."
+ ],
+ "test27c6": [
+  "[natural Baku street accent, chuckles] Yaxşı, yaxşı... hərəyə bir dənə. Amma yazıram ha, bilin!",
+  " Yaxşı, yaxşı. Hərəyə bilənə. Amma yazır amma, bilin."
+ ]
+}

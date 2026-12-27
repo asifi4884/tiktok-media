@@ -108,8 +108,8 @@
     },
     {
      "who": "R",
-     "say": "Bu maşını parça-parça edəcəyəm mən!",
-     "tone": "[evil growl]",
+     "say": "Mən bu maşını parça-parça edəcəyəm!",
+     "tone": "[angry]",
      "cam": {
       "on": "R",
       "z": 1.35
@@ -443,8 +443,8 @@
    "beats": [
     {
      "who": "V",
-     "say": "Bir dayan! Ondan sonra bir nəfər də girib axı...",
-     "tone": "[whispering]",
+     "say": "Dayan! Bir nəfər də içəri girib...",
+     "tone": "[shocked, quiet]",
      "off": true,
      "set": {
       "G": {

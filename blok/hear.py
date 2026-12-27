@@ -1,8 +1,8 @@
 import json,os,subprocess,sys
-# 1) phones: a model that writes down SOUNDS (IPA), not words, so a "c" said as "k" cannot hide  2) a bigger recogniser as second listener
+# 1) phones: a model that writes down SOUNDS (IPA), not words, so a "c" said as "k" cannot hide
 J=json.load(open('blok/job.json')); IDS=J.get('stt') or [l['id'] for l in J.get('lines',[])]
 def listen():
-    subprocess.run([sys.executable,'-m','pip','install','-q','transformers','faster-whisper'],check=True)
+    subprocess.run([sys.executable,'-m','pip','install','-q','transformers'],check=True)
     import torch,numpy as np
     from huggingface_hub import hf_hub_download
     from transformers import Wav2Vec2ForCTC
@@ -20,11 +20,6 @@ def listen():
             last=k
         P[i]=o
     json.dump(P,open(f"blok/out/phones_{J['name']}.json",'w'),ensure_ascii=False); print('phones',len(P)); del m
-    from faster_whisper import WhisperModel
-    w=WhisperModel('large-v3',device='cpu',compute_type='int8'); L={}
-    for i in P:
-        L[i]=' '.join(s.text for s in w.transcribe(f'blok/out/{i}.mp3',language='az',beam_size=3)[0]).strip()
-        json.dump(L,open(f"blok/out/large_{J['name']}.json",'w'),ensure_ascii=False,indent=1)
 try: listen()
 except Exception as e: print('listen failed',repr(e))
 if J['mode']=='stt': sys.exit()

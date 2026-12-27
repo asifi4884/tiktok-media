@@ -59,7 +59,7 @@
     },
     {
      "who": "M",
-     "say": "Danış görək, Sevda. Hamısını danış.",
+     "say": "Danış, Sevda, hamısını danış bizə.",
      "tone": "[serious]",
      "cam": {
       "on": "M",
@@ -108,7 +108,7 @@
     },
     {
      "who": "R",
-     "say": "Mən bu maşını parça-parça eləyəcəyəm!",
+     "say": "Bu maşını parça-parça edəcəyəm mən!",
      "tone": "[evil growl]",
      "cam": {
       "on": "R",
@@ -443,7 +443,7 @@
    "beats": [
     {
      "who": "V",
-     "say": "Dayan, dayan! Müdirdən sonra bir nəfər də girib axı...",
+     "say": "Bir dayan! Ondan sonra bir nəfər də girib axı...",
      "tone": "[whispering]",
      "off": true,
      "set": {
@@ -520,7 +520,7 @@
    "Gecə ofisə",
    "kim girib?"
   ],
-  "say": "Gecə ofisə kim girib? Fikrini yaz, davamı sabah!",
+  "say": "Görəsən, gecə ofisə kim girib? Fikrini yaz, davamı sabah!",
   "cta": "Davamı sabah 21:00",
   "cast": [
    "V",

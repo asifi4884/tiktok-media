@@ -145,7 +145,7 @@
     },
     {
      "who": "H",
-     "say": "Ay oğul, yenə nə eləmisən sən?!",
+     "say": "Ay bala, sən yenə nə etdin?!",
      "tone": "[shouting]",
      "off": true,
      "cam": {
@@ -276,7 +276,7 @@
     },
     {
      "who": "N",
-     "say": "Ay qonşular, bəs qutablar hara getdi?!",
+     "say": "Ay qonşular, qutabları kim yedi?!",
      "tone": "[shouting]",
      "fx": [
       "shake"
@@ -694,7 +694,7 @@
    "Yeddinci",
    "kim idi?"
   ],
-  "say": "Yeddinci kim idi? Videonu geri çək, gözləri say!",
+  "say": "Bəs yeddinci kim idi? Videonu geri çək, gözləri say!",
   "cta": "Davamı sabah 12:00",
   "cast": [
    "H",

@@ -24,7 +24,7 @@
    "beats": [
     {
      "who": "N",
-     "say": "Ay Rauf! Bu gecə on yeddinci qapını açırıq ha!",
+     "say": "Ay oğul, bu gecə on yeddinci qapını birlikdə açırıq!",
      "tone": "[excited, phone voice]",
      "off": true,
      "sfx": "ring",
@@ -43,7 +43,7 @@
     },
     {
      "who": "R",
-     "say": "Bu gün qısa gündür də, ay nənə, gəlirəm!",
+     "say": "Nənə, bu gün iş günü qısadır, gəlirəm!",
      "tone": "[confident]",
      "set": {
       "R": {
@@ -54,7 +54,7 @@
     },
     {
      "who": "M",
-     "say": "Qısa gündür? Onda gəlin qısa iclas eləyək!",
+     "say": "Qısadır? Onda gəlin qısa bir iclas edək!",
      "tone": "[cheerful]",
      "set": {
       "M": {
@@ -143,7 +143,7 @@
     },
     {
      "who": "R",
-     "say": "Ömrümdə belə ağıllı plan eşitməmişəm ha!",
+     "say": "Ömrümdə bundan ağıllı plan eşitməmişəm ha!",
      "tone": "[impressed whisper]",
      "cam": {
       "on": "R",
@@ -235,7 +235,7 @@
     },
     {
      "who": "V",
-     "say": "Yəni biz üç saatdır azad idik?!",
+     "say": "Yəni biz üç saatdır azad olmuşuq?!",
      "tone": "[devastated]",
      "cam": {
       "on": "V",
@@ -291,7 +291,7 @@
     },
     {
      "who": "M",
-     "say": "Nə olar da, gəlin bir iclas da keçirək!",
+     "say": "Nə olar, gəlin bir dənə də iclas keçirək!",
      "tone": "[pleading]",
      "cam": {
       "on": "M",

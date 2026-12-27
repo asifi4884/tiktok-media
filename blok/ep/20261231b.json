@@ -52,7 +52,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Ay nənə, heç kim yoxdur! Çay da hələ istidir!",
+     "say": "Ay nənə, burada adam yoxdur! Çay da hələ istidir!",
      "tone": "[shocked whisper]",
      "cam": {
       "on": "R",
@@ -301,7 +301,7 @@
     },
     {
      "who": "H",
-     "say": "Köhnə bir... tanışımındır, bala.",
+     "say": "Bir... köhnə tanışımındır, bala.",
      "tone": "[quiet, sad]",
      "quiet": true,
      "cam": {
@@ -462,7 +462,7 @@
     },
     {
      "who": "G",
-     "say": "Yeni ilin mübarək, ay Həsən.",
+     "say": "Yeni ilin mübarək olsun, Həsən.",
      "tone": "[warm, quiet, emotional]",
      "off": true,
      "quiet": true,

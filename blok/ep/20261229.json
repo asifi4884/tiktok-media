@@ -201,7 +201,7 @@
    "beats": [
     {
      "who": "J",
-     "say": "Bəs sənin borcun neçədir, əmi?",
+     "say": "Bəs sən nə qədər borclusan, əmi?",
      "tone": "[suspicious]"
     },
     {
@@ -444,10 +444,10 @@
  ],
  "end": {
   "ask": [
-   "O biri baba",
+   "İkinci baba",
    "kimdir?"
   ],
-  "say": "O biri baba kimdir? Fikrini yaz, davamı sabah!",
+  "say": "İkinci baba kimdir? Fikrini yaz, davamı sabah!",
   "cta": "Davamı sabah 12:00",
   "cast": [
    "F",

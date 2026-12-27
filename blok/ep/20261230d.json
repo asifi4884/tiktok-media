@@ -60,7 +60,7 @@
     },
     {
      "who": "B",
-     "say": "Ay Gülsüm, mən kölgə kimiyəm, heç kim eşitməz!",
+     "say": "Narahat olma, məni heç kim eşitməz!",
      "tone": "[loud and proud]",
      "cam": {
       "on": "B",
@@ -115,7 +115,7 @@
     },
     {
      "who": "H",
-     "say": "Biri var idi, biri yox idi... bir dənə borclu var idi...",
+     "say": "Biri var idi, biri yox idi... borcu olan bir adam var idi...",
      "tone": "[storytelling, sleepy]",
      "cam": {
       "on": "H",

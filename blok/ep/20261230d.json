@@ -2,7 +2,7 @@
  "id": "20261230d",
  "title": "Əməliyyat 17: gizli qapı",
  "hook": "2-ci hissə: Həsən dayı bilməsin!",
- "caption": "Dünyanın ən səs-küylü gizli əməliyyatı 🤫 İçəridə kim gözləyir? 👇 Final sabah 14:00 #bizimblok #azerbaycan #komediya #qonsu #kesfet",
+ "caption": "Dünyanın ən səs-küylü gizli əməliyyatı 🤫 İçəridə kim gözləyir? 👇 Final sabah #bizimblok #azerbaycan #komediya #qonsu #kesfet",
  "scenes": [
   {
    "bg": "kitchen",
@@ -465,8 +465,8 @@
    "Qapını içəridən",
    "kim açdı?"
   ],
-  "say": "Qapını içəridən kim açdı? Final sabah!",
-  "cta": "FİNAL sabah 14:00",
+  "say": "Qapını içəridən kim açdı? İkinci hissənin davamı sabah!",
+  "cta": "2-ci hissənin davamı sabah",
   "cast": [
    "N",
    "H",

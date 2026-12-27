@@ -2,7 +2,7 @@
  "id": "20261229",
  "title": "Balaca detektivlər",
  "hook": "Həsən dayının dəftəri itib!",
- "caption": "Detektivlərin yaşı 5 və 6, amma bütün blok tər tökür 🕵️ 17-dəki o biri baba kimdir? 👇 Davamı sabah 12:00 #bizimblok #azerbaycan #komediya #usaqlar #kesfet",
+ "caption": "Detektivlərin yaşı 5 və 6, amma bütün blok tər tökür 🕵️ 17-dəki o biri baba kimdir? 👇 Davamı sabah #bizimblok #azerbaycan #komediya #usaqlar #kesfet",
  "scenes": [
   {
    "bg": "living",
@@ -448,7 +448,7 @@
    "kimdir?"
   ],
   "say": "İkinci baba kimdir? Fikrini yaz, davamı sabah!",
-  "cta": "Davamı sabah 12:00",
+  "cta": "Davamı sabah",
   "cast": [
    "F",
    "H",

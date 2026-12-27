@@ -265,6 +265,16 @@ def render():
     # 0.4 s still picture + silence first: Instagram swallows the first moment of a Story
     sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/ls.txt -i {W}/st.wav -map 0:v -map 1:a -vf 'tpad=start_duration=0.4:start_mode=clone' {ENC} -ar 48000 -c:a aac -b:a 192k -movflags +faststart -af 'loudnorm=I=-14:TP=-1.5:LRA=11,adelay=400:all=1' -shortest {W}/story.mp4")
     for f in('full','story'): d=float(subprocess.run(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {W}/{f}.mp4",shell=True,capture_output=True,text=True).stdout); print(f'{f}.mp4 {d:.2f}s',os.path.getsize(f'{W}/{f}.mp4')//1000,'kB',f'thumbnailOffset={int(n/30*1000+400)}' if f=='full' else '')
+def tail():
+    """only the end card changed: keep every finished picture before it, draw the last seconds again, take the new sound"""
+    old=json.load(open(f'{W}/tl.json')); A=lambda j:[(b['t0'],b['t1']) for s in j['EP']['scenes'][:-1] for b in s['beats']]
+    build(); J,_=page(); assert A(old)==A(J),'the story part changed: use render'
+    a=int(np.ceil(J['EP']['scenes'][-1]['a']*30-1e-6)); n=J['n']; sh=lambda c:subprocess.run(c,shell=True,check=True); os.rename(f'{W}/full.mp4',f'{W}/full_old.mp4')
+    part('e0',a,n,0)
+    sh(f"ffmpeg -v error -y -i {W}/full_old.mp4 -an -vf trim=end_frame={a},setpts=PTS-STARTPTS {ENC.replace('-crf 18','-crf 16').replace('-threads 1','')} -r 30 {W}/body.mp4")
+    open(f'{W}/l2.txt','w').write(f"file '{W}/body.mp4'\nfile '{W}/e0.mp4'\nfile '{W}/cv.mp4'\n")
+    sh(f"ffmpeg -v error -y -f concat -safe 0 -i {W}/l2.txt -i {W}/a.wav -map 0:v -map 1:a -c:v copy -ar 48000 -c:a aac -b:a 192k -movflags +faststart -af 'apad=pad_dur=0.8,loudnorm=I=-14:TP=-1.5:LRA=11' -shortest {W}/full.mp4")
+    print('tail ok',a,n,f'thumbnailOffset={int(n/30*1000+400)}')
 def accent():
     """accent_*.json (made by hear.py): share of az+tr; a low value = the voice says the line like a foreigner"""
     A={};bad=0
@@ -320,4 +330,5 @@ elif CMD=='build': build()
 elif CMD=='stills': stills([float(x) for x in sys.argv[3:]] or None)
 elif CMD=='part': part(sys.argv[3],int(sys.argv[4]),int(sys.argv[5]),int(sys.argv[6]))
 elif CMD=='render': render()
+elif CMD=='tail': tail()
 elif CMD=='all': assert check(); build(); render()

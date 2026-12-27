@@ -2,7 +2,7 @@
  "id": "20261231b",
  "title": "Yeni il: boş stul",
  "hook": "FİNAL: 17-ci qapı açıldı!",
- "caption": "Bizim Blok-dan yeni iliniz mübarək! 🎄 Zəng edən kimdir? Bir boş stul da siz qoyun 👇 Davamı 1 yanvar 21:00 #bizimblok #azerbaycan #komediya #yeniil #aile",
+ "caption": "Bizim Blok-dan yeni iliniz mübarək! 🎄 Zəng edən kimdir? Bir boş stul da siz qoyun 👇 Davamı sabah #bizimblok #azerbaycan #komediya #yeniil #aile",
  "scenes": [
   {
    "bg": "kitchen",
@@ -503,8 +503,8 @@
    "Yeni iliniz mübarək!",
    "Zəng edən kimdir?"
   ],
-  "say": "Yeni iliniz mübarək! Bəs zəng edən kimdir?",
-  "cta": "Davamı 1 yanvar 21:00",
+  "say": "Yeni iliniz mübarək! Bəs zəng edən kimdir? Davamı sabah!",
+  "cta": "Davamı sabah",
   "fireworks": 1,
   "cast": [
    "B",

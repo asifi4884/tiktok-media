@@ -1,19 +1,31 @@
 {
  "mode": "tts",
- "name": "ep_talkB8",
+ "name": "ep_end1",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v53b37036ee47",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[loud and proud, casual] Mən pişik kimi sakit yeriyirəm, baxın!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
+   "id": "v38fe66bfc8bb",
+   "who": "D",
+   "voice": "Nixt8tE3wPMyiOvLshXG",
+   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
+   "vname": "Ruslan - Cinematic Azerbaijani",
+   "text": "Bəs yeddinci kim idi? Videonu geri çək, gözləri say! Davamı sabah!"
+  },
+  {
+   "id": "v0cdeea7c712b",
+   "who": "D",
+   "voice": "Nixt8tE3wPMyiOvLshXG",
+   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
+   "vname": "Ruslan - Cinematic Azerbaijani",
+   "text": "Qapını içəridən kim açdı? İkinci hissənin davamı sabah!"
+  },
+  {
+   "id": "v4bdeec9f8cc2",
+   "who": "D",
+   "voice": "Nixt8tE3wPMyiOvLshXG",
+   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
+   "vname": "Ruslan - Cinematic Azerbaijani",
+   "text": "Yeni iliniz mübarək! Bəs zəng edən kimdir? Davamı sabah!"
   }
  ]
 }

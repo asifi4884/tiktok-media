@@ -2,7 +2,7 @@
  "id": "20261228",
  "title": "Qəhvə maşını",
  "hook": "Bir maşın, dörd yalan…",
- "caption": "Hamı yalan danışır, kamera danışmır 📹 Sizin ofisdə maşını kim sındırır? 👇 Davamı sabah 21:00 #bizimblok #azerbaycan #komediya #ofis #isyeri",
+ "caption": "Hamı yalan danışır, kamera danışmır 📹 Sizin ofisdə maşını kim sındırır? 👇 Davamı sabah #bizimblok #azerbaycan #komediya #ofis #isyeri",
  "scenes": [
   {
    "bg": "office",
@@ -521,7 +521,7 @@
    "kim girib?"
   ],
   "say": "Görəsən, gecə ofisə kim girib? Fikrini yaz, davamı sabah!",
-  "cta": "Davamı sabah 21:00",
+  "cta": "Davamı sabah",
   "cast": [
    "V",
    "M",

@@ -1,0 +1,130 @@
+{
+ "file": "v/20261227-pm-iphone-duo-2-leak.mp4",
+ "date": "2026-12-27",
+ "slot": "pm",
+ "topic": "Şayiə: iPhone Duo 2 — sınaq nümunəsində iPhone 18 Pro üslublu kamera bloku, MagSafe pulqabı yapışmaya bilər (Fixed Focus Digital, 24 dek), ekranlar 5.4/7.6 düym qalır (Digital Chat Station), Face ID sınaqda, amma Duo 3-ə qala bilər, payız 2027 (Bloomberg) (Mənbə: TUAW, MacRumors, Notebookcheck, WinCentral)",
+ "spec": {
+  "engine": "remotion",
+  "date": "27 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Duo",
+   "Face",
+   "ID",
+   "MagSafe",
+   "şayiə",
+   "Şayiə",
+   "Bloomberg",
+   "Pro"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "iPhone Duo 2",
+    "title2": "şayiəsi!",
+    "device": "phone",
+    "color": "orange",
+    "big": "Duo 2",
+    "screen": {
+     "kind": "big",
+     "top": "iPhone",
+     "big": "Duo 2",
+     "sub": "ŞAYİƏ"
+    },
+    "say": "Şayiə: növbəti qatlanan iPhone-un sirləri sızdı! Ən maraqlısı sonda."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "titanium",
+    "title": "YENİ KAMERA",
+    "title2": "Şayiə: sınaq nümunəsi",
+    "screen": {
+     "kind": "big",
+     "top": "KAMERA",
+     "big": "Pro",
+     "sub": "18 Pro üslubu"
+    },
+    "say": "Deyilənə görə, arxa kamera bloku iPhone on səkkiz Pro-ya bənzəyəcək."
+   },
+   {
+    "type": "bignum",
+    "value": "254 q",
+    "label": "İNDİKİ DUO",
+    "sub": "Apple yüngülləşdirmək istəyir",
+    "say": "İndiki Duo iki yüz əlli dörd qramdır. Apple onu yüngülləşdirmək istəyir."
+   },
+   {
+    "type": "device",
+    "device": "tablet",
+    "color": "silver",
+    "title": "ÖLÇÜ EYNİ",
+    "title2": "Şayiə: açılmış ekran",
+    "screen": {
+     "kind": "big",
+     "top": "İÇ EKRAN",
+     "big": "7.6″",
+     "sub": "Çöldə 5.4″"
+    },
+    "say": "İç ekran isə yenə yeddi tam onda altı düym qalır."
+   },
+   {
+    "type": "checks",
+    "title": "FACE ID?",
+    "items": [
+     {
+      "t": "Sınaqdan keçir",
+      "ok": true
+     },
+     {
+      "t": "Duo 2-də dəqiq",
+      "ok": false
+     },
+     {
+      "t": "Duo 3-də ola bilər",
+      "ok": true
+     }
+    ],
+    "say": "Bloomberg yazır: Face ID sınaqdadır, amma üçüncü modelə qala bilər."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "İndi",
+      "sub": "iPhone Duo"
+     },
+     {
+      "label": "2027",
+      "sub": "Payız: Duo 2"
+     }
+    ],
+    "say": "Duo iki gələn payız gözlənilir."
+   },
+   {
+    "type": "surprise",
+    "kicker": "ŞAYİƏ",
+    "big": "MAQNİT",
+    "sub": "MagSafe pulqabı yapışmaya bilər",
+    "say": "Ən maraqlısı isə: böyük kameraya görə MagSafe pulqabı yapışmaya bilər!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN NEYLƏRDİN?",
+    "a": "İNDİ AL",
+    "b": "GÖZLƏ",
+    "say": "İndi alardın, yoxsa Duo ikini gözləyərdin?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

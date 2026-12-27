@@ -1,4 +1,4 @@
-import json,os,urllib.request,urllib.error,base64
+import json,os,urllib.request,urllib.error,base64,hashlib
 K=os.environ['KEY']; os.makedirs('blok/out',exist_ok=True); J=json.load(open('blok/job.json'))
 def call(u,body=None):
     q=urllib.request.Request('https://api.elevenlabs.io'+u,data=json.dumps(body).encode() if body is not None else None,headers={'xi-api-key':K,'Content-Type':'application/json'})
@@ -15,6 +15,11 @@ else:
     R['lines']={}
     for l in J['lines']:
         if J['mode']=='check': break
+        # cache: same text+voice+model+settings => reuse the saved mp3 instead of paying for it again
+        k=hashlib.sha256(json.dumps([J['model'],l['voice'],l['text'],l.get('settings')],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+        mp,kf,af=f"blok/out/{l['id']}.mp3",f"blok/out/{l['id']}.key",f"blok/out/{l['id']}.align.json"
+        if os.path.exists(mp) and os.path.exists(kf) and os.path.exists(af) and open(kf).read().strip()==k:
+            R['lines'][l['id']]=json.load(open(af)); R.setdefault('cached',[]).append(l['id']); continue
         b={'text':l['text'],'model_id':J['model'],'language_code':'az'}
         if l.get('settings'): b['voice_settings']=l['settings']
         d=call(f"/v1/text-to-speech/{l['voice']}/with-timestamps?output_format=mp3_44100_128",b)
@@ -22,7 +27,9 @@ else:
             print('direct use failed',d); R['added'][l['voice']]=call(f"/v1/voices/add/{l['owner']}/{l['voice']}",{'new_name':'Bizim Blok - '+l['vname'][:40]}); print(R['added'])
             d=call(f"/v1/text-to-speech/{l['voice']}/with-timestamps?output_format=mp3_44100_128",b)
         if 'audio_base64' in d:
-            open(f"blok/out/{l['id']}.mp3",'wb').write(base64.b64decode(d['audio_base64'])); R['lines'][l['id']]=d.get('alignment')
+            open(mp,'wb').write(base64.b64decode(d['audio_base64'])); R['lines'][l['id']]=d.get('alignment')
+            json.dump(R['lines'][l['id']],open(af,'w',encoding='utf-8'),ensure_ascii=False); open(kf,'w').write(k)
+            R.setdefault('generated',[]).append(l['id'])
         else: R['lines'][l['id']]=d; print(l['id'],d)
     R['after']=credits()
 R['after']=credits()

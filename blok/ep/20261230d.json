@@ -462,10 +462,10 @@
  ],
  "end": {
   "ask": [
-   "Qapını içəridən",
-   "kim açdı?"
+   "İçəridəki",
+   "kimdir?"
   ],
-  "say": "Qapını kim açdı? Bu, ikinci hissə idi. Davamı sabah!",
+  "say": "Bəs içəridəki kimdir? Bu, ikinci hissə idi. Davamı sabah!",
   "cta": "2-ci hissənin davamı sabah",
   "cast": [
    "N",

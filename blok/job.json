@@ -1,15 +1,15 @@
 {
  "mode": "tts",
- "name": "ep_end2",
+ "name": "ep_end3",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v49aa9b144cdf",
+   "id": "v0afb4e2d4637",
    "who": "D",
    "voice": "Nixt8tE3wPMyiOvLshXG",
    "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
    "vname": "Ruslan - Cinematic Azerbaijani",
-   "text": "Qapını kim açdı? Bu, ikinci hissə idi. Davamı sabah!"
+   "text": "Bəs içəridəki kimdir? Bu, ikinci hissə idi. Davamı sabah!"
   }
  ]
 }

@@ -496,8 +496,8 @@
     },
     {
      "who": "R",
-     "say": "Bu, həmin xətdir! On yeddinci qapı!",
-     "tone": "[shocked, quiet]",
+     "say": "Bunu yenə on yeddinci mənzildən yazıblar!",
+     "tone": "[shocked]",
      "off": true,
      "quiet": true,
      "cam": {

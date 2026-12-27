@@ -1,99 +1,15 @@
 {
  "mode": "tts",
- "name": "ep_talkB4",
+ "name": "ep_talkB5",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "vc14d91735764",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[excited, casual] Hamınıza salam, canlıdayıq! Hamımız görünürük!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v2dd4d4c8073c",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[shouting, casual] Ay qonşular, bəs qutablar hara getdi?!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v60a713300c20",
+   "id": "v6b1b0752a304",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "[nervous, casual] Düzünü deyirəm, mən heç nə eləməmişəm!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v5e330605bd24",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[confused, casual] Heç oğru da boşqabı yuyub qaytarar?",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "vbbd6fc400b18",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[shocked, quiet, casual] Bu, həmin xətdi! On yeddinci qapı!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v3b7caacd6cd7",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[whispering, casual] Bilsə, qoymaz axı! Ona görə lap sakit gedirik.",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v5576bd739bf0",
-   "who": "B",
-   "voice": "w1rsvPqUG3rlqfR8qlTU",
-   "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
-   "vname": "Lalo - Husky Grandpa Character",
-   "text": "[loud, happy, casual] Hamınıza salam, əzizlərim, mən canlıdayam!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v5fec1bae729b",
-   "who": "J",
-   "voice": "XjGYkUkzth8BPs29fmcV",
-   "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
-   "vname": "Teddy Twinkle - Cute Cartoon",
-   "text": "[cheerful, casual] Gəlin ona da yemək qoyaq, yazıqdı!",
+   "text": "[shocked, casual] Bunu yenə on yeddinci mənzildən yazıblar!",
    "settings": {
     "stability": 0.3,
     "similarity_boost": 0.75

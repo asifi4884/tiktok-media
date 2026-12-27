@@ -1,0 +1,466 @@
+{
+ "vc0cdf909dccf": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"9fd5b67820e88a93dd9d9f559cbc7024\"}}"
+ },
+ "vc14d91735764": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f2805f20993a060eaac9671f93ce6f0c\"}}"
+ },
+ "v1738f90ddd37": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"912c7f108c9b6e3e672d96edb54b25e7\"}}"
+ },
+ "v9eddcfc35448": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7fc34065fb1da9daf5d7203a97eb9cb4\"}}"
+ },
+ "va1fb69ee40c3": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"d2f1c92ea02e2146381169bbded4ffe3\"}}"
+ },
+ "vedb98757ac5b": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"dbe1e9528a5d4ca45f488b52d81b2fed\"}}"
+ },
+ "v2dd4d4c8073c": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"174cc7b246b1f88235a5fca6367dc44a\"}}"
+ },
+ "v247341287464": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"c5cacd01fffc03bbc62b888621e9bcc6\"}}"
+ },
+ "v06b1bab0e87b": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"0613bb25680ea6fc8c92328ea24b6d4b\"}}"
+ },
+ "v9d5efd00fa79": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"c0d2bff335243e5bd384688a4b475326\"}}"
+ },
+ "v6051357636d9": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"5e1df1ec03f48c777729b2453ec37dca\"}}"
+ },
+ "v74f69bf5018f": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"67da99a9af4480080706d70e2206661e\"}}"
+ },
+ "v9c913328616e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"20a76185b1407fc8aea8f66c4115e3de\"}}"
+ },
+ "v97190f027393": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"286abc9cb09d451c51265426419e26bc\"}}"
+ },
+ "v3042183953ce": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"4a2a99839f02d91633c2b85a39611b28\"}}"
+ },
+ "v60a713300c20": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"eb10785079f689ef4188ac36f4faf34b\"}}"
+ },
+ "v4a57c360c243": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7b2a03d9ff589c2fbb78839d3b464eb0\"}}"
+ },
+ "vf827d3776872": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"38f2f0baad873fb84e4239426b21945f\"}}"
+ },
+ "v352288a39461": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7f514e2bbc3c160cf005113aaf76f7fc\"}}"
+ },
+ "v2695442d8134": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"3387420cded774e41f78aae9de986901\"}}"
+ },
+ "v672590620440": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"d86584ad05d756c2fe014593a82c709a\"}}"
+ },
+ "v0f3ea633fabc": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"cb17d22a699107f8ae2c04ef4d2b86bc\"}}"
+ },
+ "v5e330605bd24": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"acadd63afad783384c90133b5c6c9cb9\"}}"
+ },
+ "v9bddfa8481c7": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"737395591ea77b60c2c6a4b82453e0a1\"}}"
+ },
+ "v1ad2231bb44e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"208e2483987cbd581fa95fb9ee2f6a0c\"}}"
+ },
+ "v367a2c4db749": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"d1acb0665a3395fbff3687a3f7d2ebeb\"}}"
+ },
+ "v9b76f8ed7ebc": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f0999d5346b918dc0659b7eb8729bc52\"}}"
+ },
+ "vfb9186a85bf0": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f6734cfe83ddf02a79bf5ebe7e9dddbd\"}}"
+ },
+ "v16bc441f44c2": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"e1891b98207cf735d3b0da379532f82a\"}}"
+ },
+ "v4aa276054d57": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"e1a173430b8e892c657c13d503d2ff0f\"}}"
+ },
+ "v78286fa26fb2": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"6b6965ee465db7be32272e48a50665a9\"}}"
+ },
+ "v04a5b3338094": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"38a06e834c1bb0bb668e0e2a8a56fe6e\"}}"
+ },
+ "v04e4abcb4481": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"3b591a28fe6ad7c0ca486602dc8c3679\"}}"
+ },
+ "v1afc7e9ab14b": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"e971b46835c44d8f0f840f78a7c88874\"}}"
+ },
+ "v0532eddfb1fb": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"a46b0aabe5911167ad2cde51293fdd5e\"}}"
+ },
+ "v5ff0302d6acb": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f8b7e39281c626a34d78c264985d477e\"}}"
+ },
+ "vecaf0534ab0e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"37b051976518289e183edfe40a3cbb1a\"}}"
+ },
+ "vbf5017132d90": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"71d92bb53235fd24f5b6cfbbcb2e7871\"}}"
+ },
+ "vc7e2865c59eb": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"493c360aab3141b6a14a187e72029611\"}}"
+ },
+ "vd2e9127ffdd6": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"81fc6bd562a9421cc40159af427b1ae8\"}}"
+ },
+ "v2b5227b64a1e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"44039949380be92d814a69f8e576ae1f\"}}"
+ },
+ "v6ec0a8c5a932": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f18f521e395e880cc2817dfe809a0d10\"}}"
+ },
+ "v6b1b0752a304": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"4f6d7277fa08ade03cfe92703fa4cb04\"}}"
+ },
+ "v8632177a30be": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"d7f3fcb73bf44046946c2a5a13a98dd3\"}}"
+ },
+ "v5a02083a761e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"94cda85b41e360ebf5176efc5fb445a1\"}}"
+ },
+ "vf970d9e3699e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"b77abc1a7dd9c94ecb04c2707c094799\"}}"
+ },
+ "v2e5e98e2daa8": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"ae8183213a317b480255b20f8f631394\"}}"
+ },
+ "vd4c2b755dff3": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"013aa7fc65fe4b4c26fc18bc32fd2348\"}}"
+ },
+ "v8e7aef97009d": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"2414860d130132d093402027238ebae9\"}}"
+ },
+ "v0b61f21bd0da": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7cbe21d78d24033662ef15480c4de129\"}}"
+ },
+ "vdc96f55e4fdf": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"6e0a6391d94e078093030aaa8ce1f7f5\"}}"
+ },
+ "vaee2707eea7e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7bf83558d957969944c1635add8bbe07\"}}"
+ },
+ "ve414c72de227": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f6e85b227ebe551fc8a3be77b7e83a47\"}}"
+ },
+ "v6f1ef7108721": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"46c1321840f7fdd9528076a5ef73a83b\"}}"
+ },
+ "vdae5c71b056b": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"ae3bad86b81c3312f59678041597a8b6\"}}"
+ },
+ "v780f74c79d90": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"a1b1e53e1b64c62872ab81c60fc75e0e\"}}"
+ },
+ "vb64b21272c1f": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"009789246f6bcd1618816b23669fc5db\"}}"
+ },
+ "v81bf0a52af61": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7d94cda45fa9d6296f2a863a3cf19fc7\"}}"
+ },
+ "v2d15be3b58b1": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"60d1f8d6ffe0484cf2888688f4492057\"}}"
+ },
+ "v9c2b84947cfc": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"312a5cc9df2a868d1bce3ba5b77e92c6\"}}"
+ },
+ "vc62565898b8c": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"302508d9e798dfde3065d96c6e1ca34e\"}}"
+ },
+ "v03af157a4bbc": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"221f21cbf0423460eaea7690bb2c4d27\"}}"
+ },
+ "ve65300d523f7": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"09e9cf6c7cf140e3e154e9b88b9d0293\"}}"
+ },
+ "v0b8ba2032fdd": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"95b5115ab67b30eee2a874a7b74d5e7a\"}}"
+ },
+ "v7aafa07437fb": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"171b8fc89d12308f03999319450323ad\"}}"
+ },
+ "v83c6c00f691a": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"69f25a89ebdb54883e618e17fafebe0b\"}}"
+ },
+ "vc42bf2630575": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"e4efaf69accdd918bcb4c491bb32d551\"}}"
+ },
+ "v05c2490cd618": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"632ecc91333cda46f6c392a6f0f120fe\"}}"
+ },
+ "v65e6ee115e6f": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"9fdc538191f5d9270210f1a56660826d\"}}"
+ },
+ "v51373eed44a9": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"3b4a8f4db7ce3788eafa663e4d7666ee\"}}"
+ },
+ "vc28b3a3d012d": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"9822daa3fa93a24c9d7d14addf64ccf8\"}}"
+ },
+ "v38f8736e0bf6": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"e9eb8efb67c3f2c0b1967a1d1f2f1a7d\"}}"
+ },
+ "v94d3c556729a": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"63f9efc35cad6d8e0a2fe0a021235121\"}}"
+ },
+ "vab19bf2763a8": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"97fe2b5dc66ae134d202598909ec4e8c\"}}"
+ },
+ "vecb9fac4a548": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"15442bf2f06c7f3bfd32241b0a72636e\"}}"
+ },
+ "v6259bb9d24d8": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7b18300693d97aa905d6b292b93b5777\"}}"
+ },
+ "v6c34222b3045": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"bcfb87cd17d370b7b81db1b29a1f8840\"}}"
+ },
+ "v54c362295a83": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"e17a6a1b5fc39db0ecb3ce3eba4a5568\"}}"
+ },
+ "v9d6f99b6e19c": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"8072154742ce64f30fed7d4403b9b08c\"}}"
+ },
+ "vb961c2809872": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"8ed8dad28df5847a23d0292c2e2f8a81\"}}"
+ },
+ "v781a433c810e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"a7849e67d5f28ec05037622f3c32cfe1\"}}"
+ },
+ "vd6983712dca7": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"94a0f8d5dd47afa3d9847d993922a488\"}}"
+ },
+ "v7c5aa3c06929": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"577b39c1d8274fd7337511bf4ae206fd\"}}"
+ },
+ "v9ff9a7930e3a": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"8ff7ced17558687b9f5f635bdec55f7e\"}}"
+ },
+ "v09c712ced565": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"29b9972f5d616772eb7f6005f01f124a\"}}"
+ },
+ "v1fa974db3478": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"a34dcd7e3e6c0e5f22c6ac42a90eab08\"}}"
+ },
+ "va0cb9f63cf89": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"b70e86b0dba70a06617558052cd20cda\"}}"
+ },
+ "v3b7caacd6cd7": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"bd162af62b8656d27e520d999644f47f\"}}"
+ },
+ "vfd763edfa8a3": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"446179988f392d59997c6ab5ec73f4a3\"}}"
+ },
+ "v81278980f7ef": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"0e82f6f25a4e41d0898209f6aecf7bd5\"}}"
+ },
+ "v1644c4ce140c": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"4ab5b01ae9205f65c75db65ee11163e8\"}}"
+ },
+ "v28d2356ca66a": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"07bbc92973e288638cdc3dcc6e0a50d9\"}}"
+ },
+ "v5576bd739bf0": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"5f828b2b0ee8d2b336e2d7d4bbd1d46f\"}}"
+ },
+ "v9238373231b3": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"b94d62bcc19d7a3c5b592ba27452d75e\"}}"
+ },
+ "v7356af0fc389": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"ab20abf59d6d15c0236f385d929d447b\"}}"
+ },
+ "v1a9c8fa8c3e3": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"af16c3972c1f1d6dfe9d8f57d41caa71\"}}"
+ },
+ "v1fa683f12297": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"d0a288aa9b1b6f851f468e1ff823ffec\"}}"
+ },
+ "vd6684e3d1c0d": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"8a99b7c29ee31383f52351db7791d067\"}}"
+ },
+ "vfabb0560f30c": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"66795fef3aae1847b57d7591a68fa4ea\"}}"
+ },
+ "vdcf4eb941f21": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"9aadc5fe775015d9fc1baa777701363e\"}}"
+ },
+ "v1283d0ed210a": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"3ff8a2cbb68ef23361102d9fb9bddffc\"}}"
+ },
+ "v2831b0b9a794": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"05d7e0d1e7e9974331832c9badc6bfcf\"}}"
+ },
+ "v50a326e06b2e": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"23667e99cdbcc6b113d52840c05d9094\"}}"
+ },
+ "v79e0d78ae3aa": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"46436ceb9f85d7517199a772278dbff9\"}}"
+ },
+ "vab49169ae4c3": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f0c1f2781d937649389f36188b614114\"}}"
+ },
+ "v2bf0a25af7b4": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"68c3ed8dd8fbe46dab3c838c6a5fbf9f\"}}"
+ },
+ "vde4f9abe78cf": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"d00b042f904ba02e6cca610d84098998\"}}"
+ },
+ "va3fd75d41813": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"8cea1e68a9acda55b97f1b3668aeccdb\"}}"
+ },
+ "ve5be556e153a": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"1884803afad6d93ef1c6d65fc4baf218\"}}"
+ },
+ "v99fbf61cefc1": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"e812b7005098ff4a0ea00104c568f6ca\"}}"
+ },
+ "v8eff812d8e6b": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"72a8f07dcc4ef671277981d7b2ab1b7c\"}}"
+ },
+ "v5fec1bae729b": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"dd968880d3f80371e80970b59bf23de0\"}}"
+ },
+ "vd53b782b116f": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"b18c7f050c45edaf3eb47da331ee4f21\"}}"
+ },
+ "v99400309e817": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f58f6e0cd22319a90fc0fef9dc86b219\"}}"
+ },
+ "v57b92111c1c1": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"9f52634b99572f6c3df002ee5ab2a67b\"}}"
+ },
+ "v0adecc5e2964": {
+  "ERR": 401,
+  "msg": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission speech_to_text to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"83a09057293eb06210c1e506574ab883\"}}"
+ }
+}

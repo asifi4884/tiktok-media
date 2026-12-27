@@ -88,7 +88,7 @@
     },
     {
      "who": "B",
-     "say": "Ay camaat, canlıdayıq, hamımız görünürük!",
+     "say": "Hamınıza salam, canlıdayıq! Hamımız görünürük!",
      "tone": "[excited]",
      "cam": {
       "on": "B",
@@ -276,7 +276,7 @@
     },
     {
      "who": "N",
-     "say": "Ay camaat, qutablar hanı bəs?!",
+     "say": "Ay qonşular, bəs qutablar hara getdi?!",
      "tone": "[shouting]",
      "fx": [
       "shake"
@@ -452,7 +452,7 @@
     },
     {
      "who": "R",
-     "say": "Vicdanıma and olsun, mən heç nə eləməmişəm!",
+     "say": "Düzünü deyirəm, mən heç nə eləməmişəm!",
      "tone": "[nervous]",
      "set": {
       "A": null,
@@ -616,7 +616,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Ay camaat, oğru da boşqab yuyub qaytarar?",
+     "say": "Heç oğru da boşqabı yuyub qaytarar?",
      "tone": "[confused]",
      "sfx": "knock",
      "delay": 0.55

@@ -51,7 +51,7 @@
     },
     {
      "who": "N",
-     "say": "Bilsə, qoymaz axı! Ona görə sakitcə gedirik.",
+     "say": "Bilsə, qoymaz axı! Ona görə lap sakit gedirik.",
      "tone": "[whispering]",
      "cam": {
       "on": "N",
@@ -220,7 +220,7 @@
     },
     {
      "who": "B",
-     "say": "Ay camaat, hamınıza salam, canlıdayam!",
+     "say": "Hamınıza salam, əzizlərim, mən canlıdayam!",
      "tone": "[loud, happy]",
      "fx": [
       "shake"

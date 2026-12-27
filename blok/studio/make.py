@@ -41,6 +41,7 @@ def check():
     for s in EP['scenes']:
         ids=set(s.get('cast') or {}); [ids.update(b.get('set') or {}) for b in s['beats']]
         for b in s['beats']:
+            if b.get('say') and b['who'] in 'NBRFJ' and re.search('camaat|vicdan',low(b['say'])): err.append(('voice',b['say'],'this voice says c as k here: use another word'))
             if b.get('say') and b['who'] not in VO: err.append(('voice',b['who'],'no voice'))
             if b.get('say') and b['who'] not in ids and b['who']!='D' and not b.get('off') and not b.get('card'): err.append(('cast',b['say'],f"{b['who']} not on stage"))
     n=sum(len(b['say']) for _,b in lines())
@@ -273,6 +274,15 @@ def accent():
         if q is None: print('accent not measured yet:',b['who'],b['say']); continue
         v=q.get('az',0)+q.get('tr',0)
         if v<.15 and len(b['say'])>12: bad+=1; print('ACCENT foreign:',b['who'],round(v,2),'|',b['say'],q)
+    HR={}
+    for f in sorted(glob.glob(f'{BLOK}/out/heard_*.json'),key=os.path.getmtime): HR.update(json.load(open(f)))
+    import difflib
+    for _,b in lines():      # the owner heard "kamaat" for "camaat": the letter c must not be said as k
+        h=re.findall(r'\w+',low((HR.get(vid(b)) or ['',''])[1]))
+        for w in re.findall(r'\w+',low(b['say'])):
+            if 'c' not in w or not h: continue
+            m=max(h,key=lambda x:difflib.SequenceMatcher(None,w,x).ratio()); n=lambda x:sum(x.count(q) for q in 'kqg')
+            if difflib.SequenceMatcher(None,w,m).ratio()>.5 and not re.search('[cçj]',m) and n(m)>n(w): bad+=1; print('LETTER c said as k:',b['who'],w,'->',m,'|',b['say'])
     print('accent:',bad,'suspicious')
 def pron():
     """measure the known weak sounds: x must not contain s, e in ver must not be an open ə"""

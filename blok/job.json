@@ -1,63 +1,15 @@
 {
  "mode": "tts",
- "name": "ep_talkB7",
+ "name": "ep_talkB8",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v24148ea9e4d5",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[angry, casual] Mən bu maşını parça-parça edəcəyəm!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "vda99b902b802",
-   "who": "V",
-   "voice": "TF7KyCMQ6527xmM5jUw4",
-   "owner": "02aa258e1ef886bb85341cca60e1607b1c46c91bd66be77ae8af189a1cbfedcf",
-   "vname": "Azerin - Calm and Corporate",
-   "text": "[shocked, quiet, casual] Dayan! Bir nəfər də içəri girib...",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v65dfa57bf187",
-   "who": "M",
-   "voice": "ZC26Jx0Yyu7uwWHMnS6j",
-   "owner": "849cbd83ea9299a542f9246e64c6b9d1857465006eba2e78b51108d5b7b4c616",
-   "vname": "Saleh Valehoğlu - Narration",
-   "text": "[pleading, casual] Gəlin bir dənə də iclas edək, nə olar!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v4b158ca1dedf",
+   "id": "v53b37036ee47",
    "who": "B",
    "voice": "w1rsvPqUG3rlqfR8qlTU",
    "owner": "15e4ba6c759715001ecfafcc0913e982b097014d8e5238c34527f27a068eef4a",
    "vname": "Lalo - Husky Grandpa Character",
-   "text": "[loud and proud, casual] Mən kölgə kimiyəm, məni heç kim eşitməz!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "vff1c763fdcc8",
-   "who": "G",
-   "voice": "V6jwrhELTameIoMZ1qOx",
-   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
-   "vname": "Dede Hasan - Deep, Wise & Warm",
-   "text": "[warm, quiet, emotional, casual] Yeni ilin mübarək, Həsən!",
+   "text": "[loud and proud, casual] Mən pişik kimi sakit yeriyirəm, baxın!",
    "settings": {
     "stability": 0.3,
     "similarity_boost": 0.75

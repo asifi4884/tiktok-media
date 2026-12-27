@@ -88,7 +88,7 @@
     },
     {
      "who": "B",
-     "say": "Canlıdayıq ha! Hamımız görünürük!",
+     "say": "Ay camaat, canlıdayıq, hamımız görünürük!",
      "tone": "[excited]",
      "cam": {
       "on": "B",
@@ -466,7 +466,7 @@
     },
     {
      "who": "H",
-     "say": "Bax, ən şübhəlisi elə budur!",
+     "say": "Gördünüz? Ən şübhəlisi elə budur!",
      "tone": "[triumphant]",
      "set": {
       "H": {
@@ -655,8 +655,8 @@
     },
     {
      "who": "H",
-     "say": "Dayan... mən bu xətti tanıyıram axı...",
-     "tone": "[whispering]",
+     "say": "Bir dayanın... mən bu yazını tanıyıram!",
+     "tone": "[shocked, quiet]",
      "quiet": true,
      "set": {
       "H": {

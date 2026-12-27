@@ -496,8 +496,8 @@
     },
     {
      "who": "R",
-     "say": "Bu ki on yeddinci qapının xəttidir!",
-     "tone": "[shocked whisper]",
+     "say": "Axı bu, on yeddinci qapının yazısıdır!",
+     "tone": "[shocked, quiet]",
      "off": true,
      "quiet": true,
      "cam": {

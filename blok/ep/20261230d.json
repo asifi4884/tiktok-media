@@ -239,8 +239,8 @@
     },
     {
      "who": "N",
-     "say": "Ay kişi, sus da, sus!",
-     "tone": "[angry whisper]",
+     "say": "Ay kişi, bir dəqiqə danışma də, sus!",
+     "tone": "[angry, quiet]",
      "cam": {
       "on": "N",
       "z": 1.4

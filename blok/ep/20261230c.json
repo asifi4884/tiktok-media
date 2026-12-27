@@ -195,7 +195,7 @@
     },
     {
      "who": "M",
-     "say": "Qəribədir ha... Mən onu gizlicə geri çəkmişdim axı.",
+     "say": "Qəribə işdir... Mən onu gizlicə geri çəkmişdim.",
      "tone": "[suspicious]",
      "quiet": true,
      "cam": {
@@ -350,8 +350,8 @@
     },
     {
      "who": "V",
-     "say": "Ay aman, üstündə on yeddi yazılıb!",
-     "tone": "[shocked whisper]",
+     "say": "Ay aman, bunun üstündə on yeddi yazılıb!",
+     "tone": "[shocked, quiet]",
      "cam": {
       "on": "V",
       "z": 1.35

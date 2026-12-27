@@ -434,8 +434,8 @@
    "beats": [
     {
      "who": "R",
-     "say": "Ay dayı, on yeddidə işıq yanır ha!",
-     "tone": "[whispering]",
+     "say": "Ay dayı, baxın, on yeddidə işıq yanır!",
+     "tone": "[shocked, quiet]",
      "off": true,
      "cam": {
       "wide": 1,

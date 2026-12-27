@@ -1,0 +1,98 @@
+{
+ "file": "v/20261227-ep-evening.mp4",
+ "date": "2026-12-27",
+ "slot": "ep",
+ "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 28 dekabr – 3 yanvar",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "GƏLƏN HƏFTƏ",
+    "title": "Gələn həftənin ən maraqlıları",
+    "sub": "28 dekabr – 3 yanvar",
+    "count": 9,
+    "icons": [
+     "🎉",
+     "🎭",
+     "🎵"
+    ],
+    "say": "Gələn həftənin ən maraqlı tədbirləri. Qaçırmayın!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Soyuq Əllər, İsti Ürək\" xeyriyyə yarmarkası",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "27",
+     "mon": "noy",
+     "wday": "Cümə",
+     "time": "11:00",
+     "venue": "Fəvvarələr meydanı",
+     "city": "Bakı",
+     "big": true,
+     "range": "27 noyabr – 5 yanvar"
+    },
+    "say": "Yanvarın beşinədək Fəvvarələr meydanında: Soyuq Əllər, İsti Ürək xeyriyyə yarmarkası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Yuxular teatrı\" – Ronald Kompanoka sərgisi",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "6",
+     "mon": "dek",
+     "wday": "Bazar",
+     "time": null,
+     "venue": "Heydər Əliyev Mərkəzi",
+     "city": "Bakı",
+     "big": true,
+     "range": "6 dekabr – 1 mart"
+    },
+    "say": "Həmçinin martın birinədək Heydər Əliyev Mərkəzində: Yuxular teatrı, Ronald Kompanoka sərgisi."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Naxçıvanda Yeni il konserti və atəşfəşanlıq",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "31",
+     "mon": "dek",
+     "wday": "Cümə axşamı",
+     "time": null,
+     "venue": "Naxçıvan şəhərinin mərkəzi meydanı",
+     "city": "Naxçıvan şəhəri",
+     "big": true,
+     "range": "31 dekabr – 1 yanvar"
+    },
+    "say": "Ardınca cümə axşamı, otuz bir dekabr Naxçıvan şəhərinin mərkəzi meydanında: Naxçıvanda Yeni il konserti və atəşfəşanlıq."
+   },
+   {
+    "type": "feature",
+    "icon": "🗓️",
+    "title": "Bir kliklə təqvimə əlavə edin",
+    "text": "Bəyəndiyiniz tədbiri telefonunuzun təqviminə saat və məkanla birlikdə əlavə edin — unutmayacaqsınız.",
+    "say": "Bilirdinizmi? Bir kliklə təqvimə əlavə edin. Bəyəndiyiniz tədbiri telefonunuzun təqviminə saat və məkanla birlikdə əlavə edin, unutmayacaqsınız."
+   },
+   {
+    "type": "cta",
+    "line": "Bütün tədbirlər bir yerdə",
+    "say": "Daha çox tədbir üçün Event Pulse nöqtə a zet saytına keçin. Hər gün yenilənir, izləməyi unutmayın!"
+   }
+  ]
+ }
+}

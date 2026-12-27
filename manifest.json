@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-14",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu həftə Azərbaycanda — 14 dekabr – 20 dekabr · 249 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-14",
    "slot": "am",
    "topic": "Şayiə: iOS 28 iPhone-da çoxişləməni yenidən qurur — tətbiqlər arası keçid əsas yenilik, iyun WWDC-də; iPadOS/macOS 28-ə də gələ bilər, detallar yoxdur; hədəf iPhone Duo və əyri ekranlı iPhone 20 Pro (Bloomberg/Gurman Power On, MacRumors, 9to5Mac 13 dekabr)",
    "cover": {
@@ -491,6 +485,16 @@
    "date": "2026-12-27",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 27 dekabr · 122 tədbir"
+  },
+  {
+   "file": "v/20261227-pm-iphone-duo-2-leak.mp4",
+   "date": "2026-12-27",
+   "slot": "pm",
+   "topic": "Şayiə: iPhone Duo 2 — sınaq nümunəsində iPhone 18 Pro üslublu kamera bloku, MagSafe pulqabı yapışmaya bilər (Fixed Focus Digital, 24 dek), ekranlar 5.4/7.6 düym qalır (Digital Chat Station), Face ID sınaqda, amma Duo 3-ə qala bilər, payız 2027 (Bloomberg) (Mənbə: TUAW, MacRumors, Notebookcheck, WinCentral)",
+   "cover": {
+    "variant": 2,
+    "palette": 0
+   }
   }
  ]
 }

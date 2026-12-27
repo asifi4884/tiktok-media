@@ -2,22 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-13",
-   "slot": "pm",
-   "topic": "Apple Managed Financing: kreditlə alınan iPhone ödəniş gecikəndə Məhdud Rejimə düşə bilər — cəmi 11 tətbiq (Phone, Messages, Wallet, Health…) işləyir; iPhone 15+, iOS 27.2+, ilk Cənubi Afrika; zavod sıfırlaması silmir (Apple Support, MacRumors, Engadget 10 dek, Cult of Mac 7 dek)",
-   "cover": {
-    "variant": 1,
-    "palette": 1
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-14",
-   "slot": "ep",
-   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 13 şəhər və rayonda 33 tədbir"
-  },
-  {
-   "file": null,
    "date": "2026-12-14",
    "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 14 dekabr – 20 dekabr · 249 tədbir"
@@ -221,19 +205,19 @@
    }
   },
   {
-   "file": "v/20261219-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-19",
    "slot": "ep",
    "topic": "EventPulse evening: Sabah nə var? — Bazar, 20 dekabr · 130 tədbir"
   },
   {
-   "file": "v/20261219-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-19",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 19 dekabr · 137 tədbir"
   },
   {
-   "file": "v/20261219-am-iphone-18-dummies.mp4",
+   "file": null,
    "date": "2026-12-19",
    "slot": "am",
    "topic": "Şayiə: iPhone 18, 18e, Air 2 maketləri sızdı (2027 əvvəli) — iPhone 18 iki ayrı lens, 18e 6.3\" + Dynamic Island + Camera Control, Air 2 iki kamera amma bir az qalın (Vadim Yuryev; 9to5Mac 18 dek, MacTrast, iClarified)",
@@ -243,7 +227,7 @@
    }
   },
   {
-   "file": "v/20261219-tip-keyboard-haptic.mp4",
+   "file": null,
    "date": "2026-12-19",
    "slot": "tip",
    "topic": "Bilirdinmi: klaviatura hər hərfdə titrəsin — Settings → Sounds & Haptics → Keyboard Feedback → Haptic (Apple Support)",
@@ -253,7 +237,7 @@
    }
   },
   {
-   "file": "v/20261219-pm-xs-max-obsolete.mp4",
+   "file": null,
    "date": "2026-12-19",
    "slot": "pm",
    "topic": "Apple iPhone XS Max və iPhone 6s Plus-ı köhnəlmiş (obsolete) siyahısına saldı (17 dek): rəsmi təmir, batareya, ekran, hissə yoxdur; 7+ il qaydası; adi XS və bəzi 6s hələ vintage (Mənbə: 9to5Mac, The Mac Observer, MacRumors)",
@@ -495,6 +479,18 @@
    "date": "2026-12-26",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Şənbə, 26 dekabr · 140 tədbir"
+  },
+  {
+   "file": "v/20261227-ep-evening.mp4",
+   "date": "2026-12-27",
+   "slot": "ep",
+   "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 28 dekabr – 3 yanvar"
+  },
+  {
+   "file": "v/20261227-ep-morning.mp4",
+   "date": "2026-12-27",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 27 dekabr · 122 tədbir"
   }
  ]
 }

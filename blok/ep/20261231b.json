@@ -52,7 +52,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Heç kim yoxdur! Çay isə hələ istidir!",
+     "say": "Ay nənə, heç kim yoxdur! Çay da hələ istidir!",
      "tone": "[shocked whisper]",
      "cam": {
       "on": "R",
@@ -61,7 +61,7 @@
     },
     {
      "who": "N",
-     "say": "İki stəkan süzülüb. O, kimisə gözləyirdi...",
+     "say": "İki stəkan süzüb də... Yazıq kimisə gözləyirmiş.",
      "tone": "[soft, moved]",
      "cam": {
       "on": "N",
@@ -70,7 +70,7 @@
     },
     {
      "who": "H",
-     "say": "Gedək. Bu çay mənim üçün deyil.",
+     "say": "Gedək də. Bu çay mənlik deyil.",
      "tone": "[hiding sadness]",
      "set": {
       "H": {
@@ -176,7 +176,7 @@
    "beats": [
     {
      "who": "N",
-     "say": "On dördüncü salat! Bəlkə çatmadı?",
+     "say": "On dördüncü salatdır! Deyirəm, bəlkə çatmadı?",
      "tone": "[worried]",
      "cam": {
       "on": "N",
@@ -185,7 +185,7 @@
     },
     {
      "who": "M",
-     "say": "Beş dəqiqəlik gəlmişəm! Kartofdan qaçmışam!",
+     "say": "Beş dəqiqəlik gəlmişəm ha! Kartofdan qaçmışam!",
      "tone": "[relieved]",
      "set": {
       "M": {
@@ -223,7 +223,7 @@
     },
     {
      "who": "E",
-     "say": "Mən hamıya əhval-ruhiyyə gətirmişəm!",
+     "say": "Mən də hamınıza əhval-ruhiyyə gətirmişəm, buyurun!",
      "tone": "[proud]",
      "cam": {
       "on": "E",
@@ -237,7 +237,7 @@
     },
     {
      "who": "H",
-     "say": "Dəftərə yazıram: əhval-ruhiyyə, sıfır manat.",
+     "say": "Yazıram: əhval-ruhiyyə... sıfır manat.",
      "tone": "[deadpan]",
      "cam": {
       "on": "H",
@@ -292,7 +292,7 @@
    "beats": [
     {
      "who": "F",
-     "say": "Baba, bu boş stul kimindir?",
+     "say": "Baba, bəs bu boş stul kimindir?",
      "tone": "[sweet, curious]",
      "cam": {
       "on": "F",
@@ -301,7 +301,7 @@
     },
     {
      "who": "H",
-     "say": "Köhnə bir... tanışın.",
+     "say": "Köhnə bir... tanışımındır, bala.",
      "tone": "[quiet, sad]",
      "quiet": true,
      "cam": {
@@ -434,7 +434,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Dayı, on yeddidə işıq yanır!",
+     "say": "Ay dayı, on yeddidə işıq yanır ha!",
      "tone": "[whispering]",
      "off": true,
      "cam": {
@@ -462,7 +462,7 @@
     },
     {
      "who": "G",
-     "say": "Yeni ilin mübarək, Həsən.",
+     "say": "Yeni ilin mübarək, ay Həsən.",
      "tone": "[warm, quiet, emotional]",
      "off": true,
      "quiet": true,
@@ -573,5 +573,6 @@
    }
   ]
  },
- "v2": 1
+ "v2": 1,
+ "talk": "B"
 }

@@ -28,7 +28,7 @@
    "beats": [
     {
      "who": "N",
-     "say": "Bayram gecəsi heç bir qonşu tək qalmaz!",
+     "say": "Ay bala, bayram gecəsi qonşu da tək qalar heç?!",
      "tone": "[determined]",
      "cam": {
       "on": "N",
@@ -42,7 +42,7 @@
     },
     {
      "who": "R",
-     "say": "Açar məndədir. Bəs Həsən dayı bilir?",
+     "say": "Açar məndədir. Bəs Həsən dayı bilir bunu?",
      "tone": "[whispering]",
      "cam": {
       "on": "R",
@@ -51,7 +51,7 @@
     },
     {
      "who": "N",
-     "say": "Bilsə, qoymaz! Ona görə tam sakit gedirik.",
+     "say": "Bilsə, qoymaz axı! Ona görə sakitcə gedirik.",
      "tone": "[whispering]",
      "cam": {
       "on": "N",
@@ -60,7 +60,7 @@
     },
     {
      "who": "B",
-     "say": "Mən kölgə kimiyəm, heç kim eşitməz!",
+     "say": "Ay Gülsüm, mən kölgə kimiyəm, heç kim eşitməz!",
      "tone": "[loud and proud]",
      "cam": {
       "on": "B",
@@ -101,7 +101,7 @@
    "beats": [
     {
      "who": "F",
-     "say": "Baba, bizə nağıl danış!",
+     "say": "Baba, bizə nağıl danış da!",
      "tone": "[sweet]",
      "cam": {
       "on": "F",
@@ -115,7 +115,7 @@
     },
     {
      "who": "H",
-     "say": "Biri var idi, biri yox idi, bir borclu var idi...",
+     "say": "Biri var idi, biri yox idi... bir dənə borclu var idi...",
      "tone": "[storytelling, sleepy]",
      "cam": {
       "on": "H",
@@ -137,7 +137,7 @@
     },
     {
      "who": "F",
-     "say": "Baba yatdı. Başlayın!",
+     "say": "Baba yatdı! Başlayın da!",
      "tone": "[whispering into phone]",
      "cam": {
       "on": "F",
@@ -239,7 +239,7 @@
     },
     {
      "who": "N",
-     "say": "Ay kişi, sus!",
+     "say": "Ay kişi, sus da, sus!",
      "tone": "[angry whisper]",
      "cam": {
       "on": "N",
@@ -270,7 +270,7 @@
     },
     {
      "who": "E",
-     "say": "Alo? Hə, qardaş, pulu sabah verərəm!",
+     "say": "Alo? Hə, qardaş, hə... pulu sabah verirəm də!",
      "tone": "[whispering, polite]",
      "cam": {
       "on": "E",
@@ -343,7 +343,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Yaxşı... üç, iki, bir...",
+     "say": "Yaxşı, getdik... üç, iki, bir...",
      "tone": "[whispering, tense]",
      "quiet": true,
      "cam": {
@@ -403,7 +403,7 @@
    "beats": [
     {
      "who": "H",
-     "say": "O qapını açma, oğlum.",
+     "say": "O qapını açma, ay oğul.",
      "tone": "[quiet, sad]",
      "cam": {
       "on": "H",
@@ -412,7 +412,7 @@
     },
     {
      "who": "R",
-     "say": "Dayı, orada kim yaşayır?",
+     "say": "Ay dayı, orada kim yaşayır axı?",
      "tone": "[whispering]",
      "cam": {
       "on": "R",
@@ -421,7 +421,7 @@
     },
     {
      "who": "H",
-     "say": "On ildir məni görmək istəməyən adam.",
+     "say": "On ildir üzümü görmək istəməyən bir adam.",
      "tone": "[sad, quiet]",
      "quiet": true,
      "cam": {
@@ -524,5 +524,6 @@
   ],
   "front": []
  },
- "v2": 1
+ "v2": 1,
+ "talk": "B"
 }

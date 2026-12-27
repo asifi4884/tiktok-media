@@ -79,7 +79,7 @@
    "beats": [
     {
      "who": "N",
-     "say": "On iki qutab, altı nəfər. Hərəyə iki!",
+     "say": "Baxın ha, on iki qutab, altı nəfər. Hərəyə iki!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -88,7 +88,7 @@
     },
     {
      "who": "B",
-     "say": "Canlıdayıq! Hamımız görünürük!",
+     "say": "Canlıdayıq ha! Hamımız görünürük!",
      "tone": "[excited]",
      "cam": {
       "on": "B",
@@ -102,7 +102,7 @@
     },
     {
      "who": "E",
-     "say": "Bir dəqiqə, bu işıqları da qoşum!",
+     "say": "Bir dəqiqə də, bu işıqları da qoşum!",
      "tone": "[proud]",
      "cam": {
       "on": "E",
@@ -145,7 +145,7 @@
     },
     {
      "who": "H",
-     "say": "Ay oğul, yenə nə eləmisən?!",
+     "say": "Ay oğul, yenə nə eləmisən sən?!",
      "tone": "[shouting]",
      "off": true,
      "cam": {
@@ -155,7 +155,7 @@
     },
     {
      "who": "E",
-     "say": "Heç nə! Özü söndü!",
+     "say": "Heç nə, ay dayı! Özü söndü də!",
      "tone": "[nervous]",
      "off": true,
      "cam": {
@@ -165,7 +165,7 @@
     },
     {
      "who": "N",
-     "say": "Qutablara əl vurmayın!",
+     "say": "Qutablara əl vuran olmasın ha!",
      "tone": "[warning]",
      "off": true,
      "cam": {
@@ -276,7 +276,7 @@
     },
     {
      "who": "N",
-     "say": "Qutablar hanı?!",
+     "say": "Ay camaat, qutablar hanı bəs?!",
      "tone": "[shouting]",
      "fx": [
       "shake"
@@ -294,7 +294,7 @@
     },
     {
      "who": "H",
-     "say": "Heç kim yerindən tərpənməsin!",
+     "say": "Heç kim yerindən tərpənməsin ha!",
      "tone": "[shouting]",
      "cam": {
       "on": "H",
@@ -345,12 +345,12 @@
    "beats": [
     {
      "who": "H",
-     "say": "Birinci sən gəl! Boynuna al!",
+     "say": "Gəl görüm bura! Boynuna al!",
      "tone": "[serious]"
     },
     {
      "who": "E",
-     "say": "Yaxşı! Dəftərdən adımı mən silmişəm!",
+     "say": "Yaxşı da! Dəftərdən adımı mən silmişəm!",
      "tone": "[panicking]",
      "set": {
       "E": {
@@ -364,7 +364,7 @@
     },
     {
      "who": "H",
-     "say": "Mən qutabı soruşurdum...",
+     "say": "Ay bala... mən qutabı soruşurdum...",
      "tone": "[stunned]",
      "quiet": true,
      "set": {
@@ -380,7 +380,7 @@
     },
     {
      "who": "B",
-     "say": "Üç aydır televizorun pultunu mən gizlədirəm!",
+     "say": "Üç aydır televizorun pultunu mən gizlədirəm də!",
      "tone": "[guilty]",
      "set": {
       "E": null,
@@ -401,7 +401,7 @@
     },
     {
      "who": "N",
-     "say": "Üç ay?!",
+     "say": "Üç aydır, ay kişi?!",
      "tone": "[shouting]",
      "off": true,
      "set": {
@@ -416,7 +416,7 @@
     },
     {
      "who": "A",
-     "say": "Dünənki plovu hazır almışdım!",
+     "say": "Dünənki plov var ha... onu hazır almışdım!",
      "tone": "[crying]",
      "set": {
       "B": null,
@@ -434,7 +434,7 @@
     },
     {
      "who": "N",
-     "say": "Hazır?!",
+     "say": "Nə?! Hazır almısan?!",
      "tone": "[horrified]",
      "off": true,
      "fx": [
@@ -452,7 +452,7 @@
     },
     {
      "who": "R",
-     "say": "Vicdanıma and olsun, mən heç nə etməmişəm!",
+     "say": "Vicdanıma and olsun, mən heç nə eləməmişəm!",
      "tone": "[nervous]",
      "set": {
       "A": null,
@@ -466,7 +466,7 @@
     },
     {
      "who": "H",
-     "say": "Ən şübhəlisi elə budur!",
+     "say": "Bax, ən şübhəlisi elə budur!",
      "tone": "[triumphant]",
      "set": {
       "H": {
@@ -504,7 +504,7 @@
     },
     {
      "who": "H",
-     "say": "Bu... sübutdur. Yoxlayıram!",
+     "say": "Bu... sübutdur də! Yoxlayıram!",
      "tone": "[awkward]",
      "quiet": true,
      "cam": {
@@ -533,7 +533,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Dayanın! Telefon hər şeyi çəkib!",
+     "say": "Ay dayanın da! Telefon hər şeyi çəkib!",
      "tone": "[excited]"
     },
     {
@@ -556,7 +556,7 @@
     },
     {
      "who": "R",
-     "say": "Biz altı nəfərik. Bəs bu yeddinci kimdir?!",
+     "say": "Biz altı nəfərik axı... Bəs bu yeddinci kimdir?!",
      "tone": "[whispering]",
      "card": {
       "type": "rewind",
@@ -616,7 +616,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Hansı oğru boşqabı yuyub qaytarır?",
+     "say": "Ay camaat, oğru da boşqab yuyub qaytarar?",
      "tone": "[confused]",
      "sfx": "knock",
      "delay": 0.55
@@ -635,7 +635,7 @@
     },
     {
      "who": "N",
-     "say": "Duzu azdır?!",
+     "say": "Nə?! Mənim qutabımın duzu azdır?!",
      "tone": "[offended, shouting]",
      "fx": [
       "shake"
@@ -655,7 +655,7 @@
     },
     {
      "who": "H",
-     "say": "Mən bu xətti tanıyıram...",
+     "say": "Dayan... mən bu xətti tanıyıram axı...",
      "tone": "[whispering]",
      "quiet": true,
      "set": {
@@ -756,5 +756,6 @@
    }
   ]
  },
- "v2": 1
+ "v2": 1,
+ "talk": "B"
 }

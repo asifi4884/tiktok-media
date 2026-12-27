@@ -24,7 +24,7 @@
    "beats": [
     {
      "who": "N",
-     "say": "Rauf! Bu gecə on yeddinci qapını açırıq!",
+     "say": "Ay Rauf! Bu gecə on yeddinci qapını açırıq ha!",
      "tone": "[excited, phone voice]",
      "off": true,
      "sfx": "ring",
@@ -37,13 +37,13 @@
     },
     {
      "who": "N",
-     "say": "Düz beşdə evdə ol, tək getməyək!",
+     "say": "Düz beşdə evdə ol, səni gözləyirik!",
      "tone": "[commanding, phone voice]",
      "off": true
     },
     {
      "who": "R",
-     "say": "Bu gün qısa gündür, nənə, gəlirəm!",
+     "say": "Bu gün qısa gündür də, ay nənə, gəlirəm!",
      "tone": "[confident]",
      "set": {
       "R": {
@@ -54,7 +54,7 @@
     },
     {
      "who": "M",
-     "say": "Qısa gündür? Onda qısa iclas edək!",
+     "say": "Qısa gündür? Onda gəlin qısa iclas eləyək!",
      "tone": "[cheerful]",
      "set": {
       "M": {
@@ -101,7 +101,7 @@
    "beats": [
     {
      "who": "V",
-     "say": "Mənim bir planım var.",
+     "say": "Bax, mənim bir planım var.",
      "tone": "[whispering]",
      "cam": {
       "on": "V",
@@ -110,7 +110,7 @@
     },
     {
      "who": "V",
-     "say": "Saatı düz beşə çəkirik, müdir bizi özü buraxır!",
+     "say": "Saatı beşə çəkirik, müdir özü deyəcək: gedin evə!",
      "tone": "[whispering, excited]",
      "card": {
       "type": "list",
@@ -143,7 +143,7 @@
     },
     {
      "who": "R",
-     "say": "Ömrümdə bundan ağıllı plan eşitməmişəm!",
+     "say": "Ömrümdə belə ağıllı plan eşitməmişəm ha!",
      "tone": "[impressed whisper]",
      "cam": {
       "on": "R",
@@ -181,7 +181,7 @@
     },
     {
      "who": "V",
-     "say": "Vay, saat beş oldu! Hamı evə!",
+     "say": "Vay, saat beş oldu ki! Getdik evə!",
      "tone": "[fake surprise]",
      "set": {
       "V": {
@@ -195,7 +195,7 @@
     },
     {
      "who": "M",
-     "say": "Qəribədir... Mən onu gizlicə geri çəkmişdim.",
+     "say": "Qəribədir ha... Mən onu gizlicə geri çəkmişdim axı.",
      "tone": "[suspicious]",
      "quiet": true,
      "cam": {
@@ -221,7 +221,7 @@
     },
     {
      "who": "N",
-     "say": "Rauf! Saat səkkizdir, hamı səni gözləyir!",
+     "say": "Ay Rauf! Saat səkkizdir, hamı səni gözləyir axı!",
      "tone": "[angry, phone voice]",
      "off": true,
      "card": {
@@ -235,7 +235,7 @@
     },
     {
      "who": "V",
-     "say": "Deməli, biz üç saatdır azadıq?!",
+     "say": "Yəni biz üç saatdır azad idik?!",
      "tone": "[devastated]",
      "cam": {
       "on": "V",
@@ -272,12 +272,12 @@
    "beats": [
     {
      "who": "R",
-     "say": "Kamil müəllim, siz niyə evə getmirsiniz?",
+     "say": "Kamil müəllim, bəs siz niyə evə getmirsiniz?",
      "tone": "[gentle]"
     },
     {
      "who": "M",
-     "say": "Evdə mənə on kilo kartof soydururlar...",
+     "say": "Evdə də mənə on kilo kartof soydururlar, ay qardaş...",
      "tone": "[confessing, sad]",
      "quiet": true,
      "cam": {
@@ -291,7 +291,7 @@
     },
     {
      "who": "M",
-     "say": "Nə olar, gəlin bir dənə də iclas keçirək!",
+     "say": "Nə olar da, gəlin bir iclas da keçirək!",
      "tone": "[pleading]",
      "cam": {
       "on": "M",
@@ -325,7 +325,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Dayan... cibimdə nəsə var.",
+     "say": "Dayan bir... cibimdə nəsə var.",
      "tone": "[confused]",
      "cam": {
       "on": "R",
@@ -350,7 +350,7 @@
     },
     {
      "who": "V",
-     "say": "Üstündə on yeddi yazılıb!",
+     "say": "Ay aman, üstündə on yeddi yazılıb!",
      "tone": "[shocked whisper]",
      "cam": {
       "on": "V",
@@ -364,7 +364,7 @@
     },
     {
      "who": "R",
-     "say": "Bütün günü iclasda idim. Bunu kim qoydu?",
+     "say": "Bütün günü iclasda idim axı. Bunu kim qoyub bura?",
      "tone": "[whispering]",
      "quiet": true,
      "cam": {
@@ -435,5 +435,6 @@
   ],
   "front": []
  },
- "v2": 1
+ "v2": 1,
+ "talk": "B"
 }

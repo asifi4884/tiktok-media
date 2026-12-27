@@ -56,17 +56,21 @@ def lines():
     yield ('end',0),dict(EP['end'],who='D')
 SAY=json.load(open(f'{H}/pronounce.json'))   # [regex, spelling sent to the voice]; the screen keeps the normal spelling
 def tts(b):
-    x=b.get('tts') or b['say']
+    x=b.get('tts') or b['say']; B=EP.get('talk')=='B' and b['who']!='D'; t=b.get('tone') or ''
+    if B and '“' not in x:      # neighbours' speech: the screen keeps the correct spelling, the voice says it the way people talk
+        for a,c in SAY['talk']: x=re.sub(a,c,x)
+    if B: t=(t[:-1]+', casual]') if t else '[casual]'
     for a,c in SAY['rules']: x=re.sub(a,c,x)
-    return ((b.get('tone')+' ') if b.get('tone') else '')+x
+    return (t+' ' if t else '')+x
 SHOW=str.maketrans(SAY['show'])
-def vid(b): return 'v'+hashlib.md5((VO[b['who']]['voice']+'|'+tts(b)).encode()).hexdigest()[:12]
+SET=lambda b:dict(stability=.3,similarity_boost=.75) if EP.get('talk')=='B' and b['who']!='D' else None
+def vid(b): return 'v'+hashlib.md5((VO[b['who']]['voice']+'|'+tts(b)+('|B' if SET(b) else '')).encode()).hexdigest()[:12]
 def job():
     L=[];seen=set()
     for _,b in lines():
         i=vid(b)
         if i in seen or os.path.exists(f'{BLOK}/out/{i}.mp3'): continue
-        seen.add(i); v=VO[b['who']]; L.append(dict(id=i,who=b['who'],voice=v['voice'],owner=v['owner'],vname=v['name'],text=tts(b)))
+        seen.add(i); v=VO[b['who']]; L.append(dict(id=i,who=b['who'],voice=v['voice'],owner=v['owner'],vname=v['name'],text=tts(b),**({'settings':SET(b)} if SET(b) else {})))
     if not L: print('job: all voices exist'); return
     f=f'{BLOK}/job.json'; J=json.load(open(f)) if '--add' in sys.argv and os.path.exists(f) else {}
     old=[x for x in J.get('lines',[]) if x['id'].startswith('v') and x['id'] not in seen and not os.path.exists(f"{BLOK}/out/{x['id']}.mp3")]
@@ -92,7 +96,7 @@ def load(i,k):
 def build():
     A=align(); TL=[];C=[];t=0;out=[]
     def speak(b,s0):
-        i=vid(b); k=(b.get('speed') or VO[b['who']].get('speed',1.06)); a=A[i]; y,cs=load(i,k); d=len(y)/SR; mp=lambda x:s0+float(cs[min(len(cs)-1,max(0,int(x/k*SR)))])
+        i=vid(b); k=(b.get('speed') or VO[b['who']].get('speed',1.06))*(1.04 if SET(b) else 1); a=A[i]; y,cs=load(i,k); d=len(y)/SR; mp=lambda x:s0+float(cs[min(len(cs)-1,max(0,int(x/k*SR)))])
         dep=0;ws=[];vis=[];cur=None
         for c,p,q in zip(a['characters'],a['character_start_times_seconds'],a['character_end_times_seconds']):
             if c=='[':dep=1
@@ -104,7 +108,10 @@ def build():
             if cur is None: cur=[c,round(p,3),round(q,3)];ws.append(cur)
             else: cur[0]+=c;cur[2]=round(q,3)
             if c.isalpha(): vis.append([c.replace('I','ı').replace('İ','i').lower(),round(p,3),round(max(q,p+.04),3)])
-        if b.get('tts'):      # captions show `say`, timed over the spoken text
+        S=b['say'].split()
+        if len(S)==len(ws):
+            for q,w in zip(ws,S): q[0]=w      # captions always show the written form
+        elif b.get('tts') or SET(b):      # captions show `say`, timed over the spoken text
             S=b['say'].split(); n=len(S); ws=[[w,round(s0+d*j/n,3),round(s0+d*(j+1)/n,3)] for j,w in enumerate(S)]
         TL.append(dict(id=i,who=b['who'],cap=0 if b.get('nocap') or b.get('endline') else 1,t0=round(s0,3),t1=round(s0+d,3),words=ws,vis=vis)); C.append((y*b.get('vol',1),s0)); return d
     for si,s in enumerate(EP['scenes']):

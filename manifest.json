@@ -3,26 +3,6 @@
   {
    "file": null,
    "date": "2026-12-14",
-   "slot": "am",
-   "topic": "Şayiə: iOS 28 iPhone-da çoxişləməni yenidən qurur — tətbiqlər arası keçid əsas yenilik, iyun WWDC-də; iPadOS/macOS 28-ə də gələ bilər, detallar yoxdur; hədəf iPhone Duo və əyri ekranlı iPhone 20 Pro (Bloomberg/Gurman Power On, MacRumors, 9to5Mac 13 dekabr)",
-   "cover": {
-    "variant": 2,
-    "palette": 2
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-14",
-   "slot": "tip",
-   "topic": "Bilirdinmi: 2 hərf yazıb tam cümlə almaq — Settings → General → Keyboard → Text Replacement → + → Phrase/Shortcut → Save (Apple Support)",
-   "cover": {
-    "variant": 3,
-    "palette": 3
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-14",
    "slot": "pm",
    "topic": "Şayiə: Apple Watch 2027-də tam yeni dizayn — Series 13, Ultra 5, SE 4; watchOS 28 sağlamlıq mərkəzli kökündən dəyişə bilər; səbəb: insanlar saata yeni tətbiq yükləmir; SE 2020-dən, Ultra 2022-dən dəyişməyib, son redizayn Series 10 (2024) (Bloomberg/Gurman Power On, MacRumors, Digital Trends 13 dekabr)",
    "cover": {
@@ -241,19 +221,19 @@
    }
   },
   {
-   "file": "v/20261220-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-20",
    "slot": "ep",
    "topic": "EventPulse evening: Gələn həftənin ən maraqlıları — 21 dekabr – 27 dekabr"
   },
   {
-   "file": "v/20261220-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-20",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Bazar, 20 dekabr · 127 tədbir"
   },
   {
-   "file": "v/20261220-am-iphone-duo-phone-of-year.mp4",
+   "file": null,
    "date": "2026-12-20",
    "slot": "am",
    "topic": "iPhone Duo Marques Brownlee-nin 2026 'İlin telefonu' mükafatını qazandı (Apple ardıcıl 2-ci il, 2025: iPhone 17); 500K+ tətbiq Duo üçün; kompromislər: Touch ID, telefoto yoxdur; Brownlee: ən yaxşı telefon deyil, ən yaxşı qatlanan Galaxy Z Fold 8 — Mənbə: Cult of Mac, Appleosophy",
@@ -263,7 +243,7 @@
    }
   },
   {
-   "file": "v/20261220-tip-vehicle-motion-cues.mp4",
+   "file": null,
    "date": "2026-12-20",
    "slot": "tip",
    "topic": "Bilirdinmi: maşında ürəkbulanmanı azaldan ekran nöqtələri — Settings → Accessibility → Motion → Vehicle Motion Cues → Automatic (Apple Support, MacRumors)",
@@ -273,7 +253,7 @@
    }
   },
   {
-   "file": "v/20261220-pm-watch-siri-recap-delay.mp4",
+   "file": null,
    "date": "2026-12-20",
    "slot": "pm",
    "topic": "Apple Watch: Siri Recap (gündəlik söhbətlərin AI xülasəsi) və Live Rewind (son 15 saniyəlik səs) watchOS 27.3-də çıxmadı — məxfilik tənqidi, səs yazma razılığı qanunları yoxlanılır, Apple təxirə saldı (Mənbə: MacRumors 19 dek)",
@@ -495,6 +475,18 @@
     "variant": 2,
     "palette": 0
    }
+  },
+  {
+   "file": "v/20261228-ep-evening.mp4",
+   "date": "2026-12-28",
+   "slot": "ep",
+   "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 13 şəhər və rayonda 34 tədbir"
+  },
+  {
+   "file": "v/20261228-ep-morning.mp4",
+   "date": "2026-12-28",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu həftə Azərbaycanda — 28 dekabr – 3 yanvar · 281 tədbir"
   }
  ]
 }

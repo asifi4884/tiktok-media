@@ -1,0 +1,82 @@
+{
+ "engine": "remotion",
+ "date": "29 dekabr 2026",
+ "kicker": "BİLİRDİNMİ?",
+ "cover_time": 1.5,
+ "voice": {
+  "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+  "model": "eleven_v4"
+ },
+ "keywords": [
+  "batareya",
+  "səksən",
+  "yüz"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "title1": "BATAREYA",
+   "title2": "NİYƏ QOCALIR?",
+   "device": "phone",
+   "color": "blue",
+   "screen": {
+    "kind": "big",
+    "big": "20%",
+    "sub": "doldur!",
+    "top": "Batareya"
+   },
+   "say": "Telefonunun batareyası niyə tez qocalır? Ən maraqlısı sonda.",
+   "real3d": true
+  },
+  {
+   "type": "teardown",
+   "device": "phone",
+   "color": "blue",
+   "title": "İÇİNDƏ NƏ VAR?",
+   "screen": {
+    "kind": "big",
+    "big": "20%",
+    "top": "Batareya"
+   },
+   "say": "Bax, batareya ekranın düz arxasındadır və içəridə ən çox yeri o tutur.",
+   "mode": "open",
+   "part": "BATAREYA"
+  },
+  {
+   "type": "teardown",
+   "device": "phone",
+   "color": "blue",
+   "title": "100% + İSTİLİK",
+   "screen": {
+    "kind": "big",
+    "big": "100%",
+    "sub": "batareya isinir",
+    "top": "Batareya"
+   },
+   "say": "Onu ən çox iki şey yorur: istilik və hər dəfə yüz faizə kimi doldurmaq.",
+   "mode": "charge"
+  },
+  {
+   "type": "device",
+   "device": "phone",
+   "color": "blue",
+   "title": "LİMİT 80%",
+   "title2": "iPhone 15 və daha yeni",
+   "screen": {
+    "kind": "list",
+    "title": "Battery",
+    "rows": [
+     "Battery Health",
+     "Charging",
+     "Charge Limit 80%"
+    ],
+    "hi": 2
+   },
+   "say": "Həlli sadədir: Battery bölməsində limiti səksən faizə qoy."
+  },
+  {
+   "type": "engage",
+   "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+  }
+ ]
+}

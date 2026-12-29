@@ -33,6 +33,14 @@ Do not set `"cover"` yourself (only to force one: `{"variant": 0-4, "palette": 0
 Every scene has `"say"` (one string). Types:
 - `hook`: `title1`, `title2`, `device`, `color`, `screen`, optional `big`.
 - `device`: `device`, `color`, `screen`, `title` (<= 14 chars), optional `title2` (small line).
+- `teardown`: a REAL 3D phone (three.js, `src/Teardown.tsx`). `title`, optional `title2`, `color`, `screen` (only kind `big`), and `mode`:
+  `"open"` = the phone opens in layers (display, battery, board, back) with `"part": "BATAREYA"` labelling the battery;
+  `"charge"` = close-up of the battery filling to 100% and turning red (place it right after an `open` scene).
+- `hook` with `"real3d": true` (phone only, screen kind `big`): the 3D phone spins in from its back.
+  When to use 3D: ONLY when the story is about the inside of a phone — battery, charging, heat, repair, parts. At most one `open` and
+  one `charge` per video; every other story uses the normal scenes. The label works for the battery only; do not claim the model is
+  the exact layout of a real iPhone. If 3D fails to render, render.py builds the same video with normal `device` scenes.
+  Example: `example_spec_3d.json`.
 - `timeline`: `title`, `points`: 2-4 × `{label (<= 8 chars), sub}`.
 - `bignum`: `value` (short: "4", "$999", "30%"), `label`, optional `sub`, optional `blocks` (1-6 filling bars).
 - `checks`: `title`, `items`: 2-4 × `{t (<= 18 chars), ok: true|false}`.

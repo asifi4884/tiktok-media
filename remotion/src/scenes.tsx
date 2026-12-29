@@ -2,9 +2,10 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { Big, FONT, grad, Icon, ip, PALETTES, YELLOW } from "./kit";
 import { Device, DeviceName, ScreenSpec } from "./devices";
+import { Phone3D } from "./Teardown";
 
 export type SceneSpec = {
-  type: "hook" | "device" | "timeline" | "bignum" | "checks" | "versus" | "surprise" | "engage";
+  type: "hook" | "device" | "teardown" | "timeline" | "bignum" | "checks" | "versus" | "surprise" | "engage";
   say: string;
   title?: string; title1?: string; title2?: string;
   device?: DeviceName; color?: string; screen?: ScreenSpec;
@@ -12,6 +13,7 @@ export type SceneSpec = {
   points?: { label: string; sub?: string }[];
   items?: { t: string; ok?: boolean }[];
   a?: string; b?: string; kicker?: string;
+  real3d?: boolean; mode?: "open" | "charge"; part?: string;
 };
 export type Ctx = { f: number; idx: number; pal: number; variant: number; len?: number };
 
@@ -20,9 +22,11 @@ export const Hook: React.FC<{ s: SceneSpec; c: Ctx }> = ({ s, c }) => {
   const { f, pal, variant } = c;
   const [c1, c2] = PALETTES[pal];
   const t1 = s.title1 ?? "", t2 = s.title2 ?? "";
-  const dev = (props: Partial<React.ComponentProps<typeof Device>>) => (
-    <Device f={f} device={s.device} color={s.color} screen={s.screen} accent={c1} {...props} />
-  );
+  const dev = (props: Partial<React.ComponentProps<typeof Device>>) => {
+    const flat = <Device f={f} device={s.device} color={s.color} screen={s.screen} accent={c1} {...props} />;
+    if (!s.real3d || (s.device ?? "phone") !== "phone") return flat;
+    return <Phone3D f={f} mode="spin" color={s.color} accent={c1} screen={"screen" in props ? props.screen : s.screen} len={c.len} x={props.x} y={props.y} scale={props.scale} fallback={flat} />;
+  };
   switch (variant % 5) {
     case 1: // BIG TYPE: huge left-aligned headline on a saturated gradient, device cropped bottom-right
       return (
@@ -93,6 +97,14 @@ export const Body: React.FC<{ s: SceneSpec; c: Ctx }> = ({ s, c }) => {
       return (
         <>
           <Device f={f} device={s.device} color={s.color} screen={s.screen} accent={P[0]} side={side} y={s.device === "laptop" ? 520 : 290} />
+          <Headline s={s} c={c} />
+        </>
+      );
+    case "teardown":
+      return (
+        <>
+          <Phone3D f={f} mode={s.mode ?? "open"} color={s.color} accent={P[0]} screen={s.screen} len={c.len} label={s.part}
+            fallback={<Device f={f} device="phone" color={s.color} screen={s.screen} accent={P[0]} side={side} y={290} />} />
           <Headline s={s} c={c} />
         </>
       );

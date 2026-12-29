@@ -15,7 +15,7 @@ import render as R2  # tts(), adur(), voice_key()
 
 FPS = 30
 LEAD = 0.25
-MIN = {'hook': 3.4, 'device': 3.6, 'timeline': 4.0, 'bignum': 3.4, 'checks': 4.0, 'versus': 3.8, 'surprise': 3.6, 'engage': 4.8, 'slide': 2.8, 'cover': 3.6, 'event': 3.4, 'feature': 4.2, 'cta': 5.2}
+MIN = {'hook': 3.4, 'device': 3.6, 'teardown': 4.2, 'timeline': 4.0, 'bignum': 3.4, 'checks': 4.0, 'versus': 3.8, 'surprise': 3.6, 'engage': 4.8, 'slide': 2.8, 'cover': 3.6, 'event': 3.4, 'feature': 4.2, 'cta': 5.2}
 N_VARIANTS, N_PALETTES = 5, 6
 
 
@@ -84,6 +84,18 @@ def chrome():
     return []
 
 
+def is3d(spec):
+    return any(s.get('type') == 'teardown' or s.get('real3d') for s in spec['scenes'])
+
+
+def flat(spec):
+    """The same spec without 3D scenes (used when a 3D render fails, so the daily video is still published)."""
+    for s in spec['scenes']:
+        s.pop('real3d', None)
+        if s.get('type') == 'teardown': s['type'] = 'device'; s.setdefault('device', 'phone')
+    return spec
+
+
 def npx(*args):
     subprocess.run(['npx', 'remotion', *args, *chrome(), '--log=error'], cwd=HERE, check=True)
 
@@ -124,10 +136,17 @@ def main():
         print(pp, json.dumps(cover), 'frames:', [t['frames'] for t in T]); return
     if mode == '--still':
         fr = sys.argv[5] if len(sys.argv) > 5 else str(cover_frame)
-        npx('still', comp, os.path.abspath(sys.argv[4]), f'--props={pp}', f'--frame={fr}'); return
+        npx('still', comp, os.path.abspath(sys.argv[4]), f'--props={pp}', f'--frame={fr}', *(['--gl=swangle'] if comp == 'News' and is3d(spec) else [])); return
 
     final = os.path.abspath(mode); out = outdir
-    npx('render', comp, f'{out}/vj.mp4', f'--props={pp}', '--codec=h264', '--crf=18', '--x264-preset=veryfast', f'--concurrency={os.cpu_count() or 2}')
+    rargs = ('render', comp, f'{out}/vj.mp4', f'--props={pp}', '--codec=h264', '--crf=18', '--x264-preset=veryfast', f'--concurrency={os.cpu_count() or 2}')
+    gl = ['--gl=swangle'] if comp == 'News' and is3d(spec) else []  # only 3D videos need software WebGL
+    try:
+        npx(*rargs, *gl)
+    except subprocess.CalledProcessError:
+        if not gl: raise
+        print('3D render failed, rendering the same video without 3D'); gl = []
+        flat(spec); json.dump(props, open(pp, 'w'), ensure_ascii=False); npx(*rargs)
     # voice: each scene's speech starts LEAD s into its scene, padded to the scene length
     lst = []
     for i, t in enumerate(tim):
@@ -147,7 +166,7 @@ def main():
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{out}/vj.mp4', '-i', f'{out}/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                     '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', final + '.part.mp4'], check=True)
     os.replace(final + '.part.mp4', final)
-    npx('still', comp, final[:-4] + '_cover.png', f'--props={pp}', f'--frame={cover_frame}')
+    npx('still', comp, final[:-4] + '_cover.png', f'--props={pp}', f'--frame={cover_frame}', *gl)
     if cover:
         json.dump(cover, open(final[:-4] + '_cover.json', 'w'))
     print('done', final, json.dumps(cover))

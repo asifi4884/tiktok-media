@@ -3,18 +3,6 @@
   {
    "file": null,
    "date": "2026-12-15",
-   "slot": "ep",
-   "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 15 dekabr – 14 yanvar"
-  },
-  {
-   "file": null,
-   "date": "2026-12-15",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 15 dekabr · 86 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-15",
    "slot": "am",
    "topic": "iOS 27.3 hamı üçün çıxdı (14 dek): iPhone 11+, yeni Sağlamlıq (Health Age, 15 Pro+), Siri AI 1000-ə qədər fayl tapır, Siri AI gündəlik limit — gündə 20 sorğu, iCloud+ 200GB +20, 2TB +80 (MacRumors, iDrop News 14 dekabr)",
    "cover": {
@@ -253,7 +241,7 @@
    }
   },
   {
-   "file": "v/20261221-am-siri-settlement.mp4",
+   "file": null,
    "date": "2026-12-21",
    "slot": "am",
    "topic": "Apple Siri AI vədinə görə $250 mln ödəyir: iPhone 15 Pro/Pro Max və bütün iPhone 16 (ABŞ-da 10.06.2024–29.03.2025 alınmış), cihaz başına $25–95, son müraciət 21 dekabr, məhkəmə 24 fevral 2027 (Mənbə: PhoneArena, Tom's Guide, Rolling Out 20 dek)",
@@ -263,19 +251,19 @@
    }
   },
   {
-   "file": "v/20261221-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-21",
    "slot": "ep",
    "topic": "EventPulse evening: Bakıdan kənarda bu həftə — 15 şəhər və rayonda 36 tədbir"
   },
   {
-   "file": "v/20261221-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-21",
    "slot": "ep",
    "topic": "EventPulse morning: Bu həftə Azərbaycanda — 21 dekabr – 27 dekabr · 279 tədbir"
   },
   {
-   "file": "v/20261221-sample-xs-max-new-format.mp4",
+   "file": null,
    "date": "2026-12-21",
    "slot": "sample",
    "topic": "NÜMUNƏ (yeni format, paylaşılmır): iPhone XS Max və 6s Plus köhnəlmiş siyahısında (Mənbə: 9to5Mac, MacRumors)",
@@ -285,7 +273,7 @@
    }
   },
   {
-   "file": "v/20261221-sample-xs-max-v2.mp4",
+   "file": null,
    "date": "2026-12-21",
    "slot": "sample",
    "topic": "NÜMUNƏ v2 (paylaşılmır): 3D giriş, 4 növ keçid, dəqiq altyazı — iPhone XS Max köhnəlmiş (Mənbə: 9to5Mac, MacRumors)",
@@ -295,7 +283,7 @@
    }
   },
   {
-   "file": "v/20261221-tip-guided-access.mp4",
+   "file": null,
    "date": "2026-12-21",
    "slot": "tip",
    "topic": "Bilirdinmi: iPhone-u bir tətbiqə kilidləmək (uşaq üçün) — Settings → Accessibility → Guided Access → On + Passcode Settings; yan düymə 3 dəfə → Start (Apple Support)",
@@ -305,7 +293,7 @@
    }
   },
   {
-   "file": "v/20261221-pm-next-30-years.mp4",
+   "file": null,
    "date": "2026-12-21",
    "slot": "pm",
    "topic": "30 il əvvəl (20 dek 1996) Apple NeXT-i $400 mln-a aldı, Stiv Cobs geri qayıtdı: Apple iflasa yaxın idi (səhm $60→$17), NeXTSTEP Mac OS X/macOS-un təməli oldu, Cobs 9 ay sonra müvəqqəti CEO; Amelio: 'Stivi alıram' (Mənbə: MacRumors, Fortune, Cult of Mac)",
@@ -487,6 +475,18 @@
     "variant": 3,
     "palette": 5
    }
+  },
+  {
+   "file": "v/20261229-ep-evening.mp4",
+   "date": "2026-12-29",
+   "slot": "ep",
+   "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 29 dekabr – 28 yanvar"
+  },
+  {
+   "file": "v/20261229-ep-morning.mp4",
+   "date": "2026-12-29",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 29 dekabr · 77 tədbir"
   }
  ]
 }

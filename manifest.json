@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-15",
-   "slot": "am",
-   "topic": "iOS 27.3 hamı üçün çıxdı (14 dek): iPhone 11+, yeni Sağlamlıq (Health Age, 15 Pro+), Siri AI 1000-ə qədər fayl tapır, Siri AI gündəlik limit — gündə 20 sorğu, iCloud+ 200GB +20, 2TB +80 (MacRumors, iDrop News 14 dekabr)",
-   "cover": {
-    "variant": 1,
-    "palette": 2
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-15",
    "slot": "tip",
    "topic": "Bilirdinmi: iPhone ekranı səslə oxuyur — Settings → Accessibility → Read & Speak → Speak Screen, iki barmaqla aşağı sürüşdür (Apple Support, AbilityNet)",
    "cover": {
@@ -487,6 +477,16 @@
    "date": "2026-12-29",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 29 dekabr · 77 tədbir"
+  },
+  {
+   "file": "v/20261229-pm-airpods-storage-bug.mp4",
+   "date": "2026-12-29",
+   "slot": "pm",
+   "topic": "AirPods Pro 3 proqram xətası (9B47) bəzi iPhone-ların yaddaşını doldurur: System Data 130GB+, ~18 MB fayl təkrar yüklənir; səbəb görünür Apple serverində səhv versiya nömrəsi; müvəqqəti çarə Forget This Device, rəsmi həll yoxdur (Mənbə: MacRumors 28 dek, AppleInsider 29 dek, Cybernews)",
+   "cover": {
+    "variant": 4,
+    "palette": 3
+   }
   }
  ]
 }

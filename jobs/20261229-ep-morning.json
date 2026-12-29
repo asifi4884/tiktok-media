@@ -1,0 +1,128 @@
+{
+ "file": "v/20261229-ep-morning.mp4",
+ "date": "2026-12-29",
+ "slot": "ep",
+ "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 29 dekabr · 77 tədbir",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "BU GÜN",
+    "title": "Bu gün Azərbaycanda",
+    "sub": "Çərşənbə axşamı, 29 dekabr · 77 tədbir",
+    "count": 77,
+    "icons": [
+     "🧸",
+     "🎉",
+     "🎭",
+     "🎵"
+    ],
+    "say": "Bu gün Azərbaycanda yetmiş yeddi tədbir var. Gəlin baxaq, hara gedək!"
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Qar Kraliçası\" tamaşası (seanslar 10:00, 12:00, 14:00, 16:00)",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "29",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "10:00",
+     "venue": "Azərbaycan Dövlət Akademik Milli Dram Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Saat onda Milli Dram Teatrında: Qar Kraliçası tamaşası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Soyuq Əllər, İsti Ürək\" xeyriyyə yarmarkası",
+     "cat": "festival",
+     "icon": "🎉",
+     "catLabel": "Festival",
+     "day": "29",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "11:00",
+     "venue": "Fəvvarələr meydanı",
+     "city": "Bakı",
+     "big": true,
+     "range": "27 noyabr – 5 yanvar"
+    },
+    "say": "Bir də Soyuq Əllər, İsti Ürək xeyriyyə yarmarkası Fəvvarələr meydanında beş yanvara qədər davam edir."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Paris Notr-Dam\" tamaşası – ƏSA Teatrı",
+     "cat": "culture",
+     "icon": "🎭",
+     "catLabel": "Mədəniyyət",
+     "day": "29",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "20:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra saat iyirmidə Heydər Əliyev Sarayında: Paris Notr-Dam tamaşası, ƏSA Teatrı."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Yalnızlar gecəsi\" konserti",
+     "cat": "music",
+     "icon": "🎵",
+     "catLabel": "Musiqi",
+     "day": "29",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": "20:00",
+     "venue": "Baku Events Hall",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Həmçinin saat iyirmidə Baku Events Hallda: Yalnızlar gecəsi konserti."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Premyera: Dyuna: Üçüncü hissə",
+     "cat": "cinema",
+     "icon": "🎬",
+     "catLabel": "Kino",
+     "day": "29",
+     "mon": "dek",
+     "wday": "Çərşənbə axşamı",
+     "time": null,
+     "venue": "CineMastercard (CinemaPlus), Park Cinema, City Cinema (City Park Mall), Sevinc Mall kinoteatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": "17 dekabr – 31 yanvar"
+    },
+    "say": "Ardınca premyera: Dyuna, üçüncü hissə. CineMastercard kinoteatrında otuz bir yanvara qədər göstərilir."
+   },
+   {
+    "type": "cta",
+    "line": "Həftənizi indidən planlayın",
+    "say": "Azərbaycanın bütün tədbirləri Event Pulse nöqtə a zet saytında. Yadda saxlayın və dostunuzla paylaşın!"
+   }
+  ]
+ }
+}

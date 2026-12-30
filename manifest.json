@@ -2,26 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-15",
-   "slot": "tip",
-   "topic": "Bilirdinmi: iPhone ekranı səslə oxuyur — Settings → Accessibility → Read & Speak → Speak Screen, iki barmaqla aşağı sürüşdür (Apple Support, AbilityNet)",
-   "cover": {
-    "variant": 2,
-    "palette": 1
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-15",
-   "slot": "pm",
-   "topic": "Şayiə: Apple 2027-də AI gözlük (WWDC iyun, rəqib Meta Ray-Ban) və ilin sonunda sapında kamera olan AirPods (kamera foto üçün deyil, Siri üçün) — Bloomberg/Gurman, Business Standard 14 dekabr",
-   "cover": {
-    "variant": 0,
-    "palette": 0
-   }
-  },
-  {
-   "file": null,
    "date": "2026-12-16",
    "slot": "ep",
    "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 17 dekabr · 100 tədbir"
@@ -293,19 +273,19 @@
    }
   },
   {
-   "file": "v/20261222-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-22",
    "slot": "ep",
    "topic": "EventPulse evening: Qarşıdakı 30 günün ən böyük tədbirləri — 22 dekabr – 21 yanvar"
   },
   {
-   "file": "v/20261222-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-22",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə axşamı, 22 dekabr · 75 tədbir"
   },
   {
-   "file": "v/20261222-tip-background-sounds.mp4",
+   "file": null,
    "date": "2026-12-22",
    "slot": "tip",
    "topic": "Bilirdinmi: iPhone tətbiqsiz yağış səsi çıxarır — Settings → Accessibility → Audio & Visual → Background Sounds → Sound → Rain (Apple Support)",
@@ -315,7 +295,7 @@
    }
   },
   {
-   "file": "v/20261222-pm-ios-27-3-1-zero-day.mp4",
+   "file": null,
    "date": "2026-12-22",
    "slot": "pm",
    "topic": "iOS 27.3.1 (21 dek) 3 boşluğu bağladı: MobileBackup CVE-2026-145459 konkret şəxslərə qarşı hücumda istifadə olunmuş ola bilər (iOS 27.3-dən əvvəl), macOS 27.3.1 də çıxdı, OpenAI + Citizen Lab bildirib (Mənbə: SecurityWeek, AppleInsider, MacRumors 21-22 dek)",
@@ -487,6 +467,18 @@
     "variant": 4,
     "palette": 3
    }
+  },
+  {
+   "file": "v/20261230-ep-evening.mp4",
+   "date": "2026-12-30",
+   "slot": "ep",
+   "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 31 dekabr · 128 tədbir"
+  },
+  {
+   "file": "v/20261230-ep-morning.mp4",
+   "date": "2026-12-30",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 30 dekabr · 89 tədbir"
   }
  ]
 }

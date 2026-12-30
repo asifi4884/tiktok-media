@@ -4,12 +4,6 @@
    "file": null,
    "date": "2026-12-16",
    "slot": "ep",
-   "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 17 dekabr · 100 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-16",
-   "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 16 dekabr · 97 tədbir"
   },
   {
@@ -479,6 +473,16 @@
    "date": "2026-12-30",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 30 dekabr · 89 tədbir"
+  },
+  {
+   "file": "v/20261230-pm-camera-control-ios-274.mp4",
+   "date": "2026-12-30",
+   "slot": "pm",
+   "topic": "Şayiə: iOS 27.4 beta kodu Camera Control-un toxunuşa həssas olub-olmadığını yoxlayır (27.3 yalnız düymənin varlığını) — iPhone 18/18e-də sadə, toxunuşsuz düymə ola bilər; gizli daxili ayar: yüngül basma ilə şəkil; 27.4 yanvar sonu–fevral əvvəli gözlənilir (pdfu; Mənbə: 9to5Mac 30 dek)",
+   "cover": {
+    "variant": 1,
+    "palette": 2
+   }
   }
  ]
 }

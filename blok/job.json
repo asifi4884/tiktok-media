@@ -1,51 +1,15 @@
 {
  "mode": "tts",
- "name": "ep_20270101r3",
+ "name": "ep_20270101r4",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v467c0efa943d",
-   "who": "E",
-   "voice": "ocQBuvVZ5pyrWVLjoczx",
-   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
-   "vname": "Yusif - Confident Azerbaijani Commercial",
-   "text": "[whispering, casual] Səsini çıxarma, yenə salat vérəcək...",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v98d1648aaba9",
+   "id": "v1145559bc3ef",
    "who": "N",
    "voice": "ZgfahluxUmUzBjjL81NN",
    "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
    "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[suspicious, casual] Bir dayanın! Qablar niyə belə təmizdi? Sizdən qab yuyan olmaz axı!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v53cb29e3413e",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[surprised, casual] Qurban baba, bu telefon hələ də çəkir ki!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v4ea7ecfa5b34",
-   "who": "A",
-   "voice": "BSUWh3WMOo1ZcNYKH87p",
-   "owner": "2244e886623698c0d93531092b60fd9053434c3eda06c25916081f73a9b8d272",
-   "vname": "Leyla - Casual",
-   "text": "[shocked, casual] Burada yazırlar: papaqlı kişi qabları aparıb!",
+   "text": "[suspicious, casual] Bir dayanın! Bu qablar niyə tərtəmizdi? Sizin heç biriniz qab yumur axı!",
    "settings": {
     "stability": 0.3,
     "similarity_boost": 0.75

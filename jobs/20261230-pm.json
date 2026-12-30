@@ -1,0 +1,124 @@
+{
+ "file": "v/20261230-pm-camera-control-ios-274.mp4",
+ "date": "2026-12-30",
+ "slot": "pm",
+ "topic": "Şayiə: iOS 27.4 beta kodu Camera Control-un toxunuşa həssas olub-olmadığını yoxlayır (27.3 yalnız düymənin varlığını) — iPhone 18/18e-də sadə, toxunuşsuz düymə ola bilər; gizli daxili ayar: yüngül basma ilə şəkil; 27.4 yanvar sonu–fevral əvvəli gözlənilir (pdfu; Mənbə: 9to5Mac 30 dek)",
+ "spec": {
+  "engine": "remotion",
+  "date": "30 dekabr 2026",
+  "kicker": "APPLE XƏBƏRLƏRİ",
+  "cover_time": 1.5,
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "düyməsi",
+   "Şayiəyə",
+   "toxunuşa",
+   "Yanvarın",
+   "yüngülcə",
+   "iOS"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "title1": "Bu düymə",
+    "title2": "dəyişir?",
+    "device": "phone",
+    "color": "orange",
+    "big": "27.4",
+    "screen": {
+     "kind": "big",
+     "top": "iOS beta",
+     "big": "27.4",
+     "sub": "şayiə"
+    },
+    "say": "iPhone-un bu düyməsi dəyişə bilər! Ən maraqlısı sonda."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "blue",
+    "title": "KAMERA DÜYMƏSİ",
+    "title2": "Camera Control",
+    "screen": {
+     "kind": "list",
+     "title": "Camera Control",
+     "rows": [
+      "Exposure",
+      "Depth",
+      "Zoom",
+      "Cameras",
+      "Styles",
+      "Tone"
+     ],
+     "hi": 2
+    },
+    "say": "Söhbət kamera düyməsindən gedir: barmağını sürüşdürüb zum edirsən."
+   },
+   {
+    "type": "checks",
+    "title": "iOS YOXLAYIR",
+    "items": [
+     {
+      "t": "Düymə var?",
+      "ok": true
+     },
+     {
+      "t": "Toxunuş duyur?",
+      "ok": true
+     }
+    ],
+    "say": "Yeni betada iOS düymənin toxunuşa həssas olub-olmadığını yoxlayır."
+   },
+   {
+    "type": "device",
+    "device": "phone",
+    "color": "pink",
+    "title": "SADƏ DÜYMƏ",
+    "title2": "Şayiə: gələn modellər",
+    "screen": {
+     "kind": "big",
+     "top": "Şayiə",
+     "big": "18 / 18e",
+     "sub": "toxunuşsuz?"
+    },
+    "say": "Şayiəyə görə, iPhone on səkkiz və ya on səkkiz e-də toxunuş olmaya bilər."
+   },
+   {
+    "type": "timeline",
+    "title": "NƏ VAXT?",
+    "points": [
+     {
+      "label": "İndi",
+      "sub": "iOS 27.4 beta"
+     },
+     {
+      "label": "2027",
+      "sub": "yanvar sonu – fevral əvvəli"
+     }
+    ],
+    "say": "Yenilənmə yanvarın sonu, fevralın əvvəli gözlənilir."
+   },
+   {
+    "type": "surprise",
+    "kicker": "GİZLİ AYAR",
+    "big": "YÜNGÜL BASMA",
+    "sub": "Şayiə: iOS 27.4 betasında",
+    "say": "Ən maraqlısı isə: betada gizli ayar tapılıb. Düyməyə yüngülcə basıb şəkil çəkirsən!"
+   },
+   {
+    "type": "versus",
+    "title": "SƏN HANSINI?",
+    "a": "SENSOR",
+    "b": "SADƏ",
+    "say": "Sən hansını seçərdin: toxunuşlu düymə, yoxsa sadə?"
+   },
+   {
+    "type": "engage",
+    "say": "Faydalıdırsa, izlə, bəyən, yadda saxla və dostunla paylaş!"
+   }
+  ]
+ }
+}

@@ -2,7 +2,7 @@
  "id": "20270101",
  "title": "İlin ilk səhəri",
  "hook": "14 salat bir gecədə itdi!",
- "caption": "“Bu evdə qab yuyan yoxdur axı!” 😂 Sizdə bayram salatını kim bitirdi? 👇 Davamı sabah #bizimblok #azerbaycan #komediya #yeniil #aile",
+ "caption": "“Sizdən qab yuyan olmaz axı!” 😂 Sizdə bayram salatını kim bitirdi? 👇 Davamı sabah #bizimblok #azerbaycan #komediya #yeniil #aile",
  "scenes": [
   {
    "bg": "living",
@@ -94,7 +94,7 @@
     },
     {
      "who": "E",
-     "say": "Gözünü açma, yenə yedizdirəcək...",
+     "say": "Səsini çıxarma, yenə salat verəcək...",
      "tone": "[whispering]",
      "cam": {
       "on": "E",
@@ -316,7 +316,7 @@
     },
     {
      "who": "N",
-     "say": "Hə, bəs bu qabları kim yuyub? Bu evdə qab yuyan yoxdur axı!",
+     "say": "Bir dayanın! Qablar niyə belə təmizdir? Sizdən qab yuyan olmaz axı!",
      "tone": "[suspicious]",
      "quiet": true,
      "cam": {
@@ -368,7 +368,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Qurban baba, hələ də canlıdasınız?",
+     "say": "Qurban baba, bu telefon hələ də çəkir ki!",
      "tone": "[surprised]",
      "cam": {
       "wide": 1,
@@ -393,12 +393,12 @@
     },
     {
      "who": "A",
-     "say": "Burada yazırlar ki, papaqlı biri keçib!",
+     "say": "Burada yazırlar: papaqlı kişi qabları aparıb!",
      "tone": "[shocked]",
      "card": {
       "type": "chat",
       "title": "Baba yatır: canlı yayım",
-      "step": 0.45,
+      "step": 0.3,
       "rows": [
        [
         "Birinci izləyici",
@@ -417,7 +417,7 @@
         "Salatları aparır!"
        ]
       ],
-      "y0": 760
+      "y0": 880
      },
      "wait": 0.35
     },

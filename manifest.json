@@ -3,16 +3,6 @@
   {
    "file": null,
    "date": "2026-12-16",
-   "slot": "tip",
-   "topic": "Bilirdinmi: arxaya iki dəfə toxunub ekran şəkli — Settings → Accessibility → Touch → Back Tap → Double Tap → Screenshot (Apple Support)",
-   "cover": {
-    "variant": 1,
-    "palette": 2
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-16",
    "slot": "pm",
    "topic": "Apple köhnə Mac-lərə 200+ təhlükəsizlik düzəlişi: macOS Sequoia 15.8.4 (211), Tahoe 26.7.4 (205), iOS 26.7.4 (97); Intel Mac-lər macOS 27 almır (Mənbə: MacRumors, Apple Support)",
    "cover": {
@@ -479,6 +469,16 @@
    "date": "2026-12-31",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 31 dekabr · 129 tədbir"
+  },
+  {
+   "file": "v/20261231-pm-apple-discontinued-2026.mp4",
+   "date": "2026-12-31",
+   "slot": "pm",
+   "topic": "Apple 2026-da satışdan çıxardığı məhsullar: Mac Pro (mart, 20 il), iPhone 16 Plus (sentyabr), Pro Display XDR + $999 Pro Stand (mart), sadə AirPods 4 (sentyabr), köhnə silmə bezi $19 → yenisi $9 (avqust) (Mənbə: MacRumors 31 dek)",
+   "cover": {
+    "variant": 2,
+    "palette": 5
+   }
   }
  ]
 }

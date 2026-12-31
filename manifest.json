@@ -3,22 +3,6 @@
   {
    "file": null,
    "date": "2026-12-16",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 16 dekabr · 97 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-16",
-   "slot": "am",
-   "topic": "Counterpoint: 3-cü rüb 2026 — iPhone satışı −1%, gəliri +17%; orta topdan qiymət ilk dəfə $1000+ (+19%); iPhone 18 Pro $1199 (+$100), Pro Max $1299; Çində artım, ABŞ/Yaponiyada azalma; Apple dünya smartfon gəlirinin 50%-i (MacRumors 8 dek, MacDailyNews, Gizmochina)",
-   "cover": {
-    "variant": 4,
-    "palette": 5
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-16",
    "slot": "tip",
    "topic": "Bilirdinmi: arxaya iki dəfə toxunub ekran şəkli — Settings → Accessibility → Touch → Back Tap → Double Tap → Screenshot (Apple Support)",
    "cover": {
@@ -299,19 +283,19 @@
    }
   },
   {
-   "file": "v/20261223-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-23",
    "slot": "ep",
    "topic": "EventPulse evening: Sabah nə var? — Cümə axşamı, 24 dekabr · 86 tədbir"
   },
   {
-   "file": "v/20261223-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-23",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Çərşənbə, 23 dekabr · 78 tədbir"
   },
   {
-   "file": "v/20261223-tip-face-id-app-lock.mp4",
+   "file": null,
    "date": "2026-12-23",
    "slot": "tip",
    "topic": "Bilirdinmi: tək bir tətbiqi Face ID ilə kilidləmək — touch and hold app → Require Face ID (Apple Support)",
@@ -321,7 +305,7 @@
    }
   },
   {
-   "file": "v/20261223-pm-touch-macbook-slow.mp4",
+   "file": null,
    "date": "2026-12-23",
    "slot": "pm",
    "topic": "İlk toxunmalı (OLED) MacBook Pro-nun satışı zəif başlayıb (ZDNet Korea): $2899, mini-LED modeldən $400 baha, eyni M5 Pro çip; şayiə: 2027 payız M7 Pro/Max-da toxunma standart ola bilər (Mənbə: MacRumors 23 dek, 9to5Mac)",
@@ -483,6 +467,18 @@
     "variant": 1,
     "palette": 2
    }
+  },
+  {
+   "file": "v/20261231-ep-evening.mp4",
+   "date": "2026-12-31",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu nə var? — 2 yanvar – 3 yanvar · 103 tədbir"
+  },
+  {
+   "file": "v/20261231-ep-morning.mp4",
+   "date": "2026-12-31",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 31 dekabr · 129 tədbir"
   }
  ]
 }

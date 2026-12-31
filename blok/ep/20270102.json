@@ -1,0 +1,872 @@
+{
+ "id": "20270102",
+ "title": "14 çamadan",
+ "hook": "Çamadan borc istəyir!",
+ "caption": "İki günlüyə gəliblər, 14 çamadanla 🧳 Həsən dayı kimdən üzr istəyir? 👇 Davamı sabah #bizimblok #azerbaycan #komediya #qonsu #kesfet",
+ "names": {
+  "P": [
+   "Çamadan",
+   "#c1121f"
+  ],
+  "Q": [
+   "Tutuquşu",
+   "#2a8c4a"
+  ]
+ },
+ "v2": 1,
+ "talk": "B",
+ "scenes": [
+  {
+   "bg": "stair",
+   "story": true,
+   "music": "toy",
+   "cast": {
+    "H": {
+     "x": 850,
+     "y": 1540,
+     "mood": "shock"
+    },
+    "F": {
+     "x": 180,
+     "y": 1600,
+     "s": 1.12
+    },
+    "J": {
+     "x": 400,
+     "y": 1620,
+     "s": 1.08
+    }
+   },
+   "props": {
+    "w": {
+     "t": "bags",
+     "x": 470,
+     "y": 1500,
+     "n": 13,
+     "s": 0.92
+    },
+    "r": {
+     "t": "bag",
+     "x": 610,
+     "y": 1700,
+     "s": 1.05,
+     "c": "#d62839",
+     "voice": 1,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Ay aman, iki günə on dörd çamadan?!",
+     "tone": "[shocked]",
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     },
+     "sfx": "gasp"
+    },
+    {
+     "who": "F",
+     "say": "Baba, biz çox az şey götürmüşük də!",
+     "tone": "[sweet, innocent]",
+     "cam": {
+      "on": "F",
+      "z": 1.3
+     },
+     "set": {
+      "F": {
+       "arm": 0.8
+      },
+      "H": {
+       "mood": "ok"
+      }
+     }
+    },
+    {
+     "who": "J",
+     "say": "Baba, qırmızını açma ha! Orada heç nə yoxdur!",
+     "tone": "[nervous]",
+     "cam": {
+      "on": "J",
+      "z": 1.3
+     },
+     "set": {
+      "J": {
+       "arm": 0.9,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "P",
+     "say": "Yazmışam dəftərə, borcunu ver!",
+     "tone": "[grumpy]",
+     "off": true,
+     "muf": 1,
+     "quiet": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.3,
+      "x": 600,
+      "y": 1180
+     },
+     "sfx": "knock",
+     "delay": 0.3,
+     "set": {
+      "H": {
+       "mood": "shock"
+      },
+      "F": {
+       "mood": "shock"
+      },
+      "J": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.5
+    }
+   ]
+  },
+  {
+   "bg": "lift",
+   "floor": "2",
+   "story": true,
+   "music": "sneak",
+   "cast": {
+    "R": {
+     "x": 270,
+     "y": 1560,
+     "mood": "tired"
+    }
+   },
+   "props": {
+    "w": {
+     "t": "bags",
+     "x": 560,
+     "y": 1500,
+     "n": 12,
+     "s": 0.72
+    },
+    "r": {
+     "t": "bag",
+     "x": 560,
+     "y": 1690,
+     "s": 1.15,
+     "c": "#d62839",
+     "voice": 1,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "wait": 0.7,
+     "sfx": "beep",
+     "cam": {
+      "wide": 1,
+      "z": 1.08
+     }
+    },
+    {
+     "who": "P",
+     "say": "Yazmışam dəftərə, borcunu ver!",
+     "tone": "[grumpy]",
+     "off": true,
+     "muf": 1,
+     "quiet": true,
+     "floor": "3",
+     "cam": {
+      "wide": 1,
+      "z": 1.35,
+      "x": 500,
+      "y": 1200
+     },
+     "set": {
+      "R": {
+       "mood": "shock",
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Yaxşı da, əsəbiləşmə! Al, bu da beş manat!",
+     "tone": "[panicking]",
+     "cam": {
+      "wide": 1,
+      "z": 1.12
+     },
+     "set": {
+      "R": {
+       "arm": 0.7
+      }
+     },
+     "props": {
+      "m": {
+       "e": "💵",
+       "x": 560,
+       "y": 1470,
+       "s": 0.9,
+       "front": true,
+       "fall": 1,
+       "z": 1800
+      }
+     },
+     "sfx": "cash",
+     "sfxAt": 1.4
+    },
+    {
+     "who": "E",
+     "say": "Ay Rauf, sən çamadana niyə pul verirsən?",
+     "tone": "[confused]",
+     "floor": "4",
+     "set": {
+      "E": {
+       "fromX": 1300,
+       "x": 850,
+       "y": 1550
+      },
+      "R": {
+       "arm": 0.1,
+       "mood": "ok"
+      }
+     },
+     "move": 0.5,
+     "sfx": "ding",
+     "cam": {
+      "wide": 1,
+      "z": 1.08
+     }
+    },
+    {
+     "who": "P",
+     "say": "Sənin də adın dəftərdədir, qaçma görüm!",
+     "tone": "[grumpy]",
+     "off": true,
+     "muf": 1,
+     "quiet": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.3,
+      "x": 620,
+      "y": 1180
+     },
+     "set": {
+      "E": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "E",
+     "say": "Vay, dayı çamadana girib! Mən evdə yoxam!",
+     "tone": "[panicking]",
+     "cam": {
+      "on": "E",
+      "z": 1.3
+     },
+     "set": {
+      "E": {
+       "arm": 1,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Ay bala, mən buradayam ki.",
+     "tone": "[deadpan]",
+     "quiet": true,
+     "floor": "5",
+     "sfx": "ding",
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     },
+     "set": {
+      "R": {
+       "x": 190,
+       "s": 0.92
+      },
+      "E": {
+       "x": 430,
+       "s": 0.92,
+       "arm": 0.2
+      },
+      "H": {
+       "fromX": 1300,
+       "x": 860,
+       "y": 1550,
+       "mood": "ok"
+      }
+     },
+     "move": 0.35,
+     "delay": 0.3,
+     "wait": 0.55
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "music": "sneak",
+   "cast": {
+    "E": {
+     "x": 200,
+     "y": 1540,
+     "s": 0.95
+    },
+    "H": {
+     "x": 840,
+     "y": 1540
+    },
+    "J": {
+     "x": 470,
+     "y": 1620,
+     "s": 1.05
+    }
+   },
+   "props": {
+    "w": {
+     "t": "bags",
+     "x": 560,
+     "y": 1490,
+     "n": 8,
+     "s": 0.66
+    },
+    "r": {
+     "t": "bag",
+     "x": 660,
+     "y": 1720,
+     "s": 0.95,
+     "c": "#d62839",
+     "voice": 1,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "Deməli, orada ikinci Həsən dayı var!",
+     "tone": "[whispering, serious]",
+     "card": {
+      "type": "xray"
+     },
+     "wait": 0.25
+    },
+    {
+     "who": "H",
+     "say": "Çəkilin görüm, hamısını açıram!",
+     "tone": "[serious]",
+     "cam": {
+      "on": "H",
+      "z": 1.25
+     },
+     "set": {
+      "H": {
+       "arm": 0.8
+      }
+     }
+    },
+    {
+     "wait": 1.25,
+     "sfx": [
+      "pop",
+      "boing"
+     ],
+     "cam": {
+      "wide": 1,
+      "z": 1.06
+     },
+     "props": {
+      "a": {
+       "e": "⛱️",
+       "x": 330,
+       "y": 1380,
+       "s": 1.5,
+       "front": true,
+       "fall": 1
+      },
+      "b": {
+       "e": "🩴",
+       "x": 560,
+       "y": 1310,
+       "s": 1.0,
+       "front": true,
+       "fall": 1
+      },
+      "c": {
+       "e": "🕶️",
+       "x": 760,
+       "y": 1180,
+       "s": 1.0,
+       "front": true,
+       "fall": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Ay bala, qışda çimərlik çətiri nə gəzir?",
+     "tone": "[confused]",
+     "cam": {
+      "wide": 1,
+      "z": 1.12
+     },
+     "set": {
+      "J": {
+       "mood": "shock"
+      },
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.2
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "music": "none",
+   "cast": {
+    "H": {
+     "x": 850,
+     "y": 1540
+    },
+    "F": {
+     "x": 170,
+     "y": 1600,
+     "s": 1.12
+    },
+    "J": {
+     "x": 390,
+     "y": 1620,
+     "s": 1.08
+    }
+   },
+   "props": {
+    "r": {
+     "t": "bag",
+     "x": 610,
+     "y": 1700,
+     "s": 1.25,
+     "c": "#d62839",
+     "voice": 1,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Qaldı bu qırmızı. Çıx görüm, kimsən?",
+     "tone": "[suspicious, quiet]",
+     "quiet": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.15,
+      "x": 640,
+      "y": 1080
+     }
+    },
+    {
+     "wait": 1.0,
+     "quiet": true,
+     "sfx": [
+      "door",
+      "sting"
+     ],
+     "props": {
+      "r": {
+       "open": 1
+      },
+      "pq": {
+       "t": "parrot",
+       "x": 610,
+       "y": 1480,
+       "s": 1.15,
+       "front": true,
+       "z": 1600
+      }
+     },
+     "set": {
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.35,
+      "x": 620,
+      "y": 1130
+     }
+    },
+    {
+     "who": "Q",
+     "say": "Yazmışam dəftərə, borcunu ver!",
+     "tone": "[grumpy]",
+     "off": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.35,
+      "x": 620,
+      "y": 1130
+     }
+    },
+    {
+     "who": "H",
+     "say": "Bu ki... mənim səsimdir!",
+     "tone": "[stunned]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.4
+     },
+     "wait": 0.15
+    },
+    {
+     "who": "J",
+     "say": "Hə də! Nə eşitsə, onu təkrar eləyir!",
+     "tone": "[excited]",
+     "cam": {
+      "on": "J",
+      "z": 1.35
+     },
+     "set": {
+      "J": {
+       "arm": 0.9,
+       "mood": "ok"
+      }
+     }
+    },
+    {
+     "who": "F",
+     "say": "Sənin üçün darıxanda ona qulaq asırıq, baba.",
+     "tone": "[soft, sweet]",
+     "cam": {
+      "on": "F",
+      "z": 1.45
+     },
+     "emote": {
+      "F": "💛"
+     },
+     "set": {
+      "F": {
+       "arm": 0.4
+      }
+     },
+     "wait": 0.4
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "music": "calm",
+   "cast": {
+    "H": {
+     "x": 780,
+     "y": 1540,
+     "mood": "ok"
+    },
+    "F": {
+     "x": 190,
+     "y": 1600,
+     "s": 1.12
+    },
+    "J": {
+     "x": 410,
+     "y": 1620,
+     "s": 1.08
+    }
+   },
+   "props": {
+    "a": {
+     "e": "⛱️",
+     "x": 560,
+     "y": 1330,
+     "s": 1.5
+    },
+    "r": {
+     "t": "bag",
+     "x": 960,
+     "y": 1720,
+     "s": 0.9,
+     "c": "#d62839",
+     "voice": 1,
+     "front": true,
+     "open": 1
+    },
+    "pq": {
+     "t": "parrot",
+     "x": 960,
+     "y": 1560,
+     "s": 0.85,
+     "front": true,
+     "z": 1600
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Ay qurban olum... Bəs çətir nəyə lazımdır?",
+     "tone": "[tender]",
+     "cam": {
+      "on": "H",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "F",
+     "say": "Baba, iki gün də! Bir gün qış, bir gün yay!",
+     "tone": "[very sweet, innocent]",
+     "cam": {
+      "on": "F",
+      "z": 1.4
+     },
+     "set": {
+      "F": {
+       "arm": 1,
+       "jump": 1
+      }
+     },
+     "sfx": "ding",
+     "wait": 0.3
+    },
+    {
+     "who": "H",
+     "say": "Dəftərə yazıram: iki gün. Yəni yaya qədər.",
+     "tone": "[melting, tender]",
+     "card": {
+      "type": "list",
+      "title": "QONAQLAR",
+      "step": 0.35,
+      "mark": 3,
+      "y0": 0,
+      "rows": [
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "Fidan, Tunar",
+        "2 gün"
+       ],
+       [
+        "Yəni:",
+        "yaya qədər"
+       ]
+      ]
+     },
+     "wait": 0.35
+    },
+    {
+     "who": "R",
+     "say": "Ay dayı, bəs mənim beş manatım?",
+     "tone": "[embarrassed]",
+     "set": {
+      "F": null,
+      "J": null,
+      "R": {
+       "fromX": -250,
+       "x": 270,
+       "y": 1560
+      }
+     },
+     "move": 0.4,
+     "cam": {
+      "wide": 1,
+      "z": 1.1
+     }
+    },
+    {
+     "who": "H",
+     "say": "Onu... sonra verərəm də.",
+     "tone": "[awkward]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.35
+     }
+    },
+    {
+     "who": "Q",
+     "say": "Yazmışam dəftərə, borcunu ver!",
+     "tone": "[grumpy]",
+     "off": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.12
+     },
+     "set": {
+      "H": {
+       "mood": "shock",
+       "jump": 1
+      },
+      "R": {
+       "arm": 1,
+       "mood": "ok"
+      }
+     },
+     "sfx": "laugh",
+     "sfxAt": 2.0,
+     "wait": 0.45
+    }
+   ]
+  },
+  {
+   "tag": 1,
+   "bg": "bedroom",
+   "music": "sneak",
+   "night": 0.4,
+   "cast": {
+    "F": {
+     "x": 250,
+     "y": 1600,
+     "s": 1.15,
+     "hold": "📱",
+     "arm": 0.7
+    },
+    "H": {
+     "x": 650,
+     "y": 1540
+    }
+   },
+   "props": {
+    "pq": {
+     "t": "parrot",
+     "x": 900,
+     "y": 1700,
+     "s": 1.0,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "F",
+     "say": "Baba, bu şəkildəki ikinci oğlan o biri babadır?",
+     "tone": "[curious, soft]",
+     "card": {
+      "type": "photo",
+      "phase": "boy",
+      "from": "wall"
+     }
+    },
+    {
+     "wait": 1.4,
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.5
+     },
+     "set": {
+      "H": {
+       "mood": "tired"
+      }
+     }
+    },
+    {
+     "wait": 0.7,
+     "quiet": true,
+     "sfx": "steps",
+     "set": {
+      "H": {
+       "x": 1400
+      }
+     },
+     "move": 0.8,
+     "cam": {
+      "wide": 1,
+      "z": 1.06
+     }
+    },
+    {
+     "who": "Q",
+     "say": "Bağışla məni... On ildir deyə bilmirəm.",
+     "tone": "[sad, quiet]",
+     "off": true,
+     "quiet": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.5,
+      "x": 860,
+      "y": 1290
+     },
+     "set": {
+      "F": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.7
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Kimdən üzr",
+   "istəyir?"
+  ],
+  "say": "Həsən dayı kimdən üzr istəyir? Fikrini yaz, davamı sabah!",
+  "cta": "Davamı sabah",
+  "cast": [
+   "F",
+   "H",
+   "J"
+  ],
+  "pose": {
+   "H": {
+    "mood": "tired"
+   }
+  },
+  "colors": [
+   "#1f4e5f",
+   "#2a6478"
+  ]
+ },
+ "cover": {
+  "title": [
+   "ÇAMADAN",
+   "DANIŞIR!"
+  ],
+  "colors": [
+   "#1f4e5f",
+   "#2a6478"
+  ],
+  "back": [
+   {
+    "t": "bags",
+    "x": 560,
+    "y": 1500,
+    "n": 13,
+    "s": 0.9
+   }
+  ],
+  "cast": [
+   {
+    "id": "R",
+    "x": 230,
+    "y": 1680,
+    "mood": "shock",
+    "arm": 0.9
+   },
+   {
+    "id": "H",
+    "x": 870,
+    "y": 1670,
+    "s": 0.95,
+    "mood": "shock",
+    "f": -1
+   }
+  ],
+  "front": [
+   {
+    "t": "bag",
+    "x": 550,
+    "y": 1740,
+    "s": 1.35
+   }
+  ]
+ }
+}

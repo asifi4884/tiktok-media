@@ -106,5 +106,17 @@
   "owner": "ad0f1b61f6ff46c837986f11c05d35edee980c0766f2d7d26d0df5e492ff5c0c",
   "name": "Dede Hasan - Deep, Wise & Warm",
   "speed": 1.0
+ },
+ "P": {
+  "voice": "cRLl2R4P8bz5mqReHveQ",
+  "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+  "name": "Tural Tahirli - Azerbaijani Narrator",
+  "speed": 1.05
+ },
+ "Q": {
+  "voice": "cRLl2R4P8bz5mqReHveQ",
+  "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+  "name": "Tural Tahirli - Azerbaijani Narrator",
+  "speed": 1.05
  }
 }

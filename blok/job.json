@@ -1,19 +1,291 @@
 {
  "mode": "tts",
- "name": "ep_20270101r4",
+ "name": "ep_20270102",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v1145559bc3ef",
-   "who": "N",
-   "voice": "ZgfahluxUmUzBjjL81NN",
-   "owner": "7c6cca692da713287a1d9601ee89fe6b4ff9724c645410c1b179a6b9d869db2a",
-   "vname": "Babushka Valya - Grandma Storyteller",
-   "text": "[suspicious, casual] Bir dayanın! Bu qablar niyə tərtəmizdi? Sizin heç biriniz qab yumur axı!",
+   "id": "vbcade0ff876b",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[shocked, casual] Ay aman, iki günə on dörd çamadan?!",
    "settings": {
     "stability": 0.3,
     "similarity_boost": 0.75
    }
+  },
+  {
+   "id": "v313dede690e7",
+   "who": "F",
+   "voice": "XJ2fW4ybq7HouelYYGcL",
+   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+   "vname": "Cherry Twinkle - Bubbly and Sweet",
+   "text": "[sweet, innocent, casual] Baba, biz çox az şey götürmüşük də!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v51df94780e1e",
+   "who": "J",
+   "voice": "XjGYkUkzth8BPs29fmcV",
+   "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
+   "vname": "Teddy Twinkle - Cute Cartoon",
+   "text": "[nervous, casual] Baba, qırmızını açma ha! Orada heç nə yoxdu!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v515390916eb0",
+   "who": "P",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[grumpy, casual] Yazmışam dəftərə, borcunu vér!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v9d1d288412e5",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[panicking, casual] Yaxşı da, əsəbiləşmə! Al, bu da beş manat!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v7886ab5b03c9",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[confused, casual] Ay Rauf, sən çamadana niyə pul vérirsən?",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "veb265c3f1e6c",
+   "who": "P",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[grumpy, casual] Sənin də adın dəftərdədi, qaçma görüm!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v06ead4d54eff",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[panicking, casual] Vay, dayı çamadana girib! Mən evdə yoxam!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v239686ff7513",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[deadpan, casual] Ay bala, mən buradayam ki.",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "vcc00173f9554",
+   "who": "E",
+   "voice": "ocQBuvVZ5pyrWVLjoczx",
+   "owner": "db033d51f0095d404774c38e200483698ed0546c3c8243278eaea27d3ae9ef6e",
+   "vname": "Yusif - Confident Azerbaijani Commercial",
+   "text": "[whispering, serious, casual] Deməli, orda ikinci Həsən dayı var!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v0f422a640703",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[serious, casual] Çəkilin görüm, hamısını açıram!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v1abd34362a1a",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[confused, casual] Ay bala, qışda çimərlik çətiri nə gəzir?",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "va0631ac0397b",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[suspicious, quiet, casual] Qaldı bu qırmızı. Çıx görüm, kimsən?",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v313deb6d5387",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[stunned, casual] Bu ki... mənim səsimdi!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v12414b5d5390",
+   "who": "J",
+   "voice": "XjGYkUkzth8BPs29fmcV",
+   "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
+   "vname": "Teddy Twinkle - Cute Cartoon",
+   "text": "[excited, casual] Hə də! Nə eşitsə, onu təkrar eləyir!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "vf192cfb4dca5",
+   "who": "F",
+   "voice": "XJ2fW4ybq7HouelYYGcL",
+   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+   "vname": "Cherry Twinkle - Bubbly and Sweet",
+   "text": "[soft, sweet, casual] Sənin üçün darıxanda ona qulaq asırıq, baba.",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v8a17fe977cf4",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[tender, casual] Ay qurban olum... Bəs çətir nəyə lazımdı?",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "vf336043d5624",
+   "who": "F",
+   "voice": "XJ2fW4ybq7HouelYYGcL",
+   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+   "vname": "Cherry Twinkle - Bubbly and Sweet",
+   "text": "[very sweet, innocent, casual] Baba, iki gün də! Bir gün qış, bir gün yay!",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v146fa6a80b9e",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[melting, tender, casual] Dəftərə yazıram: iki gün. Yəni yaya qədər.",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v7b6b9242105a",
+   "who": "R",
+   "voice": "4sx2LsYKm5rsXZyU31ja",
+   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
+   "vname": "Volkan - Warm, Male Narrator",
+   "text": "[embarrassed, casual] Ay dayı, bəs mənim beş manatım?",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v8b9ee449cba2",
+   "who": "H",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[awkward, casual] Onu... sonra vérərəm də.",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v9bc2344b59d4",
+   "who": "F",
+   "voice": "XJ2fW4ybq7HouelYYGcL",
+   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
+   "vname": "Cherry Twinkle - Bubbly and Sweet",
+   "text": "[curious, soft, casual] Baba, bu şəkildəki ikinci oğlan o biri babadı?",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v936e0b308474",
+   "who": "Q",
+   "voice": "cRLl2R4P8bz5mqReHveQ",
+   "owner": "95f0b41c27c89106fe012f188eaaaf340ebfa25f4dadb7c79e47cf495f7671d9",
+   "vname": "Tural Tahirli - Azerbaijani Narrator",
+   "text": "[sad, quiet, casual] Bağışla məni... On ildi deyə bilmirəm.",
+   "settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75
+   }
+  },
+  {
+   "id": "v29b13495c98f",
+   "who": "D",
+   "voice": "Nixt8tE3wPMyiOvLshXG",
+   "owner": "7df555c165ebea50a1fca970cc21267d0f0672124f9a86532033e078bbc99273",
+   "vname": "Ruslan - Cinematic Azerbaijani",
+   "text": "Həsən dayı kimdən üzr istəyir? Fikrini yaz, davamı sabah!"
   }
  ]
 }

@@ -97,7 +97,7 @@ def load(i,k):
 def build():
     A=align(); TL=[];C=[];t=0;out=[]
     def speak(b,s0):
-        i=vid(b); k=(b.get('speed') or VO[b['who']].get('speed',1.06))*(1.04 if SET(b) else 1); a=A[i]; y,cs=load(i,k); d=len(y)/SR; mp=lambda x:s0+float(cs[min(len(cs)-1,max(0,int(x/k*SR)))])
+        i=vid(b); k=(b.get('speed') or VO[b['who']].get('speed',1.06))*(1.04 if SET(b) else 1); a=A[i]; y,cs=load(i,k); y=lfilter(*butter(2,1500/(SR/2)),y)*1.35 if b.get('muf') else y; d=len(y)/SR; mp=lambda x:s0+float(cs[min(len(cs)-1,max(0,int(x/k*SR)))])
         dep=0;ws=[];vis=[];cur=None
         for c,p,q in zip(a['characters'],a['character_start_times_seconds'],a['character_end_times_seconds']):
             if c=='[':dep=1

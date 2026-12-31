@@ -1,51 +1,15 @@
 {
  "mode": "tts",
- "name": "ep_20270102r3",
+ "name": "ep_20270102r4",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v95a55c571bd1",
+   "id": "v7ac2ed7e3c7f",
    "who": "J",
    "voice": "XjGYkUkzth8BPs29fmcV",
    "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
    "vname": "Teddy Twinkle - Cute Cartoon",
-   "text": "[excited, casual] Bu oyuncaq hər sözü təkrar edi!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v4b9ffbbcd067",
-   "who": "F",
-   "voice": "XJ2fW4ybq7HouelYYGcL",
-   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
-   "vname": "Cherry Twinkle - Bubbly and Sweet",
-   "text": "[soft, sweet, casual] Baba, sən olmayanda bunu açıb dinləyirik.",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v89fac5fd3479",
-   "who": "R",
-   "voice": "4sx2LsYKm5rsXZyU31ja",
-   "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
-   "vname": "Volkan - Warm, Male Narrator",
-   "text": "[embarrassed, casual] Ay dayı, mən beş manat vérmişdim axı!",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v308411533911",
-   "who": "F",
-   "voice": "XJ2fW4ybq7HouelYYGcL",
-   "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
-   "vname": "Cherry Twinkle - Bubbly and Sweet",
-   "text": "[curious, soft, casual] Baba, şəkildəki oğlan on yeddidəki babadı?",
+   "text": "[excited, casual] Bu oyuncaq nə eşitsə, onu deyir!",
    "settings": {
     "stability": 0.3,
     "similarity_boost": 0.75

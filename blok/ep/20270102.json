@@ -160,7 +160,7 @@
    },
    "beats": [
     {
-     "wait": 0.7,
+     "wait": 0.4,
      "sfx": "beep",
      "cam": {
       "wide": 1,
@@ -177,9 +177,7 @@
      "floor": "3",
      "cam": {
       "wide": 1,
-      "z": 1.35,
-      "x": 500,
-      "y": 1200
+      "z": 1.1
      },
      "set": {
       "R": {
@@ -240,16 +238,14 @@
     },
     {
      "who": "P",
-     "say": "Sənin də adın dəftərdədir, qaçma görüm!",
+     "say": "Sənin də adın dəftərdədir!",
      "tone": "[grumpy]",
      "off": true,
      "muf": 1,
      "quiet": true,
      "cam": {
       "wide": 1,
-      "z": 1.3,
-      "x": 620,
-      "y": 1180
+      "z": 1.08
      },
      "set": {
       "E": {
@@ -335,9 +331,9 @@
     },
     "r": {
      "t": "bag",
-     "x": 660,
-     "y": 1720,
-     "s": 0.95,
+     "x": 930,
+     "y": 1730,
+     "s": 0.85,
      "c": "#d62839",
      "voice": 1,
      "front": true
@@ -351,24 +347,10 @@
      "card": {
       "type": "xray"
      },
-     "wait": 0.25
+     "wait": 0.05
     },
     {
-     "who": "H",
-     "say": "Çəkilin görüm, hamısını açıram!",
-     "tone": "[serious]",
-     "cam": {
-      "on": "H",
-      "z": 1.25
-     },
-     "set": {
-      "H": {
-       "arm": 0.8
-      }
-     }
-    },
-    {
-     "wait": 1.25,
+     "wait": 1.05,
      "sfx": [
       "pop",
       "boing"
@@ -380,27 +362,33 @@
      "props": {
       "a": {
        "e": "⛱️",
-       "x": 330,
-       "y": 1380,
-       "s": 1.5,
+       "x": 205,
+       "y": 1500,
+       "s": 2.1,
        "front": true,
        "fall": 1
       },
       "b": {
        "e": "🩴",
-       "x": 560,
-       "y": 1310,
+       "x": 640,
+       "y": 1740,
        "s": 1.0,
        "front": true,
        "fall": 1
       },
       "c": {
        "e": "🕶️",
-       "x": 760,
-       "y": 1180,
+       "x": 300,
+       "y": 1740,
        "s": 1.0,
        "front": true,
        "fall": 1
+      }
+     },
+     "set": {
+      "E": null,
+      "H": {
+       "arm": 0.8
       }
      }
     },
@@ -468,7 +456,7 @@
      }
     },
     {
-     "wait": 1.0,
+     "wait": 0.85,
      "quiet": true,
      "sfx": [
       "door",
@@ -481,10 +469,11 @@
       "pq": {
        "t": "parrot",
        "x": 610,
-       "y": 1480,
-       "s": 1.15,
+       "y": 1466,
+       "s": 1.0,
        "front": true,
-       "z": 1600
+       "z": 1800,
+       "nt": 1
       }
      },
      "set": {
@@ -524,7 +513,7 @@
     },
     {
      "who": "J",
-     "say": "Hə də! Nə eşitsə, onu təkrar eləyir!",
+     "say": "O, hər eşitdiyini təkrar eləyir!",
      "tone": "[excited]",
      "cam": {
       "on": "J",
@@ -539,7 +528,7 @@
     },
     {
      "who": "F",
-     "say": "Sənin üçün darıxanda ona qulaq asırıq, baba.",
+     "say": "Baba, sənsiz qalanda buna qulaq asırıq.",
      "tone": "[soft, sweet]",
      "cam": {
       "on": "F",
@@ -562,7 +551,7 @@
    "music": "calm",
    "cast": {
     "H": {
-     "x": 780,
+     "x": 740,
      "y": 1540,
      "mood": "ok"
     },
@@ -580,15 +569,15 @@
    "props": {
     "a": {
      "e": "⛱️",
-     "x": 560,
-     "y": 1330,
-     "s": 1.5
+     "x": 530,
+     "y": 1480,
+     "s": 1.7
     },
     "r": {
      "t": "bag",
-     "x": 960,
+     "x": 930,
      "y": 1720,
-     "s": 0.9,
+     "s": 0.8,
      "c": "#d62839",
      "voice": 1,
      "front": true,
@@ -596,11 +585,12 @@
     },
     "pq": {
      "t": "parrot",
-     "x": 960,
-     "y": 1560,
-     "s": 0.85,
+     "x": 930,
+     "y": 1568,
+     "s": 0.72,
      "front": true,
-     "z": 1600
+     "z": 1800,
+     "nt": 1
     }
    },
    "beats": [
@@ -663,7 +653,7 @@
     },
     {
      "who": "R",
-     "say": "Ay dayı, bəs mənim beş manatım?",
+     "say": "Dayı, mənim beş manatımı qaytarın da!",
      "tone": "[embarrassed]",
      "set": {
       "F": null,
@@ -697,7 +687,7 @@
      "off": true,
      "cam": {
       "wide": 1,
-      "z": 1.12
+      "z": 1.04
      },
      "set": {
       "H": {
@@ -745,7 +735,7 @@
    "beats": [
     {
      "who": "F",
-     "say": "Baba, bu şəkildəki ikinci oğlan o biri babadır?",
+     "say": "Baba, ikinci oğlan o biri babadır?",
      "tone": "[curious, soft]",
      "card": {
       "type": "photo",
@@ -754,7 +744,7 @@
      }
     },
     {
-     "wait": 1.4,
+     "wait": 1.2,
      "quiet": true,
      "cam": {
       "on": "H",
@@ -767,7 +757,7 @@
      }
     },
     {
-     "wait": 0.7,
+     "wait": 0.6,
      "quiet": true,
      "sfx": "steps",
      "set": {
@@ -789,9 +779,9 @@
      "quiet": true,
      "cam": {
       "wide": 1,
-      "z": 1.5,
-      "x": 860,
-      "y": 1290
+      "z": 1.22,
+      "x": 600,
+      "y": 1180
      },
      "set": {
       "F": {
@@ -805,8 +795,8 @@
  ],
  "end": {
   "ask": [
-   "Kimdən üzr",
-   "istəyir?"
+   "Həsən dayı kimdən",
+   "üzr istəyir?"
   ],
   "say": "Həsən dayı kimdən üzr istəyir? Fikrini yaz, davamı sabah!",
   "cta": "Davamı sabah",
@@ -868,5 +858,6 @@
     "s": 1.35
    }
   ]
- }
+ },
+ "hookY": 1290
 }

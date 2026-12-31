@@ -513,7 +513,7 @@
     },
     {
      "who": "J",
-     "say": "O, hər eşitdiyini təkrar eləyir!",
+     "say": "Bu oyuncaq hər sözü təkrar edir!",
      "tone": "[excited]",
      "cam": {
       "on": "J",
@@ -528,7 +528,7 @@
     },
     {
      "who": "F",
-     "say": "Baba, sənsiz qalanda buna qulaq asırıq.",
+     "say": "Baba, sən olmayanda bunu açıb dinləyirik.",
      "tone": "[soft, sweet]",
      "cam": {
       "on": "F",
@@ -653,7 +653,7 @@
     },
     {
      "who": "R",
-     "say": "Dayı, mənim beş manatımı qaytarın da!",
+     "say": "Ay dayı, mən beş manat vermişdim axı!",
      "tone": "[embarrassed]",
      "set": {
       "F": null,
@@ -735,7 +735,7 @@
    "beats": [
     {
      "who": "F",
-     "say": "Baba, ikinci oğlan o biri babadır?",
+     "say": "Baba, şəkildəki oğlan on yeddidəki babadır?",
      "tone": "[curious, soft]",
      "card": {
       "type": "photo",

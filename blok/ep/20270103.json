@@ -1,0 +1,762 @@
+{
+ "id": "20270103",
+ "title": "İdman zalı",
+ "hook": "Elvin 12 km qaçıb?!",
+ "v2": 1,
+ "talk": "B",
+ "caption": "Elvin bir metr qaçmayıb, amma birinci yerdədir 🏃 Zala yazılıb getməyən dostunu çağır 👇 Açarı kim götürdü? Davamı sabah #bizimblok #azerbaycan #komediya #idman #qonsu",
+ "scenes": [
+  {
+   "bg": "gym",
+   "story": true,
+   "music": "toy",
+   "cast": {
+    "V": {
+     "x": 215,
+     "y": 1590,
+     "z": 1600
+    },
+    "R": {
+     "x": 880,
+     "y": 1570,
+     "z": 1590
+    },
+    "E": {
+     "x": 590,
+     "y": 1560,
+     "z": 1595,
+     "hold": "📱",
+     "arm": 0.3
+    }
+   },
+   "props": {
+    "rn": {
+     "t": "runner",
+     "x": 430,
+     "y": 1400,
+     "s": 0.5,
+     "towel": 1,
+     "v": 1,
+     "d": "12 km"
+    },
+    "hk": {
+     "t": "hook",
+     "x": 1000,
+     "y": 1290,
+     "s": 0.8,
+     "key": 1
+    },
+    "bd": {
+     "t": "board",
+     "x": 800,
+     "y": 1010,
+     "s": 0.8,
+     "rows": [
+      "ELVİN|12 km",
+      "SEVDA|5 km",
+      "ARZU|3 km"
+     ]
+    }
+   },
+   "beats": [
+    {
+     "who": "V",
+     "say": "Ay Elvin, on iki kilometr qaçmısan! Birinci yer sənindir!",
+     "tone": "[excited]",
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     },
+     "set": {
+      "V": {
+       "arm": 0.9
+      }
+     },
+     "sfx": "ding"
+    },
+    {
+     "who": "R",
+     "say": "Necə yəni qaçıb? O, cəmi qırx dənə şəkil çəkib axı!",
+     "tone": "[confused]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "E",
+     "say": "Rauf, sus də! Birinciyə hədiyyə verirlər!",
+     "tone": "[whispering, sly]",
+     "cam": {
+      "on": "E",
+      "z": 1.4
+     },
+     "set": {
+      "E": {
+       "mood": "sly"
+      }
+     }
+    },
+    {
+     "who": "V",
+     "say": "Onda gəl, hamının qabağında bir də qaç görüm!",
+     "tone": "[cheerful]",
+     "cam": {
+      "wide": 1,
+      "z": 1.1
+     },
+     "set": {
+      "E": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "wait": 0.45,
+     "sfx": "sting",
+     "sfxAt": 2.3
+    }
+   ]
+  },
+  {
+   "bg": "gym",
+   "story": true,
+   "music": "play",
+   "cast": {
+    "E": {
+     "x": 560,
+     "y": 1500,
+     "z": 1510,
+     "run": 0.35
+    },
+    "R": {
+     "x": 930,
+     "y": 1590,
+     "s": 0.95,
+     "z": 1700,
+     "look": "L"
+    },
+    "V": {
+     "x": 150,
+     "y": 1590,
+     "s": 0.92,
+     "z": 1700,
+     "look": "R"
+    }
+   },
+   "props": {
+    "rn": {
+     "t": "runner",
+     "x": 270,
+     "y": 1385,
+     "s": 0.42,
+     "towel": 1,
+     "v": 1,
+     "d": "12 km"
+    },
+    "ml": {
+     "t": "mill",
+     "x": 560,
+     "y": 1580,
+     "s": 1.1,
+     "v": 1,
+     "d": "1"
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "Bu mənim üçün nədir ki! Ən yavaşından başla də...",
+     "tone": "[proud]",
+     "cam": {
+      "wide": 1,
+      "z": 1.1
+     }
+    },
+    {
+     "who": "R",
+     "say": "Yavaş düyməsi hansıdır burada? Deyəsən, bu idi...",
+     "tone": "[unsure]",
+     "cam": {
+      "wide": 1,
+      "z": 1.1,
+      "x": 640,
+      "y": 1000
+     },
+     "set": {
+      "R": {
+       "arm": 0.75
+      }
+     }
+    },
+    {
+     "who": "E",
+     "say": "Ay Rauf, saxla bunu! Hədiyyə istəmirəm!",
+     "tone": "[panicking]",
+     "cam": {
+      "wide": 1,
+      "z": 1.2,
+      "x": 560,
+      "y": 1040
+     },
+     "fx": [
+      "shake"
+     ],
+     "sfx": "rewind",
+     "set": {
+      "E": {
+       "mood": "shock",
+       "run": 2.2
+      },
+      "R": {
+       "mood": "shock",
+       "arm": 0.1
+      }
+     },
+     "props": {
+      "ml": {
+       "v": 4,
+       "d": "25"
+      }
+     }
+    },
+    {
+     "wait": 0.75,
+     "cam": {
+      "wide": 1,
+      "z": 1.04
+     },
+     "quiet": true,
+     "sfx": [
+      "whoosh",
+      "crash"
+     ],
+     "sfxAt": 0.25,
+     "set": {
+      "E": {
+       "x": -420,
+       "y": 1380,
+       "rot": -70
+      }
+     },
+     "move": 0.4
+    },
+    {
+     "who": "V",
+     "say": "Cəmi on metr... Bəs on iki kilometri kim qaçıb?",
+     "tone": "[suspicious]",
+     "quiet": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.12,
+      "x": 430,
+      "y": 1040
+     },
+     "set": {
+      "E": null,
+      "V": {
+       "mood": "ok"
+      }
+     },
+     "props": {
+      "ml": {
+       "v": 0,
+       "d": "10 m"
+      }
+     },
+     "wait": 0.35
+    }
+   ]
+  },
+  {
+   "bg": "gym",
+   "music": "sneak",
+   "cast": {
+    "R": {
+     "x": 280,
+     "y": 1570
+    },
+    "E": {
+     "x": 780,
+     "y": 1570,
+     "hold": "📱",
+     "arm": 0.7
+    }
+   },
+   "props": {
+    "hk": {
+     "t": "hook",
+     "x": 1000,
+     "y": 1290,
+     "s": 0.8,
+     "key": 1
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Gəl sənin şəkillərinə baxaq, güzgüdə hamı görünür.",
+     "tone": "[curious]",
+     "cam": {
+      "wide": 1,
+      "z": 1.12
+     }
+    },
+    {
+     "who": "E",
+     "say": "Bax, burada lap yaxşı çıxmışam! Burada da!",
+     "tone": "[proud]",
+     "card": {
+      "type": "selfie",
+      "n0": 33,
+      "n1": 40
+     }
+    },
+    {
+     "who": "R",
+     "say": "Özünə baxma, arxaya bax! Dəsmallı adamı görürsən?",
+     "tone": "[suspicious]",
+     "card": {
+      "type": "selfie",
+      "n0": 40,
+      "n1": 40,
+      "focus": "run"
+     }
+    },
+    {
+     "who": "E",
+     "say": "Mənim kartımla qaçır ki! Əlində də... dəftər var?!",
+     "tone": "[shocked]",
+     "card": {
+      "type": "selfie",
+      "n0": 40,
+      "n1": 40,
+      "focus": "book",
+      "from": "run"
+     },
+     "wait": 0.35,
+     "sfx": "sting",
+     "sfxAt": 2.0
+    }
+   ]
+  },
+  {
+   "bg": "gym",
+   "music": "none",
+   "cast": {
+    "H": {
+     "x": 560,
+     "y": 1492,
+     "z": 1500,
+     "run": 1,
+     "towel": 1,
+     "book": true,
+     "arm": 0.5,
+     "look": "R"
+    },
+    "R": {
+     "x": 215,
+     "y": 1590,
+     "s": 0.95,
+     "z": 1700,
+     "look": "R"
+    },
+    "E": {
+     "x": 900,
+     "y": 1590,
+     "s": 0.95,
+     "z": 1700,
+     "look": "L",
+     "mood": "shock"
+    }
+   },
+   "props": {
+    "ml": {
+     "t": "mill",
+     "x": 560,
+     "y": 1580,
+     "s": 1.15,
+     "v": 1,
+     "d": "12 km"
+    }
+   },
+   "beats": [
+    {
+     "wait": 0.9,
+     "quiet": true,
+     "sfx": "gasp",
+     "cam": {
+      "wide": 1,
+      "z": 1.15,
+      "x": 560,
+      "y": 1040
+     },
+     "set": {
+      "H": {
+       "towel": 2,
+       "jump": 1
+      },
+      "R": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Nə baxırsınız? Abunənin pulunu mən vermişəm! Sən gəlmirsən, heyf deyil?",
+     "tone": "[grumpy]",
+     "cam": {
+      "wide": 1,
+      "z": 1.12,
+      "x": 580,
+      "y": 1040
+     },
+     "set": {
+      "R": {
+       "mood": "ok"
+      }
+     }
+    },
+    {
+     "who": "R",
+     "say": "Yaxşı da, ay dayı... bəs siz kimdən qaçırsınız belə?",
+     "tone": "[soft, curious]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     },
+     "set": {
+      "E": {
+       "mood": "ok"
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Heç kimdən... Nəvələrin dalınca qaçıram. Çata bilmirəm.",
+     "tone": "[tender, quiet]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.35
+     },
+     "set": {
+      "H": {
+       "run": 0.35,
+       "book": false,
+       "arm": 0.1
+      }
+     },
+     "props": {
+      "ml": {
+       "v": 0.35
+      }
+     },
+     "wait": 0.4
+    },
+    {
+     "who": "V",
+     "say": "Bu da hədiyyəniz: Elvinə daha bir illik abunə!",
+     "tone": "[cheerful]",
+     "cam": {
+      "wide": 1,
+      "z": 1.06
+     },
+     "set": {
+      "R": null,
+      "H": {
+       "run": 0
+      },
+      "V": {
+       "fromX": -250,
+       "x": 200,
+       "y": 1590,
+       "s": 0.95,
+       "z": 1700,
+       "arm": 0.9
+      }
+     },
+     "props": {
+      "ml": {
+       "v": 0
+      },
+      "gf": {
+       "t": "gift",
+       "x": 880,
+       "y": 1730,
+       "s": 1.1,
+       "front": true,
+       "fall": 1
+      }
+     },
+     "sfx": "ding",
+     "fx": [
+      "confetti"
+     ]
+    },
+    {
+     "who": "E",
+     "say": "Vay, yenə bir il?! Mən hələ bundan dincəlməmişəm!",
+     "tone": "[horrified]",
+     "cam": {
+      "on": "E",
+      "z": 1.35
+     },
+     "set": {
+      "E": {
+       "mood": "shock",
+       "jump": 1
+      }
+     },
+     "wait": 0.15
+    }
+   ]
+  },
+  {
+   "bg": "yard",
+   "music": "calm",
+   "cast": {
+    "H": {
+     "x": 250,
+     "y": 1560,
+     "towel": 2
+    },
+    "F": {
+     "x": 700,
+     "y": 1620,
+     "s": 1.12
+    },
+    "J": {
+     "x": 900,
+     "y": 1600,
+     "s": 1.08
+    }
+   },
+   "props": {
+    "ch": {
+     "t": "chair",
+     "x": 540,
+     "y": 1560,
+     "s": 1.0
+    }
+   },
+   "beats": [
+    {
+     "who": "J",
+     "say": "Baba, sən bizi heç vaxt tuta bilməzsən!",
+     "tone": "[cheeky, happy]",
+     "cam": {
+      "wide": 1,
+      "z": 1.1
+     },
+     "set": {
+      "J": {
+       "arm": 0.9,
+       "jump": 1
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "On iki kilometr qaçmışam... Cəmi bircə metr qaldı...",
+     "tone": "[exhausted]",
+     "cam": {
+      "wide": 1,
+      "z": 1.14,
+      "x": 500
+     },
+     "set": {
+      "H": {
+       "x": 480,
+       "mood": "tired",
+       "arm": 0.8
+      }
+     },
+     "move": 1.8,
+     "wait": 0.3
+    },
+    {
+     "who": "F",
+     "say": "Baba, sən otur! Biz sənin başına dolanarıq!",
+     "tone": "[very sweet]",
+     "cam": {
+      "on": "F",
+      "z": 1.35
+     },
+     "set": {
+      "F": {
+       "arm": 0.8
+      },
+      "J": {
+       "x": 920
+      }
+     }
+    },
+    {
+     "wait": 1.5,
+     "cam": {
+      "wide": 1,
+      "z": 1.08
+     },
+     "sfx": [
+      "steps",
+      "laugh"
+     ],
+     "emote": {
+      "H": "💛"
+     },
+     "move": 1.3,
+     "set": {
+      "H": {
+       "x": 540,
+       "y": 1530,
+       "mood": "ok",
+       "arm": 0.3,
+       "z": 1530
+      },
+      "F": {
+       "x": 180,
+       "z": 1700
+      },
+      "J": {
+       "x": 760,
+       "z": 1450,
+       "fromX": 920
+      }
+     }
+    }
+   ]
+  },
+  {
+   "tag": 1,
+   "bg": "stair",
+   "music": "sneak",
+   "night": 0.4,
+   "cast": {
+    "R": {
+     "x": 290,
+     "y": 1560,
+     "arm": 0.2
+    },
+    "E": {
+     "x": 790,
+     "y": 1560,
+     "hold": "📱",
+     "arm": 0.7
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "On yeddinin açarı gödəkcəmin cibində idi. İndi orada heç nə yoxdur!",
+     "tone": "[worried]",
+     "cam": {
+      "wide": 1,
+      "z": 1.12
+     }
+    },
+    {
+     "who": "E",
+     "say": "Dayan... qırxıncı şəkilə bir də bax!",
+     "tone": "[whispering]",
+     "card": {
+      "type": "selfie",
+      "n0": 40,
+      "n1": 40,
+      "focus": "coat"
+     }
+    },
+    {
+     "wait": 1.3,
+     "quiet": true,
+     "sfx": "sting",
+     "card": {
+      "type": "selfie",
+      "n0": 40,
+      "n1": 40,
+      "focus": "hand",
+      "from": "coat"
+     }
+    },
+    {
+     "who": "R",
+     "say": "Açarı verən də budur, geri götürən də!",
+     "tone": "[stunned, quiet]",
+     "quiet": true,
+     "cam": {
+      "on": "R",
+      "z": 1.4
+     },
+     "set": {
+      "R": {
+       "mood": "shock"
+      },
+      "E": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.3
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Açarı niyə",
+   "geri götürdü?"
+  ],
+  "say": "Bəs o, açarı niyə geri götürdü? Fikrini yaz, davamı sabah!",
+  "cta": "Davamı sabah",
+  "cast": [
+   "E",
+   "H",
+   "V"
+  ],
+  "pose": {},
+  "colors": [
+   "#5b2a86",
+   "#6d3a9c"
+  ]
+ },
+ "cover": {
+  "title": [
+   "12 KM",
+   "KİM QAÇIB?"
+  ],
+  "colors": [
+   "#e76f51",
+   "#ee8567"
+  ],
+  "back": [
+   {
+    "t": "runner",
+    "x": 560,
+    "y": 1480,
+    "s": 0.95,
+    "towel": 1,
+    "v": 1,
+    "d": "12 km"
+   }
+  ],
+  "cast": [
+   {
+    "id": "E",
+    "x": 250,
+    "y": 1700,
+    "s": 0.95,
+    "mood": "shock",
+    "arm": 0.9
+   },
+   {
+    "id": "R",
+    "x": 860,
+    "y": 1700,
+    "s": 0.95,
+    "mood": "shock",
+    "f": -1,
+    "arm": 0.5
+   }
+  ],
+  "front": []
+ },
+ "hookY": 1290
+}

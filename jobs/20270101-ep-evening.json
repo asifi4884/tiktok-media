@@ -1,0 +1,114 @@
+{
+ "file": "v/20270101-ep-evening.mp4",
+ "date": "2027-01-01",
+ "slot": "ep",
+ "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 2 yanvar – 3 yanvar · ailə tədbirləri",
+ "spec": {
+  "engine": "events",
+  "voice": {
+   "voice_id": "ZQJv3hwvRAIC7fvWZ1Qr",
+   "model": "eleven_v4"
+  },
+  "keywords": [
+   "Event",
+   "Pulse"
+  ],
+  "scenes": [
+   {
+    "type": "cover",
+    "kicker": "UŞAQLARLA",
+    "title": "Həftəsonu uşaqlarla hara?",
+    "sub": "2 yanvar – 3 yanvar · ailə tədbirləri",
+    "count": 9,
+    "icons": [
+     "🧸"
+    ],
+    "say": "Həftəsonu uşaqlarla hara getmək olar? Sizin üçün seçdik."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Cırtdan: Şaxta Babanın ad günü",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "26",
+     "mon": "dek",
+     "wday": "Şənbə",
+     "time": "11:00",
+     "venue": "Bakı Konqres Mərkəzi",
+     "city": "Bakı",
+     "big": false,
+     "range": "26 dekabr – 5 yanvar"
+    },
+    "say": "Cümə, bir yanvar saat on birdə Bakı Konqres Mərkəzində: Cırtdan: Şaxta Babanın ad günü."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Dənizkənarı Milli Parkda açıq buz meydançası",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "14",
+     "mon": "dek",
+     "wday": "Bazar ertəsi",
+     "time": null,
+     "venue": "Dənizkənarı Milli Park (Bakı Bulvarı)",
+     "city": "Bakı",
+     "big": false,
+     "range": "14 dekabr – 5 yanvar"
+    },
+    "say": "Ardınca cümə, bir yanvar Bakı Bulvarında: Dənizkənarı Milli Parkda açıq buz meydançası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "\"Qar Kraliçası\" tamaşası (seanslar 10:00, 12:00, 14:00, 16:00)",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "2",
+     "mon": "yan",
+     "wday": "Şənbə",
+     "time": "10:00",
+     "venue": "Azərbaycan Dövlət Akademik Milli Dram Teatrı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Bir də şənbə, iki yanvar saat onda Milli Dram Teatrında: Qar Kraliçası tamaşası."
+   },
+   {
+    "type": "event",
+    "ev": {
+     "title": "Şaxta Babanın Fabriki 2 - Bakı",
+     "cat": "family",
+     "icon": "🧸",
+     "catLabel": "Ailə və uşaqlar",
+     "day": "3",
+     "mon": "yan",
+     "wday": "Bazar",
+     "time": "12:00",
+     "venue": "Heydər Əliyev Sarayı",
+     "city": "Bakı",
+     "big": false,
+     "range": null
+    },
+    "say": "Sonra bazar, üç yanvar saat on ikidə Heydər Əliyev Sarayında: Şaxta Babanın Fabriki iki - Bakı."
+   },
+   {
+    "type": "feature",
+    "icon": "🌐",
+    "title": "3 dildə: AZ · RU · EN",
+    "text": "Sayt Azərbaycan, rus və ingilis dillərindədir — qonaqlarınıza və xarici dostlarınıza da göndərin.",
+    "say": "Bilirdinizmi? Üç dildə: AZ, RU, EN. Sayt Azərbaycan, rus və ingilis dillərindədir, qonaqlarınıza və xarici dostlarınıza da göndərin."
+   },
+   {
+    "type": "cta",
+    "line": "Heç bir tədbiri qaçırmayın",
+    "say": "Bütün tədbirlər, xəritə və filtrlər Event Pulse nöqtə a zet saytında. Link profildədir, bizi izləyin!"
+   }
+  ]
+ }
+}

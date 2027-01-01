@@ -12,19 +12,22 @@
    "music": "toy",
    "cast": {
     "V": {
-     "x": 215,
+     "x": 165,
      "y": 1590,
-     "z": 1600
+     "z": 1600,
+     "s": 0.95
     },
     "R": {
-     "x": 880,
-     "y": 1570,
-     "z": 1590
+     "x": 925,
+     "y": 1580,
+     "z": 1590,
+     "s": 0.95
     },
     "E": {
-     "x": 590,
+     "x": 690,
      "y": 1560,
      "z": 1595,
+     "s": 0.95,
      "hold": "📱",
      "arm": 0.3
     }
@@ -32,25 +35,18 @@
    "props": {
     "rn": {
      "t": "runner",
-     "x": 430,
-     "y": 1400,
+     "x": 405,
+     "y": 1440,
      "s": 0.5,
      "towel": 1,
      "v": 1,
      "d": "12 km"
     },
-    "hk": {
-     "t": "hook",
-     "x": 1000,
-     "y": 1290,
-     "s": 0.8,
-     "key": 1
-    },
     "bd": {
      "t": "board",
-     "x": 800,
-     "y": 1010,
-     "s": 0.8,
+     "x": 415,
+     "y": 955,
+     "s": 0.64,
      "rows": [
       "ELVİN|12 km",
       "SEVDA|5 km",
@@ -76,7 +72,7 @@
     },
     {
      "who": "R",
-     "say": "Necə yəni qaçıb? O, cəmi qırx dənə şəkil çəkib axı!",
+     "say": "Necə yəni qaçıb? O, cəmi qırx şəkil çəkib axı!",
      "tone": "[confused]",
      "cam": {
       "on": "R",
@@ -99,7 +95,7 @@
     },
     {
      "who": "V",
-     "say": "Onda gəl, hamının qabağında bir də qaç görüm!",
+     "say": "Onda gəl, bizə də göstər, necə qaçırsan!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -123,22 +119,23 @@
    "music": "play",
    "cast": {
     "E": {
-     "x": 560,
-     "y": 1500,
-     "z": 1510,
+     "x": 450,
+     "y": 1562,
+     "s": 0.94,
+     "z": 1570,
      "run": 0.35
     },
     "R": {
-     "x": 930,
-     "y": 1590,
-     "s": 0.95,
+     "x": 950,
+     "y": 1620,
+     "s": 0.92,
      "z": 1700,
      "look": "L"
     },
     "V": {
-     "x": 150,
-     "y": 1590,
-     "s": 0.92,
+     "x": 130,
+     "y": 1620,
+     "s": 0.88,
      "z": 1700,
      "look": "R"
     }
@@ -146,8 +143,8 @@
    "props": {
     "rn": {
      "t": "runner",
-     "x": 270,
-     "y": 1385,
+     "x": 330,
+     "y": 1400,
      "s": 0.42,
      "towel": 1,
      "v": 1,
@@ -155,9 +152,9 @@
     },
     "ml": {
      "t": "mill",
-     "x": 560,
-     "y": 1580,
-     "s": 1.1,
+     "x": 450,
+     "y": 1636,
+     "s": 1.0,
      "v": 1,
      "d": "1"
     }
@@ -165,7 +162,7 @@
    "beats": [
     {
      "who": "E",
-     "say": "Bu mənim üçün nədir ki! Ən yavaşından başla də...",
+     "say": "Bu mənim üçün nədir ki! Yavaş başla də...",
      "tone": "[proud]",
      "cam": {
       "wide": 1,
@@ -174,12 +171,12 @@
     },
     {
      "who": "R",
-     "say": "Yavaş düyməsi hansıdır burada? Deyəsən, bu idi...",
+     "say": "Yavaş düyməsi hansıdır? Deyəsən, bu idi...",
      "tone": "[unsure]",
      "cam": {
       "wide": 1,
-      "z": 1.1,
-      "x": 640,
+      "z": 1.12,
+      "x": 620,
       "y": 1000
      },
      "set": {
@@ -194,9 +191,9 @@
      "tone": "[panicking]",
      "cam": {
       "wide": 1,
-      "z": 1.2,
-      "x": 560,
-      "y": 1040
+      "z": 1.12,
+      "x": 520,
+      "y": 1000
      },
      "fx": [
       "shake"
@@ -294,7 +291,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "Gəl sənin şəkillərinə baxaq, güzgüdə hamı görünür.",
+     "say": "Gəl şəkillərinə baxaq, güzgüdə hamı görünür.",
      "tone": "[curious]",
      "cam": {
       "wide": 1,
@@ -344,9 +341,10 @@
    "music": "none",
    "cast": {
     "H": {
-     "x": 560,
-     "y": 1492,
-     "z": 1500,
+     "x": 480,
+     "y": 1560,
+     "s": 0.95,
+     "z": 1570,
      "run": 1,
      "towel": 1,
      "book": true,
@@ -354,16 +352,16 @@
      "look": "R"
     },
     "R": {
-     "x": 215,
-     "y": 1590,
-     "s": 0.95,
+     "x": 160,
+     "y": 1620,
+     "s": 0.92,
      "z": 1700,
      "look": "R"
     },
     "E": {
-     "x": 900,
-     "y": 1590,
-     "s": 0.95,
+     "x": 965,
+     "y": 1620,
+     "s": 0.9,
      "z": 1700,
      "look": "L",
      "mood": "shock"
@@ -372,23 +370,34 @@
    "props": {
     "ml": {
      "t": "mill",
-     "x": 560,
-     "y": 1580,
-     "s": 1.15,
+     "x": 470,
+     "y": 1640,
+     "s": 1.05,
      "v": 1,
      "d": "12 km"
     }
    },
    "beats": [
     {
-     "wait": 0.9,
+     "wait": 0.5,
+     "quiet": true,
+     "sfx": "steps",
+     "cam": {
+      "wide": 1,
+      "z": 1.1,
+      "x": 540,
+      "y": 1020
+     }
+    },
+    {
+     "wait": 0.5,
      "quiet": true,
      "sfx": "gasp",
      "cam": {
       "wide": 1,
-      "z": 1.15,
-      "x": 560,
-      "y": 1040
+      "z": 1.1,
+      "x": 540,
+      "y": 1020
      },
      "set": {
       "H": {
@@ -402,13 +411,13 @@
     },
     {
      "who": "H",
-     "say": "Nə baxırsınız? Abunənin pulunu mən vermişəm! Sən gəlmirsən, heyf deyil?",
+     "say": "Abunənin pulunu mən vermişəm! Boş qalsın?",
      "tone": "[grumpy]",
      "cam": {
       "wide": 1,
       "z": 1.12,
-      "x": 580,
-      "y": 1040
+      "x": 560,
+      "y": 1020
      },
      "set": {
       "R": {
@@ -418,7 +427,7 @@
     },
     {
      "who": "R",
-     "say": "Yaxşı da, ay dayı... bəs siz kimdən qaçırsınız belə?",
+     "say": "Yaxşı da... bəs siz kimdən qaçırsınız belə?",
      "tone": "[soft, curious]",
      "cam": {
       "on": "R",
@@ -455,7 +464,7 @@
     },
     {
      "who": "V",
-     "say": "Bu da hədiyyəniz: Elvinə daha bir illik abunə!",
+     "say": "Birinciyə hədiyyəmiz: daha bir illik abunə!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -468,9 +477,9 @@
       },
       "V": {
        "fromX": -250,
-       "x": 200,
-       "y": 1590,
-       "s": 0.95,
+       "x": 160,
+       "y": 1620,
+       "s": 0.92,
        "z": 1700,
        "arm": 0.9
       }
@@ -495,7 +504,7 @@
     },
     {
      "who": "E",
-     "say": "Vay, yenə bir il?! Mən hələ bundan dincəlməmişəm!",
+     "say": "Ay aman, yenə bir il?!",
      "tone": "[horrified]",
      "cam": {
       "on": "E",
@@ -521,28 +530,20 @@
      "towel": 2
     },
     "F": {
-     "x": 700,
+     "x": 740,
      "y": 1620,
      "s": 1.12
     },
     "J": {
-     "x": 900,
+     "x": 935,
      "y": 1600,
      "s": 1.08
-    }
-   },
-   "props": {
-    "ch": {
-     "t": "chair",
-     "x": 540,
-     "y": 1560,
-     "s": 1.0
     }
    },
    "beats": [
     {
      "who": "J",
-     "say": "Baba, sən bizi heç vaxt tuta bilməzsən!",
+     "say": "Baba, sən bizi tuta bilməzsən!",
      "tone": "[cheeky, happy]",
      "cam": {
       "wide": 1,
@@ -566,7 +567,7 @@
      },
      "set": {
       "H": {
-       "x": 480,
+       "x": 420,
        "mood": "tired",
        "arm": 0.8
       }
@@ -576,7 +577,7 @@
     },
     {
      "who": "F",
-     "say": "Baba, sən otur! Biz sənin başına dolanarıq!",
+     "say": "Baba, sən dayan! Biz sənin başına dolanarıq!",
      "tone": "[very sweet]",
      "cam": {
       "on": "F",
@@ -587,12 +588,12 @@
        "arm": 0.8
       },
       "J": {
-       "x": 920
+       "x": 935
       }
      }
     },
     {
-     "wait": 1.5,
+     "wait": 0.7,
      "cam": {
       "wide": 1,
       "z": 1.08
@@ -604,23 +605,45 @@
      "emote": {
       "H": "💛"
      },
-     "move": 1.3,
+     "move": 0.65,
      "set": {
       "H": {
        "x": 540,
-       "y": 1530,
        "mood": "ok",
        "arm": 0.3,
        "z": 1530
       },
       "F": {
-       "x": 180,
+       "x": 190,
        "z": 1700
       },
       "J": {
-       "x": 760,
+       "x": 890,
+       "z": 1450
+      }
+     }
+    },
+    {
+     "wait": 0.75,
+     "cam": {
+      "wide": 1,
+      "z": 1.08
+     },
+     "sfx": "steps",
+     "emote": {
+      "H": "💛"
+     },
+     "move": 0.65,
+     "set": {
+      "F": {
+       "x": 880,
        "z": 1450,
-       "fromX": 920
+       "y": 1560
+      },
+      "J": {
+       "x": 190,
+       "z": 1700,
+       "y": 1640
       }
      }
     }
@@ -647,7 +670,7 @@
    "beats": [
     {
      "who": "R",
-     "say": "On yeddinin açarı gödəkcəmin cibində idi. İndi orada heç nə yoxdur!",
+     "say": "On yeddinin açarı gödəkcəmdə idi... İndi yoxdur!",
      "tone": "[worried]",
      "cam": {
       "wide": 1,

@@ -244,8 +244,8 @@
      "quiet": true,
      "cam": {
       "wide": 1,
-      "z": 1.12,
-      "x": 430,
+      "z": 1.1,
+      "x": 540,
       "y": 1040
      },
      "set": {
@@ -310,7 +310,7 @@
     },
     {
      "who": "R",
-     "say": "Özünə baxma, arxaya bax! Dəsmallı adamı görürsən?",
+     "say": "Özünə baxma, arxaya bax! Orada qaçan kimdir?",
      "tone": "[suspicious]",
      "card": {
       "type": "selfie",
@@ -347,8 +347,7 @@
      "z": 1570,
      "run": 1,
      "towel": 1,
-     "book": true,
-     "arm": 0.5,
+     "arm": 0.1,
      "look": "R"
     },
     "R": {
@@ -392,7 +391,7 @@
     {
      "wait": 0.5,
      "quiet": true,
-     "sfx": "gasp",
+     "sfx": "boing",
      "cam": {
       "wide": 1,
       "z": 1.1,
@@ -402,7 +401,9 @@
      "set": {
       "H": {
        "towel": 2,
-       "jump": 1
+       "jump": 1,
+       "book": true,
+       "arm": 0.5
       },
       "R": {
        "mood": "shock"
@@ -441,7 +442,7 @@
     },
     {
      "who": "H",
-     "say": "Heç kimdən... Nəvələrin dalınca qaçıram. Çata bilmirəm.",
+     "say": "Qaçmıram... Nəvələrimə çatmaq istəyirəm.",
      "tone": "[tender, quiet]",
      "quiet": true,
      "cam": {
@@ -464,7 +465,7 @@
     },
     {
      "who": "V",
-     "say": "Bu da sənin hədiyyən: daha bir illik abunə!",
+     "say": "Ay Elvin, sənə daha bir il abunə bağışlayırıq!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,

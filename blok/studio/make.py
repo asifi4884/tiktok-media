@@ -72,10 +72,18 @@ def job():
         i=vid(b)
         if i in seen or os.path.exists(f'{BLOK}/out/{i}.mp3'): continue
         seen.add(i); v=VO[b['who']]; L.append(dict(id=i,who=b['who'],voice=v['voice'],owner=v['owner'],vname=v['name'],text=tts(b),**({'settings':SET(b)} if SET(b) else {})))
+    # lines that exist but were never letter-checked go along (cached: they cost nothing)
+    K={k for f in glob.glob(f'{BLOK}/out/accent_*.json') for k in json.load(open(f))}&{k for f in glob.glob(f'{BLOK}/out/phones_*.json') for k in json.load(open(f))}
+    for _,b in lines():
+        i=vid(b)
+        if i in seen or i in K or not os.path.exists(f'{BLOK}/out/{i}.key'): continue
+        seen.add(i); v=VO[b['who']]; L.append(dict(id=i,who=b['who'],voice=v['voice'],owner=v['owner'],vname=v['name'],text=tts(b),**({'settings':SET(b)} if SET(b) else {})))
     if not L: print('job: all voices exist'); return
     f=f'{BLOK}/job.json'; J=json.load(open(f)) if '--add' in sys.argv and os.path.exists(f) else {}
     old=[x for x in J.get('lines',[]) if x['id'].startswith('v') and x['id'] not in seen and not os.path.exists(f"{BLOK}/out/{x['id']}.mp3")]
     n=(J.get('name','ep')+'_' if old else 'ep_')+EP['id']
+    m=n;k=1
+    while os.path.exists(f'{BLOK}/out/{n}.json'): k+=1; n=f'{m}r{k}'      # never overwrite an earlier round: its timing and checks are still needed
     json.dump(dict(mode='tts',name=n,model='eleven_v4',lines=old+L),open(f,'w'),ensure_ascii=False,indent=1); print('job:',n,len(old+L),'lines',sum(len(x['text']) for x in old+L),'letters')
 def align():
     A={}

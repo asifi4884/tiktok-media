@@ -95,7 +95,7 @@
     },
     {
      "who": "V",
-     "say": "Onda gəl, bizə də göstər, necə qaçırsan!",
+     "say": "Onda gəl, bizə də bir göstər görüm!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -162,7 +162,7 @@
    "beats": [
     {
      "who": "E",
-     "say": "Bu mənim üçün nədir ki! Yavaş başla də...",
+     "say": "Bu mənim üçün nədir ki! Yavaş-yavaş başlayaq də...",
      "tone": "[proud]",
      "cam": {
       "wide": 1,
@@ -171,7 +171,7 @@
     },
     {
      "who": "R",
-     "say": "Yavaş düyməsi hansıdır? Deyəsən, bu idi...",
+     "say": "Yavaş düyməsi gərək ki, bu olsun...",
      "tone": "[unsure]",
      "cam": {
       "wide": 1,
@@ -464,7 +464,7 @@
     },
     {
      "who": "V",
-     "say": "Birinciyə hədiyyəmiz: daha bir illik abunə!",
+     "say": "Bu da sənin hədiyyən: daha bir illik abunə!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -727,7 +727,7 @@
    "Açarı niyə",
    "geri götürdü?"
   ],
-  "say": "Bəs o, açarı niyə geri götürdü? Fikrini yaz, davamı sabah!",
+  "say": "O, açarı niyə geri götürdü? Fikrini yaz, davamı sabah!",
   "cta": "Davamı sabah",
   "cast": [
    "E",

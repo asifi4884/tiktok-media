@@ -3,12 +3,6 @@
   {
    "file": null,
    "date": "2026-12-17",
-   "slot": "ep",
-   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 17 dekabr · 103 tədbir"
-  },
-  {
-   "file": null,
-   "date": "2026-12-17",
    "slot": "am",
    "topic": "Apple və Micron $8.5 mlrd müqavilə: iPhone-un öz modemləri üçün LPDDR5X yaddaş birgə dizayn, Virciniyada (Manassas) 2028-dən istehsal, ABŞ-da ilk LPDDR5X, 3100+ iş yeri (Mənbə: MacRumors/Apple Newsroom, 9to5Mac)",
    "cover": {
@@ -475,6 +469,16 @@
    "date": "2027-01-01",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 1 yanvar · 77 tədbir"
+  },
+  {
+   "file": "v/20270101-pm-apple-2027-ilk-5-cihaz.mp4",
+   "date": "2027-01-01",
+   "slot": "pm",
+   "topic": "Şayiə: Apple-ın 2027-də ilk 5 cihazı (fevral–mart, Gurman): iPhone 18, 18e (6.3 düym), sadə iPad (A19, Apple Intelligence), MacBook Neo (A19 Pro, 12GB), MacBook Air (M6); 2026-da 19 ildə ilk dəfə standart iPhone çıxmadı (Mənbə: MacRumors, AppleInsider)",
+   "cover": {
+    "variant": 3,
+    "palette": 1
+   }
   }
  ]
 }

@@ -2,22 +2,6 @@
  "videos": [
   {
    "file": null,
-   "date": "2026-12-16",
-   "slot": "pm",
-   "topic": "Apple köhnə Mac-lərə 200+ təhlükəsizlik düzəlişi: macOS Sequoia 15.8.4 (211), Tahoe 26.7.4 (205), iOS 26.7.4 (97); Intel Mac-lər macOS 27 almır (Mənbə: MacRumors, Apple Support)",
-   "cover": {
-    "variant": 3,
-    "palette": 4
-   }
-  },
-  {
-   "file": null,
-   "date": "2026-12-17",
-   "slot": "ep",
-   "topic": "EventPulse evening: Həftəsonu nə var? — 19 dekabr – 20 dekabr · 179 tədbir"
-  },
-  {
-   "file": null,
    "date": "2026-12-17",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 17 dekabr · 103 tədbir"
@@ -305,19 +289,19 @@
    }
   },
   {
-   "file": "v/20261224-ep-evening.mp4",
+   "file": null,
    "date": "2026-12-24",
    "slot": "ep",
    "topic": "EventPulse evening: Həftəsonu nə var? — 26 dekabr – 27 dekabr · 163 tədbir"
   },
   {
-   "file": "v/20261224-ep-morning.mp4",
+   "file": null,
    "date": "2026-12-24",
    "slot": "ep",
    "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə axşamı, 24 dekabr · 88 tədbir"
   },
   {
-   "file": "v/20261224-tip-sound-recognition.mp4",
+   "file": null,
    "date": "2026-12-24",
    "slot": "tip",
    "topic": "Bilirdinmi: iPhone qapı zəngi, körpə ağlaması və siren səsini tanıyıb xəbər verir — Settings → Accessibility → Sound & Name Recognition → Sound Recognition → Sounds (Apple Support)",
@@ -327,7 +311,7 @@
    }
   },
   {
-   "file": "v/20261224-pm-apple-tiktok-hijack.mp4",
+   "file": null,
    "date": "2026-12-24",
    "slot": "pm",
    "topic": "Apple-ın TikTok hesabı görünür ələ keçirilib (23 dek): @apple adı 0 izləyicili boş hesaba keçdi, sonra bərpa olundu; Apple səbəbi açıqlamayıb; ehtimal: adı satmaq; məsləhət: ikiaddımlı doğrulama (Mənbə: MacRumors, iThinkDifferent 23-24 dek)",
@@ -479,6 +463,18 @@
     "variant": 2,
     "palette": 5
    }
+  },
+  {
+   "file": "v/20270101-ep-evening.mp4",
+   "date": "2027-01-01",
+   "slot": "ep",
+   "topic": "EventPulse evening: Həftəsonu uşaqlarla hara? — 2 yanvar – 3 yanvar · ailə tədbirləri"
+  },
+  {
+   "file": "v/20270101-ep-morning.mp4",
+   "date": "2027-01-01",
+   "slot": "ep",
+   "topic": "EventPulse morning: Bu gün Azərbaycanda — Cümə, 1 yanvar · 77 tədbir"
   }
  ]
 }

@@ -1,0 +1,801 @@
+{
+ "id": "20270104",
+ "title": "Yeni ildən yeni həyat",
+ "hook": "Sözünü pozan: 5 manat!",
+ "v2": 1,
+ "talk": "B",
+ "hookY": 1290,
+ "caption": "“Bu gün canlıya çıxmıram!” dedi... canlı yayımda 😂 Sən yeni il sözünü neçənci gün pozdun? 👇 Səhifəni kim cırıb? Davamı sabah #bizimblok #azerbaycan #komediya #yeniil #qonsu",
+ "scenes": [
+  {
+   "bg": "street",
+   "story": true,
+   "music": "toy",
+   "cast": {
+    "E": {
+     "x": 250,
+     "y": 1830,
+     "z": 1
+    },
+    "R": {
+     "x": 500,
+     "y": 1850,
+     "z": 2
+    }
+   },
+   "props": {
+    "car": {
+     "t": "car",
+     "x": 370,
+     "y": 1700,
+     "s": 1.15,
+     "c": "#2a9d8f",
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "Ay Rauf, tez gizlən, Həsən dayı borc yığır!",
+     "tone": "[nervous]",
+     "cam": {
+      "wide": 1,
+      "z": 1.1,
+      "x": 480,
+      "y": 1060
+     }
+    },
+    {
+     "who": "H",
+     "say": "Qaçmayın, ay bala! Bu gün söz yığıram, borc yox!",
+     "tone": "[cheerful]",
+     "set": {
+      "H": {
+       "fromX": 1300,
+       "x": 850,
+       "y": 1560,
+       "book": true,
+       "arm": 0.4
+      }
+     },
+     "move": 0.5,
+     "cam": {
+      "wide": 1,
+      "z": 1.05
+     }
+    },
+    {
+     "who": "E",
+     "say": "Söz ki pulsuzdur! Onda məni birinci yaz!",
+     "tone": "[proud, happy]",
+     "set": {
+      "E": {
+       "y": 1600,
+       "jump": 1,
+       "arm": 0.9
+      }
+     },
+     "cam": {
+      "wide": 1,
+      "z": 1.08
+     },
+     "sfx": "boing"
+    },
+    {
+     "who": "H",
+     "say": "Yazdım! Kim sözünü pozsa, beş manat cərimə!",
+     "tone": "[sly]",
+     "set": {
+      "H": {
+       "book": false,
+       "hold": "jar",
+       "hs": 1,
+       "arm": 0.55,
+       "mood": "sly"
+      },
+      "E": {
+       "mood": "shock"
+      },
+      "R": {
+       "y": 1620
+      }
+     },
+     "cam": {
+      "on": "H",
+      "z": 1.2
+     },
+     "sfx": "ding"
+    },
+    {
+     "who": "R",
+     "say": "Bəs beşinci sözü kim verib? Üstü bağlıdır ki!",
+     "tone": "[curious]",
+     "card": {
+      "type": "vows",
+      "title": "YENİ İL SÖZLƏRİ",
+      "rows": [
+       [
+        "Elvin",
+        "Borc istəməyəcəyəm"
+       ],
+       [
+        "Rauf",
+        "Başqasına pul verməyəcəyəm"
+       ],
+       [
+        "Nənə",
+        "“Doydum” deyənə inanacağam"
+       ],
+       [
+        "Qurban baba",
+        "Canlıya çıxmayacağam"
+       ],
+       [
+        "Həsən dayı",
+        "Borc yazmayacağam"
+       ]
+      ],
+      "phase": "list"
+     },
+     "wait": 1.1
+    }
+   ]
+  },
+  {
+   "bg": "market",
+   "story": true,
+   "music": "play",
+   "cast": {
+    "E": {
+     "x": 180,
+     "y": 1570
+    },
+    "R": {
+     "x": 480,
+     "y": 1570
+    }
+   },
+   "props": {
+    "s": {
+     "t": "stand",
+     "x": 880,
+     "y": 1620,
+     "s": 1.05,
+     "front": true
+    }
+   },
+   "beats": [
+    {
+     "who": "E",
+     "say": "Ay Rauf, üç saatdır heç kimdən borc istəmirəm!",
+     "tone": "[proud]",
+     "cam": {
+      "wide": 1,
+      "z": 1.06
+     }
+    },
+    {
+     "who": "E",
+     "say": "Gəl bunu qeyd edək! Mənə beş manat borc ver!",
+     "tone": "[excited]",
+     "cam": {
+      "on": "E",
+      "z": 1.3
+     },
+     "set": {
+      "E": {
+       "arm": 0.9
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Mən buradayam, ay bala. Beş manat!",
+     "tone": "[deadpan]",
+     "quiet": true,
+     "delay": 0.35,
+     "set": {
+      "H": {
+       "fromX": 930,
+       "x": 740,
+       "y": 1560,
+       "hold": "jar",
+       "arm": 0.5
+      },
+      "E": {
+       "mood": "shock",
+       "jump": 1
+      },
+      "R": {
+       "mood": "shock",
+       "x": 450
+      }
+     },
+     "move": 0.35,
+     "cam": {
+      "wide": 1,
+      "z": 1.06
+     },
+     "sfx": "boing"
+    },
+    {
+     "who": "R",
+     "say": "Yaxşı da... onun yerinə mən verərəm.",
+     "tone": "[embarrassed]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     },
+     "set": {
+      "R": {
+       "mood": "ok"
+      },
+      "E": {
+       "mood": "ok"
+      }
+     }
+    },
+    {
+     "who": "H",
+     "say": "Sən də “pul vermirəm” demişdin! Beş manat da səndən!",
+     "tone": "[sly]",
+     "cam": {
+      "on": "H",
+      "z": 1.25
+     },
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "wait": 1.75,
+     "quiet": true,
+     "card": {
+      "type": "jar",
+      "who": [
+       "R",
+       "E"
+      ],
+      "n0": 0,
+      "drops": [
+       [
+        0.1,
+        "R"
+       ],
+       [
+        0.45,
+        "H"
+       ],
+       [
+        0.8,
+        "R"
+       ],
+       [
+        1.15,
+        "H"
+       ]
+      ]
+     },
+     "sfx": [
+      "cash"
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "music": "play",
+   "cast": {
+    "N": {
+     "x": 190,
+     "y": 1570
+    },
+    "R": {
+     "x": 500,
+     "y": 1570
+    }
+   },
+   "props": {
+    "f": {
+     "t": "fridge2",
+     "x": 850,
+     "y": 1540,
+     "s": 1.25
+    }
+   },
+   "beats": [
+    {
+     "who": "R",
+     "say": "Çox sağ ol, ay nənə, mən daha doydum.",
+     "tone": "[warm]",
+     "cam": {
+      "wide": 1,
+      "z": 1.08
+     }
+    },
+    {
+     "who": "N",
+     "say": "İnanıram, ay bala... Amma bu plov inanmır!",
+     "tone": "[sweet]",
+     "cam": {
+      "wide": 1,
+      "z": 1.14,
+      "x": 430,
+      "y": 1060
+     },
+     "set": {
+      "R": {
+       "mood": "shock"
+      }
+     },
+     "props": {
+      "p": {
+       "t": "plov",
+       "x": 360,
+       "y": 1700,
+       "s": 1.5,
+       "front": true,
+       "fall": 1
+      }
+     },
+     "sfx": "slam",
+     "sfxAt": 0.2
+    },
+    {
+     "wait": 0.95,
+     "quiet": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.2,
+      "x": 700,
+      "y": 1080
+     },
+     "sfx": [
+      "door",
+      "boing"
+     ],
+     "props": {
+      "f": {
+       "open": 1
+      }
+     },
+     "set": {
+      "H": {
+       "x": 850,
+       "y": 1510,
+       "s": 0.84,
+       "hold": "jar",
+       "arm": 0.5,
+       "jump": 1,
+       "mood": "sly"
+      },
+      "N": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "B",
+     "say": "Salam, əzizlərim! Bu gün canlıya çıxmıram, baxın!",
+     "tone": "[cheerful]",
+     "cam": {
+      "wide": 1,
+      "z": 1.06
+     },
+     "set": {
+      "N": null,
+      "R": {
+       "x": 540,
+       "mood": "ok"
+      },
+      "B": {
+       "fromX": -250,
+       "x": 230,
+       "y": 1580,
+       "phone": true,
+       "arm": 0.8
+      }
+     },
+     "props": {
+      "p": null
+     },
+     "move": 0.4,
+     "wait": 0.15
+    },
+    {
+     "wait": 1.7,
+     "quiet": true,
+     "card": {
+      "type": "jar",
+      "who": [
+       "B"
+      ],
+      "n0": 4,
+      "bg": "#f7e0b0",
+      "drops": [
+       [
+        0.1,
+        "N"
+       ],
+       [
+        0.42,
+        "H"
+       ],
+       [
+        0.75,
+        "B"
+       ],
+       [
+        1.1,
+        "H"
+       ]
+      ]
+     },
+     "sfx": [
+      "cash"
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "night": 0.3,
+   "music": "sneak",
+   "badge": "AXŞAM",
+   "cast": {
+    "J": {
+     "x": 170,
+     "y": 1660,
+     "s": 1.12,
+     "z": 1700
+    },
+    "F": {
+     "x": 400,
+     "y": 1680,
+     "s": 1.12,
+     "z": 1700
+    },
+    "E": {
+     "x": 270,
+     "y": 1500,
+     "s": 0.9
+    },
+    "R": {
+     "x": 540,
+     "y": 1500,
+     "s": 0.9
+    },
+    "H": {
+     "x": 890,
+     "y": 1560,
+     "mood": "ok"
+    }
+   },
+   "props": {
+    "b": {
+     "t": "box",
+     "x": 645,
+     "y": 1790,
+     "s": 1.15,
+     "front": true,
+     "z": 1
+    },
+    "j": {
+     "t": "jar",
+     "x": 650,
+     "y": 1612,
+     "n": 8,
+     "s": 0.95,
+     "front": true,
+     "z": 2
+    }
+   },
+   "beats": [
+    {
+     "who": "J",
+     "say": "Baba, dörd nəfər söz pozub, amma səkkiz pul var!",
+     "tone": "[excited]",
+     "cam": {
+      "wide": 1,
+      "z": 1.06
+     },
+     "set": {
+      "H": {
+       "mood": "shock"
+      }
+     }
+    },
+    {
+     "who": "E",
+     "say": "Pulun itdiyini görmüşəm, artdığını birinci dəfədir görürəm!",
+     "tone": "[confused]",
+     "cam": {
+      "on": "E",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "R",
+     "say": "Bəlkə mənim açarımı götürən adam atıb?",
+     "tone": "[suspicious]",
+     "cam": {
+      "on": "R",
+      "z": 1.3
+     }
+    },
+    {
+     "who": "F",
+     "say": "Yox də! Beşinci sözü verən adam atıb!",
+     "tone": "[sweet]",
+     "cam": {
+      "on": "F",
+      "z": 1.35
+     },
+     "set": {
+      "F": {
+       "arm": 0.9
+      }
+     }
+    },
+    {
+     "who": "E",
+     "say": "“Həsən dayı: borc yazmayacağam.”",
+     "tone": "[reading slowly, surprised]",
+     "delay": 1.0,
+     "quiet": true,
+     "sfx": [
+      "whoosh",
+      "sting"
+     ],
+     "sfxAt": 0.5,
+     "card": {
+      "type": "vows",
+      "title": "YENİ İL SÖZLƏRİ",
+      "rows": [
+       [
+        "Elvin",
+        "Borc istəməyəcəyəm"
+       ],
+       [
+        "Rauf",
+        "Başqasına pul verməyəcəyəm"
+       ],
+       [
+        "Nənə",
+        "“Doydum” deyənə inanacağam"
+       ],
+       [
+        "Qurban baba",
+        "Canlıya çıxmayacağam"
+       ],
+       [
+        "Həsən dayı",
+        "Borc yazmayacağam"
+       ]
+      ],
+      "phase": "peel"
+     },
+     "wait": 0.3
+    },
+    {
+     "who": "E",
+     "say": "Ay dayı, hər dəfə özünə də cərimə kəsmisən?",
+     "tone": "[amazed]",
+     "card": {
+      "type": "jar",
+      "who": [
+       "H"
+      ],
+      "mood": "ok",
+      "n0": 6,
+      "bg": "#8fa6d8",
+      "drops": [
+       [
+        0.3,
+        "H"
+       ],
+       [
+        1.2,
+        "H"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "H",
+     "say": "Məni görən gizlənir... İstədim, bir dəfə salam versinlər.",
+     "tone": "[sad, quiet]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.4
+     },
+     "set": {
+      "H": {
+       "mood": "ok"
+      }
+     },
+     "wait": 0.7
+    },
+    {
+     "who": "R",
+     "say": "Axşamınız xeyir, Həsən dayı! Gəlin, çay içək.",
+     "tone": "[warm, tender]",
+     "quiet": true,
+     "cam": {
+      "wide": 1,
+      "z": 1.1,
+      "x": 600
+     },
+     "set": {
+      "R": {
+       "arm": 0.8
+      }
+     },
+     "emote": {
+      "H": "💛"
+     }
+    },
+    {
+     "who": "H",
+     "say": "Ay sağ ol... Bunu gərək dəftərə yazım!",
+     "tone": "[moved, tender]",
+     "cam": {
+      "on": "H",
+      "z": 1.3
+     },
+     "set": {
+      "H": {
+       "book": true,
+       "arm": 0.5
+      }
+     }
+    },
+    {
+     "who": "J",
+     "say": "Baba, yazma! Yenə beş manat verəcəksən!",
+     "tone": "[cheeky, happy]",
+     "cam": {
+      "wide": 1,
+      "z": 1.05
+     },
+     "set": {
+      "J": {
+       "arm": 1,
+       "jump": 1
+      },
+      "H": {
+       "mood": "shock"
+      }
+     },
+     "sfx": "laugh",
+     "sfxAt": 1.9,
+     "wait": 0.3
+    }
+   ]
+  },
+  {
+   "tag": 1,
+   "bg": "living",
+   "night": 0.4,
+   "music": "sneak",
+   "cast": {
+    "F": {
+     "x": 260,
+     "y": 1620,
+     "s": 1.15
+    },
+    "H": {
+     "x": 760,
+     "y": 1550,
+     "book": true,
+     "arm": 0.5
+    }
+   },
+   "beats": [
+    {
+     "who": "H",
+     "say": "Onda köhnə borcları da cırıram, qurtarsın!",
+     "tone": "[cheerful]",
+     "cam": {
+      "wide": 1,
+      "z": 1.12
+     }
+    },
+    {
+     "who": "F",
+     "say": "Baba, bir səhifə onsuz da cırılıb ki...",
+     "tone": "[curious, soft]",
+     "card": {
+      "type": "torn",
+      "phase": "spread"
+     }
+    },
+    {
+     "wait": 1.1,
+     "quiet": true,
+     "sfx": "sting",
+     "card": {
+      "type": "torn",
+      "phase": "stub"
+     }
+    },
+    {
+     "who": "H",
+     "say": "İki min on altıncı il... Bunu mən cırmamışam.",
+     "tone": "[stunned, quiet]",
+     "quiet": true,
+     "cam": {
+      "on": "H",
+      "z": 1.45
+     },
+     "set": {
+      "H": {
+       "mood": "shock"
+      },
+      "F": {
+       "mood": "shock"
+      }
+     },
+     "wait": 0.35
+    }
+   ]
+  }
+ ],
+ "end": {
+  "ask": [
+   "Səhifəni kim",
+   "cırıb?"
+  ],
+  "say": "Bəs o səhifəni kim cırıb? Fikrini yaz, davamı sabah!",
+  "cta": "Davamı sabah",
+  "cast": [
+   "J",
+   "H",
+   "F"
+  ],
+  "pose": {},
+  "colors": [
+   "#1f5f4f",
+   "#2a7563"
+  ]
+ },
+ "cover": {
+  "title": [
+   "SÖZ POZDUN?",
+   "5 MANAT!"
+  ],
+  "colors": [
+   "#2a6f97",
+   "#3a86b0"
+  ],
+  "back": [],
+  "cast": [
+   {
+    "id": "E",
+    "x": 230,
+    "y": 1680,
+    "mood": "shock",
+    "arm": 0.9
+   },
+   {
+    "id": "H",
+    "x": 860,
+    "y": 1680,
+    "mood": "sly",
+    "f": -1
+   }
+  ],
+  "front": [
+   {
+    "t": "jar",
+    "x": 540,
+    "y": 1740,
+    "s": 1.7,
+    "n": 6
+   }
+  ]
+ }
+}

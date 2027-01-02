@@ -45,8 +45,8 @@
     },
     {
      "who": "H",
-     "say": "Qaçmayın, ay bala! Borc yox, söz yığıram!",
-     "tone": "[cheerful]",
+     "say": "Qaçmayın, ay bala! Mənə pul yox, söz lazımdır!",
+     "tone": "[warm, cheerful]",
      "set": {
       "H": {
        "fromX": 1300,
@@ -114,28 +114,28 @@
       "rows": [
        [
         "Elvin",
-        "Borc istəməyəcəyəm"
+        "Borc istəmirəm"
        ],
        [
         "Rauf",
-        "Başqasına pul verməyəcəyəm"
+        "Başqasına pul vermirəm"
        ],
        [
         "Nənə",
-        "“Doydum” deyənə inanacağam"
+        "“Doydum” deyənə inanıram"
        ],
        [
         "Qurban baba",
-        "Canlıya çıxmayacağam"
+        "Canlıya çıxmıram"
        ],
        [
         "Həsən dayı",
-        "Borc yazmayacağam"
+        "Borc yazmıram"
        ]
       ],
       "phase": "list"
      },
-     "wait": 1.1
+     "wait": 0.85
     }
    ]
   },
@@ -209,7 +209,7 @@
     },
     {
      "who": "R",
-     "say": "Yaxşı da... onun yerinə mən verərəm.",
+     "say": "Yaxşı da... onun pulunu mən verim.",
      "tone": "[embarrassed]",
      "cam": {
       "on": "R",
@@ -239,7 +239,7 @@
      }
     },
     {
-     "wait": 1.55,
+     "wait": 1.42,
      "quiet": true,
      "card": {
       "type": "jar",
@@ -333,7 +333,7 @@
      "sfxAt": 0.2
     },
     {
-     "wait": 0.85,
+     "wait": 0.7,
      "quiet": true,
      "cam": {
       "wide": 1,
@@ -391,7 +391,7 @@
      "wait": 0.15
     },
     {
-     "wait": 1.55,
+     "wait": 1.42,
      "quiet": true,
      "card": {
       "type": "jar",
@@ -495,7 +495,7 @@
     },
     {
      "who": "E",
-     "say": "Pul itər, başa düşürəm... Bəs bu niyə artır?",
+     "say": "Pul itər də... Bəs bu niyə artır?",
      "tone": "[confused]",
      "cam": {
       "on": "E",
@@ -527,8 +527,8 @@
     },
     {
      "who": "E",
-     "say": "“Həsən dayı: borc yazmayacağam.”",
-     "tone": "[reading slowly, surprised]",
+     "say": "“Həsən dayı: bu il borc yazmıram!”",
+     "tone": "[reading, surprised]",
      "delay": 0.75,
      "quiet": true,
      "sfx": [
@@ -542,23 +542,23 @@
       "rows": [
        [
         "Elvin",
-        "Borc istəməyəcəyəm"
+        "Borc istəmirəm"
        ],
        [
         "Rauf",
-        "Başqasına pul verməyəcəyəm"
+        "Başqasına pul vermirəm"
        ],
        [
         "Nənə",
-        "“Doydum” deyənə inanacağam"
+        "“Doydum” deyənə inanıram"
        ],
        [
         "Qurban baba",
-        "Canlıya çıxmayacağam"
+        "Canlıya çıxmıram"
        ],
        [
         "Həsən dayı",
-        "Borc yazmayacağam"
+        "Borc yazmıram"
        ]
       ],
       "phase": "peel"
@@ -567,7 +567,7 @@
     },
     {
      "who": "E",
-     "say": "Ay dayı, hər dəfə özünə də cərimə kəsmisən?",
+     "say": "Ay dayı, sən hər dəfə özünə də cərimə yazmısan?",
      "tone": "[amazed]",
      "card": {
       "type": "jar",
@@ -603,11 +603,11 @@
        "mood": "ok"
       }
      },
-     "wait": 0.5
+     "wait": 0.35
     },
     {
      "who": "R",
-     "say": "Axşamınız xeyir, Həsən dayı! Gəlin, çay içək.",
+     "say": "Salam, ay Həsən dayı! Gəlin, bizdə çay içək.",
      "tone": "[warm, tender]",
      "quiet": true,
      "cam": {
@@ -626,7 +626,7 @@
     },
     {
      "who": "H",
-     "say": "Bunu gərək dəftərə yazım!",
+     "say": "Bunu dəftərə yazmaq lazımdır!",
      "tone": "[moved, tender]",
      "cam": {
       "on": "H",
@@ -641,7 +641,7 @@
     },
     {
      "who": "J",
-     "say": "Baba, dayan, yazma! Beş manat gedər!",
+     "say": "Baba, dayan, yazma! Yenə beş manat!",
      "tone": "[cheeky, happy]",
      "cam": {
       "wide": 1,
@@ -692,7 +692,7 @@
     },
     {
      "who": "F",
-     "say": "Baba, bir səhifə onsuz da cırılıb ki...",
+     "say": "Baba, bura onsuz da cırılıb ki!",
      "tone": "[curious, soft]",
      "card": {
       "type": "torn",
@@ -700,7 +700,7 @@
      }
     },
     {
-     "wait": 1.0,
+     "wait": 0.85,
      "quiet": true,
      "sfx": "sting",
      "card": {

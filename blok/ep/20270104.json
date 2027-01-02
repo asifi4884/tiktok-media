@@ -241,7 +241,7 @@
      }
     },
     {
-     "wait": 1.42,
+     "wait": 1.36,
      "quiet": true,
      "card": {
       "type": "jar",
@@ -393,7 +393,7 @@
      "wait": 0.15
     },
     {
-     "wait": 1.42,
+     "wait": 1.36,
      "quiet": true,
      "card": {
       "type": "jar",
@@ -704,7 +704,7 @@
      }
     },
     {
-     "wait": 0.85,
+     "wait": 0.8,
      "quiet": true,
      "sfx": "sting",
      "card": {

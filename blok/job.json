@@ -1,39 +1,27 @@
 {
  "mode": "tts",
- "name": "ep_20270104r4",
+ "name": "ep_20270104r5",
  "model": "eleven_v4",
  "lines": [
   {
-   "id": "v1d334177d0e8",
-   "who": "J",
-   "voice": "XjGYkUkzth8BPs29fmcV",
-   "owner": "119adcff6f9d8ee3d5194065d19fb9b473760336ad4a7227a6890226bc62167b",
-   "vname": "Teddy Twinkle - Cute Cartoon",
-   "text": "[curious, excited, casual] Baba, dörd nəfər söz pozub, pul niyə iki dəfə çoxdu?",
-   "settings": {
-    "stability": 0.3,
-    "similarity_boost": 0.75
-   }
-  },
-  {
-   "id": "v73512bee7bb5",
+   "id": "vdb337c242cfa",
    "who": "R",
    "voice": "4sx2LsYKm5rsXZyU31ja",
    "owner": "df8951745b5dce6b36887c7dee96773c9cab309ec523f9f61a52fd00b36af6d4",
    "vname": "Volkan - Warm, Male Narrator",
-   "text": "[warm, casual] Salam, Həsən dayı! Sizə isti çay gətirmişəm.",
+   "text": "[warm, casual] Salam, Həsən dayı! Bu axşam bizdəsiz!",
    "settings": {
     "stability": 0.3,
     "similarity_boost": 0.75
    }
   },
   {
-   "id": "v4b2ca5c82fe6",
+   "id": "v99898d5a5ce1",
    "who": "F",
    "voice": "XJ2fW4ybq7HouelYYGcL",
    "owner": "9678631cb37e3563db1009a63ef157907498ecd3622f3449de0cac253c6faaaf",
    "vname": "Cherry Twinkle - Bubbly and Sweet",
-   "text": "[curious, soft, casual] Baba, bax, bir ili kimsə götürüb!",
+   "text": "[curious, soft, casual] Baba, buradan bir ili kimsə götürüb!",
    "settings": {
     "stability": 0.3,
     "similarity_boost": 0.75

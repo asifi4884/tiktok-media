@@ -493,7 +493,8 @@
       "H": {
        "mood": "shock"
       }
-     }
+     },
+     "speed": 1.12
     },
     {
      "who": "E",
@@ -610,7 +611,7 @@
     },
     {
      "who": "R",
-     "say": "Salam, Həsən dayı! Sizə isti çay gətirmişəm.",
+     "say": "Salam, Həsən dayı! Bu axşam bizdəsiniz!",
      "tone": "[warm]",
      "quiet": true,
      "cam": {
@@ -620,8 +621,7 @@
      },
      "set": {
       "R": {
-       "arm": 0.6,
-       "hold": "mug"
+       "arm": 0.8
       }
      },
      "emote": {
@@ -696,7 +696,7 @@
     },
     {
      "who": "F",
-     "say": "Baba, bax, bir ili kimsə götürüb!",
+     "say": "Baba, buradan bir ili kimsə götürüb!",
      "tone": "[curious, soft]",
      "card": {
       "type": "torn",

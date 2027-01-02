@@ -102,7 +102,8 @@
       "on": "H",
       "z": 1.2
      },
-     "sfx": "ding"
+     "sfx": "ding",
+     "speed": 1.1
     },
     {
      "who": "R",
@@ -135,7 +136,7 @@
       ],
       "phase": "list"
      },
-     "wait": 0.85
+     "wait": 0.6
     }
    ]
   },
@@ -170,14 +171,15 @@
      "cam": {
       "wide": 1,
       "z": 1.06
-     }
+     },
+     "speed": 1.13
     },
     {
      "who": "H",
      "say": "Mən buradayam, ay bala. Beş manat!",
      "tone": "[deadpan]",
      "quiet": true,
-     "delay": 0.35,
+     "delay": 0.22,
      "set": {
       "H": {
        "fromX": 930,
@@ -481,8 +483,8 @@
    "beats": [
     {
      "who": "J",
-     "say": "Baba, dörd nəfər söz pozub, amma səkkiz pul var!",
-     "tone": "[excited]",
+     "say": "Baba, dörd nəfər söz pozub, pul niyə iki dəfə çoxdur?",
+     "tone": "[curious, excited]",
      "cam": {
       "wide": 1,
       "z": 1.06
@@ -529,7 +531,7 @@
      "who": "E",
      "say": "“Həsən dayı: bu il borc yazmıram!”",
      "tone": "[reading, surprised]",
-     "delay": 0.75,
+     "delay": 0.65,
      "quiet": true,
      "sfx": [
       "whoosh",
@@ -587,7 +589,8 @@
         "H"
        ]
       ]
-     }
+     },
+     "speed": 1.12
     },
     {
      "who": "H",
@@ -607,8 +610,8 @@
     },
     {
      "who": "R",
-     "say": "Salam, ay Həsən dayı! Gəlin, bizdə çay içək.",
-     "tone": "[warm, tender]",
+     "say": "Salam, Həsən dayı! Sizə isti çay gətirmişəm.",
+     "tone": "[warm]",
      "quiet": true,
      "cam": {
       "wide": 1,
@@ -617,7 +620,8 @@
      },
      "set": {
       "R": {
-       "arm": 0.8
+       "arm": 0.6,
+       "hold": "mug"
       }
      },
      "emote": {
@@ -658,7 +662,7 @@
      },
      "sfx": "laugh",
      "sfxAt": 1.5,
-     "wait": 0.3
+     "wait": 0.15
     }
    ]
   },
@@ -692,7 +696,7 @@
     },
     {
      "who": "F",
-     "say": "Baba, bura onsuz da cırılıb ki!",
+     "say": "Baba, bax, bir ili kimsə götürüb!",
      "tone": "[curious, soft]",
      "card": {
       "type": "torn",
@@ -725,7 +729,7 @@
        "mood": "shock"
       }
      },
-     "wait": 0.35
+     "wait": 0.25
     }
    ]
   }

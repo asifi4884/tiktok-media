@@ -13,22 +13,22 @@
    "music": "toy",
    "cast": {
     "E": {
-     "x": 250,
-     "y": 1830,
+     "x": 200,
+     "y": 1740,
      "z": 1
     },
     "R": {
-     "x": 500,
-     "y": 1850,
+     "x": 480,
+     "y": 1750,
      "z": 2
     }
    },
    "props": {
     "car": {
      "t": "car",
-     "x": 370,
-     "y": 1700,
-     "s": 1.15,
+     "x": 330,
+     "y": 1765,
+     "s": 1.5,
      "c": "#2a9d8f",
      "front": true
     }
@@ -40,14 +40,12 @@
      "tone": "[nervous]",
      "cam": {
       "wide": 1,
-      "z": 1.1,
-      "x": 480,
-      "y": 1060
+      "z": 1.06
      }
     },
     {
      "who": "H",
-     "say": "Qaçmayın, ay bala! Bu gün söz yığıram, borc yox!",
+     "say": "Qaçmayın, ay bala! Borc yox, söz yığıram!",
      "tone": "[cheerful]",
      "set": {
       "H": {
@@ -167,25 +165,11 @@
    "beats": [
     {
      "who": "E",
-     "say": "Ay Rauf, üç saatdır heç kimdən borc istəmirəm!",
+     "say": "Üç saatdır borc istəmirəm! Gəl qeyd edək: mənə beş manat borc ver!",
      "tone": "[proud]",
      "cam": {
       "wide": 1,
       "z": 1.06
-     }
-    },
-    {
-     "who": "E",
-     "say": "Gəl bunu qeyd edək! Mənə beş manat borc ver!",
-     "tone": "[excited]",
-     "cam": {
-      "on": "E",
-      "z": 1.3
-     },
-     "set": {
-      "E": {
-       "arm": 0.9
-      }
      }
     },
     {
@@ -216,7 +200,12 @@
       "wide": 1,
       "z": 1.06
      },
-     "sfx": "boing"
+     "sfx": "boing",
+     "props": {
+      "s": {
+       "x": 1130
+      }
+     }
     },
     {
      "who": "R",
@@ -237,7 +226,7 @@
     },
     {
      "who": "H",
-     "say": "Sən də “pul vermirəm” demişdin! Beş manat da səndən!",
+     "say": "Sən də “pul vermirəm” demişdin axı!",
      "tone": "[sly]",
      "cam": {
       "on": "H",
@@ -250,7 +239,7 @@
      }
     },
     {
-     "wait": 1.75,
+     "wait": 1.55,
      "quiet": true,
      "card": {
       "type": "jar",
@@ -344,7 +333,7 @@
      "sfxAt": 0.2
     },
     {
-     "wait": 0.95,
+     "wait": 0.85,
      "quiet": true,
      "cam": {
       "wide": 1,
@@ -378,7 +367,7 @@
     },
     {
      "who": "B",
-     "say": "Salam, əzizlərim! Bu gün canlıya çıxmıram, baxın!",
+     "say": "Salam, əzizlərim! Bu gün canlıya çıxmıram!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -386,10 +375,7 @@
      },
      "set": {
       "N": null,
-      "R": {
-       "x": 540,
-       "mood": "ok"
-      },
+      "R": null,
       "B": {
        "fromX": -250,
        "x": 230,
@@ -405,7 +391,7 @@
      "wait": 0.15
     },
     {
-     "wait": 1.7,
+     "wait": 1.55,
      "quiet": true,
      "card": {
       "type": "jar",
@@ -509,7 +495,7 @@
     },
     {
      "who": "E",
-     "say": "Pulun itdiyini görmüşəm, artdığını birinci dəfədir görürəm!",
+     "say": "Pul itər, başa düşürəm... Bəs bu niyə artır?",
      "tone": "[confused]",
      "cam": {
       "on": "E",
@@ -527,7 +513,7 @@
     },
     {
      "who": "F",
-     "say": "Yox də! Beşinci sözü verən adam atıb!",
+     "say": "Baba, beşinci sözü verən adam atıb də!",
      "tone": "[sweet]",
      "cam": {
       "on": "F",
@@ -543,7 +529,7 @@
      "who": "E",
      "say": "“Həsən dayı: borc yazmayacağam.”",
      "tone": "[reading slowly, surprised]",
-     "delay": 1.0,
+     "delay": 0.75,
      "quiet": true,
      "sfx": [
       "whoosh",
@@ -577,7 +563,7 @@
       ],
       "phase": "peel"
      },
-     "wait": 0.3
+     "wait": 0.15
     },
     {
      "who": "E",
@@ -617,7 +603,7 @@
        "mood": "ok"
       }
      },
-     "wait": 0.7
+     "wait": 0.5
     },
     {
      "who": "R",
@@ -640,7 +626,7 @@
     },
     {
      "who": "H",
-     "say": "Ay sağ ol... Bunu gərək dəftərə yazım!",
+     "say": "Bunu gərək dəftərə yazım!",
      "tone": "[moved, tender]",
      "cam": {
       "on": "H",
@@ -655,7 +641,7 @@
     },
     {
      "who": "J",
-     "say": "Baba, yazma! Yenə beş manat verəcəksən!",
+     "say": "Baba, dayan, yazma! Beş manat gedər!",
      "tone": "[cheeky, happy]",
      "cam": {
       "wide": 1,
@@ -671,7 +657,7 @@
       }
      },
      "sfx": "laugh",
-     "sfxAt": 1.9,
+     "sfxAt": 1.5,
      "wait": 0.3
     }
    ]
@@ -697,7 +683,7 @@
    "beats": [
     {
      "who": "H",
-     "say": "Onda köhnə borcları da cırıram, qurtarsın!",
+     "say": "Onda köhnə borcları da cırıram!",
      "tone": "[cheerful]",
      "cam": {
       "wide": 1,
@@ -714,7 +700,7 @@
      }
     },
     {
-     "wait": 1.1,
+     "wait": 1.0,
      "quiet": true,
      "sfx": "sting",
      "card": {
@@ -749,7 +735,7 @@
    "Səhifəni kim",
    "cırıb?"
   ],
-  "say": "Bəs o səhifəni kim cırıb? Fikrini yaz, davamı sabah!",
+  "say": "O səhifəni kim cırıb? Fikrini yaz, davamı sabah!",
   "cta": "Davamı sabah",
   "cast": [
    "J",
